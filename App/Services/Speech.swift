@@ -70,6 +70,13 @@ final class Speech {
         synthesizer.speak(utterance)
     }
 
+    /// Остановить озвучку (например, перед записью с микрофона).
+    func stop() {
+        if synthesizer.isSpeaking {
+            synthesizer.stopSpeaking(at: .immediate)
+        }
+    }
+
     // MARK: - Произношение
 
     /// Сокращения и заимствования, которые синтезатор читает неправильно.

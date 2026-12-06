@@ -28,6 +28,12 @@ jobs:
             -sdk iphoneos SYMROOT="$PWD/build" \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" build
 
+      - name: Verify privacy keys in Info.plist
+        run: |
+          PLIST=build/Release-iphoneos/Slovicko.app/Info.plist
+          plutil -extract NSMicrophoneUsageDescription raw "$PLIST"
+          plutil -extract NSSpeechRecognitionUsageDescription raw "$PLIST"
+
       - name: Package IPA
         run: |
           mkdir -p Payload
