@@ -23,6 +23,22 @@ a Zmluva = Договор | je platná = действителен | od prvého j
 h Zmluva je ___ do konca roka. => zmluva — женский род → platn**á**.
 h Uzavreli sme ___ s dodávateľom. => uzavrieť + винительный: zmluva → zmluv**u**.
 h Faktúra je splatná do tridsiatich ___. => После числительного в родительном — родительный мн. ч.: deň → **dní**.
+a Hľadáme = Мы ищем | nového dodávateľa = нового поставщика | obalov = упаковки
+a Pri odbere = При заказе | nad tisíc kusov = свыше тысячи штук | poskytujeme = мы даём | množstevnú zľavu = скидку за объём
+a Požadujeme = Мы требуем | zálohu = предоплату | tridsať percent = тридцать процентов | vopred = заранее
+a Dodacie podmienky = Условия поставки | sú uvedené = указаны | v zmluve = в договоре
+a Máme záujem = Мы заинтересованы | o dlhodobú spoluprácu = в долгосрочном сотрудничестве
+h Hľadáme nového ___ obalov. => dodávateľ — одушевлённый: винительный = родительный, dodávateľ**a**.
+h Požadujeme ___ tridsať percent vopred. => Что требуем? — винительный: záloha → zálohu.
+h Máme záujem o ___ spoluprácu. => o + винительный, женский род: dlhodob**ú**.
+a Žiaľ = К сожалению | za túto cenu = по этой цене | to = это | nemôžeme = мы не можем | akceptovať = принять
+a Radi by sme = Мы были бы рады | vám = вам | vyšli v ústrety = пойти навстречу
+a Toto je = Это | naša = наше | posledná ponuka = последнее предложение
+a Momentálne = В данный момент | nemáme = у нас нет | voľné kapacity = свободных мощностей
+a Ľutujeme = Сожалеем | ale = но | musíme = мы вынуждены | vašu ponuku = ваше предложение | odmietnuť = отклонить
+h Radi by sme vám ___ v ústrety. => Условное наклонение = l-форма + by: (radi by sme) **vyšli**.
+h Toto je naša ___ ponuka. => ponuka — женский род, именительный: posledn**á**.
+h ___, ale musíme vašu ponuku odmietnuť. => «Мы сожалеем» — ľutovať → ľut**ujeme**.
 
 # 32
 a Zmluva = Договор | bola podpísaná = был подписан | včera = вчера
@@ -49,6 +65,22 @@ a Všetky otázky = Все вопросы | týkajúce sa = касающиеся
 h ___ deň sme pokračovali. => deň — мужской род, неодушевлённый: винительный = именительный: nasledujúc**i**.
 h Otázky ___ sa platu riešime osobne. => otázky — мн. ч. женского рода → týkajúc**e** sa.
 h Obráťte sa na ___ oddelenie. => oddelenie — средний род → príslušn**é**.
+a Výťah = Лифт | je mimo prevádzky = не работает
+a Predajňa = Магазин | je = — | dnes = сегодня | z technických príčin = по техническим причинам | zatvorená = закрыт
+a Lístky = Билеты | na koncert = на концерт | sú vypredané = распроданы
+a Tento = Этот | stôl = стол | je rezervovaný = забронирован
+a Ďakujeme = Спасибо | za pochopenie = за понимание
+h Výťah je mimo ___. => mimo + родительный: prevádzka → prevádzk**y**.
+h Lístky na koncert sú ___. => lístky — мн. ч. неодушевлённых: vypredan**é**.
+h Tento stôl je ___. => stôl — мужской род: rezervovan**ý**.
+a Pri nehode = В аварии | boli zranení = пострадали | dvaja ľudia = два человека
+a Vodič = Водителя | bol prevezený = доставили | do nemocnice = в больницу
+a Budova = Здание | bola evakuovaná = было эвакуировано
+a Podozrivý = Подозреваемый | bol zatknutý = был арестован | ešte v ten deň = в тот же день
+a Polícia = Полиция | hľadá = ищет | svedkov = свидетелей
+h Pri nehode boli ___ dvaja ľudia. => Мн. ч. мужчин — причастие на **-í**: zranen**í**.
+h Budova bola ___. => budova — женский род: evakuovan**á**.
+h Polícia hľadá ___. => Одушевлённые мн. ч.: винительный = родительный, svedk**ov**.
 
 # 33
 a Mám = У меня | pracovnú zmluvu = трудовой договор | na dobu neurčitú = бессрочный
@@ -75,6 +107,22 @@ a Na konci = В конце | mi = мне | vydajú = выдадут | zápočtov
 h Dal som ___. => dať + винительный; výpoveď не меняется.
 h Výpovedná ___ začína plynúť od prvého dňa mesiaca. => Подлежащее — в именительном: lehota.
 h Má nárok na ___. => na + винительный; odstupné (средний род) не меняется.
+a Kolegyňa = Коллега | je = — | na materskej dovolenke = в декретном отпуске
+a Od pondelka = С понедельника | som = я | na PN = на больничном
+a Prvých desať dní = Первые десять дней | platí = платит | nemocenské = пособие по болезни | zamestnávateľ = работодатель
+a Dieťa = Ребёнок | je choré = болен | musím = мне нужно | ísť na OČR = взять больничный по уходу
+a Potvrdenie od lekára = Справку от врача | treba = нужно | doniesť = принести | do troch dní = в течение трёх дней
+h Kolegyňa je na materskej ___. => na + местный: dovolenka → dovolenk**e**.
+h ___ pondelka som na PN. => «С (какого дня)» — **od** + родительный.
+h Potvrdenie treba doniesť do troch ___. => do + родительный мн. ч.: deň → **dní**.
+a Každý = Каждый | nový zamestnanec = новый сотрудник | musí = должен | absolvovať = пройти | školenie BOZP = инструктаж по охране труда
+a Na stavbe = На стройке | je povinná = обязательна | prilba = каска
+a Pracovný úraz = О производственной травме | treba = нужно | ihneď = сразу | nahlásiť = сообщить
+a Dodržiavajte = Соблюдайте | bezpečnostné predpisy = правила безопасности
+a Hasiaci prístroj = Огнетушитель | je = — | pri dverách = у двери
+h Na stavbe je povinná ___. => Подлежащее — именительный: **prilba**.
+h ___ bezpečnostné predpisy. => Указание на «vy» — повелительное: dodržiava**jte**.
+h Pracovný úraz treba ihneď ___. => После treba — инфинитив: **nahlásiť**.
 
 # 34
 a Cieľom = Цель | práce = работы | je = (есть — глагол «быть») | analyzovať = проанализировать | trh práce = рынок труда
@@ -101,6 +149,22 @@ a Vzorka = Выборка | zahŕňala = включала | päťsto = пять�
 h Údaje ___ z roku 2023. => údaje — мн. ч. → pochádza**jú**.
 h Do výskumu sa zapojilo tristo ___. => 5+ → родительный мн. ч.: respondent → respondent**ov**.
 h ___ autora je to chyba. => «по мнению / согласно» = **podľa** + родительный.
+a Metóda = Метод | je = — | lacná = дешёвый | a = и | navyše = более того | rýchla = быстрый
+a Okrem toho = Кроме того | treba = нужно | zohľadniť = учесть | náklady = расходы
+a V dôsledku krízy = Вследствие кризиса | klesol = упал | dopyt = спрос
+a Inými slovami = Другими словами | projekt = проект | nie je rentabilný = нерентабелен
+a Z toho vyplýva = Из этого следует | že = что | hypotéza = гипотеза | je správna = верна
+h ___ toho treba zohľadniť náklady. => «Кроме того» — **okrem** toho (okrem + родительный).
+h V ___ krízy klesol dopyt. => «Вследствие» — v **dôsledku** + родительный.
+h Z toho ___, že hypotéza je správna. => «Из этого следует» — z toho **vyplýva**.
+a Každá práca = Каждая работа | prechádza = проходит | kontrolou originality = проверку на оригинальность
+a Ak = Если | text = текст | preberáte = вы берёте | doslovne = дословно | musíte = нужно | uviesť zdroj = указать источник
+a Myšlienky autora = Мысли автора | môžete = можно | parafrázovať = перефразировать
+a Plagiát = Плагиат | je = — | vážne = серьёзное | porušenie pravidiel = нарушение правил
+a Fotografie = Фотографии | sú chránené = защищены | autorskými právami = авторскими правами
+h Každá práca prechádza ___ originality. => prechádzať + творительный: kontrola → kontrol**ou**.
+h Ak text preberáte ___, musíte uviesť zdroj. => Как берёте? — наречие на **-e**: doslovn**e**.
+h Fotografie sú chránené ___ právami. => Чем? — творительный мн. ч.: autorsk**ými** právami.
 
 # 35
 a Čítal som = Я читал | zaujímavý = интересную | článok = статью | o trhu práce = о рынке труда
@@ -127,6 +191,22 @@ a Moji = Мои | rodičia = родители | sú = (есть — глагол
 h Rodičia sú na ___. => «на пенсии» — na + местный: dôchodok → dôchodk**u**.
 h Musíme chrániť životné ___. => chrániť + винительный; prostredie (средний род) не меняется.
 h ___ cudzincov trvá roky. => Подлежащее — в именительном: integrácia.
+a Na sociálnych sieťach = в соцсетях | trávim = Я провожу | veľa času = много времени
+a Ten profil = На этот профиль | sleduje = подписаны | desaťtisíc ľudí = десять тысяч человек
+a Nezdieľaj to = Не репость это | je to = это | hoax = фейк
+a Fotku = фото | zverejnil = Он опубликовал | bez môjho súhlasu = без моего согласия
+a Ten účet = Этот аккаунт | je = — | falošný profil = фейковый профиль
+h Na sociálnych ___ trávim veľa času. => na + местный мн. ч.: siete → sieť**ach**.
+h ___ to, je to hoax. => Запрет на «ты» — повелительное с ne-: **Nezdieľaj**.
+h Fotku zverejnil bez môjho ___. => bez + родительный: súhlas → súhlas**u**.
+a Voľby = Выборы | budú = будут | na jeseň = осенью
+a Cudzinci = Иностранцы | s trvalým pobytom = с ПМЖ | môžu = могут | voliť = голосовать | v komunálnych voľbách = на муниципальных выборах
+a Volebná účasť = Явка на выборах | bola = была | nízka = низкой
+a Vláda = Правительство | predložila = представило | nový zákon = новый закон
+a Opozícia = Оппозиция | s návrhom = с предложением | nesúhlasí = не согласна
+h ___ budú na jeseň. => Подлежащее — именительный мн. ч.: **voľby** (слово только во мн. ч.).
+h Volebná účasť bola ___. => účasť — женский род: nízk**a**.
+h Opozícia s ___ nesúhlasí. => s + творительный: návrh → návrh**om**.
 
 # 36
 a Bez práce = Без труда | nie sú koláče = (дословно «нет пирогов»)
@@ -153,6 +233,22 @@ a Neber si = Не принимай | to = это | k srdcu = близко к с�
 h Ten hluk mi ide na ___. => «Действовать на нервы» = ísť na **nervy** (винительный мн. ч.).
 h Zabili sme dve muchy jednou ___. => «Одним ударом» — творительный: rana → ran**ou**.
 h Keď dostal ponuku, bol v siedmom ___. => «На седьмом небе» = v siedmom **nebi** (местный падеж).
+a Starý otec = Дедушка | je = — | stále = всё ещё | zdravý ako rybička = здоров как бык
+a V novej práci = На новой работе | sa cíti = он чувствует себя | ako ryba vo vode = как рыба в воде
+a Nerob = Не делай | z komára somára = из мухи слона
+a Bez zmluvy = Без договора | kupuješ = ты покупаешь | mačku vo vrecku = кота в мешке
+a Matematika = Математика | je = — | pre mňa = для меня | španielska dedina = китайская грамота
+h Starý otec je stále zdravý ako ___. => Устойчиво: zdravý ako **rybička** («как рыбка»).
+h Nerob z komára ___! => «Делать из комара осла»: z komára **somára** (винительный одушевлённого = родительный).
+h Matematika je pre mňa španielska ___. => «Испанская деревня» — **dedina**: то, в чём ничего не понимаешь.
+a Fakt = Правда | Nekecaj = Да ладно
+a Hej = Ага | pôjdem = я пойду | s tebou = с тобой
+a To je = (это) | mi = Мне | jedno = всё равно
+a Mám toho = Я сыт этим | plné zuby = по горло
+a Všetko = Всё | v pohode = нормально | nerob si starosti = не волнуйся
+h To je mi ___. => «Мне всё равно» — to je mi **jedno** (средний род).
+h Mám toho plné ___. => Дословно «у меня этого полные зубы»: plné **zuby**.
+h Všetko v ___, nerob si starosti. => v + местный: pohoda → v pohod**e**.
 
 # 37
 a Slovensko má = В Словакии | osem = восемь | krajov = краёв
@@ -179,6 +275,22 @@ a Každý región má = У каждого региона | svoje = свои | zv
 h Na Štedrý večer jeme ___. => Одушевлённый мужской род в винительном: kapor → kapr**a**.
 h Na ___ noc je šibačka. => na + винительный: Veľká noc → na Veľk**ú** noc.
 h Vianoce ___ v kruhu rodiny. => «Мы» — окончание **-me**: oslavuje**me**.
+a Bryndzové halušky = Галушки с брынзой | sú = — | národné jedlo = национальное блюдо | Slovenska = Словакии
+a Na Vianoce = На Рождество | varíme = мы варим | kapustnicu = капустняк
+a Na salaši = На ферме | sme ochutnali = мы попробовали | oštiepok = копчёный сыр | aj = и | žinčicu = сыворотку
+a Vyprážaný syr = Жареный сыр | s hranolčekmi = с картошкой фри | je = — | obľúbený obed = популярный обед
+a Lokše = Лепёшки | sa jedia = едят | s husacou masťou = с гусиным жиром
+h Na Vianoce varíme ___. => Что варим? — винительный: kapustnica → kapustnic**u**.
+h Na ___ sme ochutnali oštiepok. => na + местный: salaš → salaš**i**.
+h Bryndzové halušky sú národné ___ Slovenska. => jedlo — средний род, именительный: národn**é** **jedlo**.
+a Ideme = Мы идём | po červenej značke = по красной маркировке | až = до самой | na vrchol = вершины
+a Výstup = Подъём | trvá = занимает | asi = около | štyri hodiny = четырёх часов
+a Prespíme = Переночуем | na chate = в приюте | pod Kriváňom = под Криванем
+a Na Slovensku = В Словакии | je = — | veľa = много | jaskýň = пещер
+a Pri úraze = При травме | volajte = звоните | horskú službu = в горноспасательную службу
+h Ideme po červenej ___. => po + местный: značka → značk**e**.
+h Prespíme na ___ pod Kriváňom. => na + местный: chata → chat**e**.
+h Na Slovensku je veľa ___. => veľa + родительный мн. ч.: jaskyňa → **jaskýň** (без окончания, гласная удлиняется).
 
 # 38
 a Poveril som = Я поручил | Petra = Петеру | vedením = руководство | projektu = проектом
@@ -205,6 +317,22 @@ a Záleží mi na = Мне важна | dobrej pracovnej atmosfére = хорош
 h Konflikt treba ___ hneď. => После «treba» — инфинитив: rieši**ť**.
 h Záleží mi ___ tíme. => záležať **na** + местный — «быть важным».
 h Išlo len o ___. => «речь шла о» — o + винительный; nedorozumenie не меняется.
+a Raz ročne = Раз в год | máme = у нас | hodnotiaci rozhovor = оценочное собеседование
+a Ciele = цели | ste splnili = Вы выполнили | na sto percent = на сто процентов
+a V ktorej oblasti = В какой области | by ste sa chceli = вы хотели бы | rozvíjať = развиваться
+a Za výsledky = За результаты | dostanete = вы получите | odmenu = вознаграждение
+a Vidím = Я вижу | že = что | rýchlo = быстро | napredujete = вы прогрессируете
+h Raz ___ máme hodnotiaci rozhovor. => «Раз в год» — raz **ročne** (наречие, как denne, týždenne).
+h V ktorej ___ by ste sa chceli rozvíjať? => v + местный: oblasť → oblast**i**.
+h Za výsledky dostanete ___. => Что получите? — винительный: odmena → odmen**u**.
+a Toto je = Это | Michal = Михал | náš nováčik = наш новичок
+a Prvé dva týždne = Первые две недели | ťa = тебя | bude zaúčať = будет обучать | Peter = Петер
+a Oboznámte sa = Ознакомьтесь | prosím = пожалуйста | s internými pravidlami = с внутренними правилами
+a Prístupové údaje = Данные для входа | dostaneš = получишь | e-mailom = по почте
+a S otázkami = С вопросами | sa môžeš obrátiť = можешь обращаться | na mňa = ко мне
+h Prvé dva týždne ťa bude ___ Peter. => Будущее с bude — только несовершенный вид в инфинитиве: bude **zaúčať**.
+h Oboznámte sa, prosím, s internými ___. => s + творительный мн. ч.: pravidlá → pravidl**ami**.
+h S otázkami sa môžeš obrátiť na ___. => na + винительный, ударная форма после предлога: na **mňa**.
 
 # 39
 a Chcel by som = Я хотел бы | reklamovať = подать претензию на | tento výrobok = этот товар
@@ -231,6 +359,22 @@ a Zabezpečíme = Мы обеспечим | aby = чтобы | ste dostali = в�
 h Musíme ___ podobným chybám. => После «musíme» — инфинитив: predís**ť** (+ дательный: chybám).
 h Aká je ___ problému? => Подлежащее — в именительном: príčina.
 h Systém zlyhal ___ chybe. => «из-за» = **kvôli** + дательный.
+a Tovar = Товар | kúpený = купленный | cez internet = через интернет | môžete = можно | vrátiť = вернуть | do štrnástich dní = в течение четырнадцати дней
+a Od zmluvy = от договора | môžete = Вы можете | odstúpiť = отказаться | bez udania dôvodu = без указания причины
+a Zásielku = Посылку | doručí = доставит | kuriér = курьер | zajtra = завтра
+a Zaplatím = Я заплачу | na dobierku = наложенным платежом
+a Číslo = Номер | na sledovanie zásielky = для отслеживания посылки | vám = вам | pošleme = пришлём | e-mailom = по почте
+h Tovar môžete vrátiť do štrnástich ___. => do + родительный мн. ч.: deň → **dní**.
+h Od ___ môžete odstúpiť bez udania dôvodu. => od + родительный: zmluva → zmluv**y**.
+h Zaplatím na ___. => «Наложенным платежом» — устойчиво: na **dobierku** (винительный).
+a Práčka = Стиральная машина | nefunguje = не работает | zavolám = вызову | servis = мастера
+a Oprava = Ремонт | je = — | v rámci záruky = по гарантии | zadarmo = бесплатный
+a Čakáme = Мы ждём | na náhradný diel = запчасть
+a Technik = Техник | príde = придёт | medzi ôsmou a dvanástou = между восемью и двенадцатью
+a Telefón = Телефон | bude opravený = будет отремонтирован | do piatku = до пятницы
+h Čakáme na náhradný ___. => čakať na + винительный; diel — неодушевлённый: форма не меняется.
+h Technik príde medzi ___ a dvanástou. => medzi + творительный: o ôsmej → medzi **ôsmou**.
+h Telefón bude ___ do piatku. => Страдательный залог, мужской род: opraven**ý**.
 
 # 40
 a Napriek problémom = Несмотря на проблемы | sme = мы | projekt = проект | dokončili = завершили
@@ -257,6 +401,22 @@ a Napokon = Наконец | by som chcel = я хотел бы | poďakovať = �
 h Postupujeme v súlade ___ zmluvou. => Перед «z» пишут **so**: so zmluvou.
 h S ohľadom ___ situáciu sme termín posunuli. => «с учётом» = s ohľadom **na** + винительный.
 h Z ___ vyplýva, že plán je reálny. => z + родительный: uvedené → z uveden**ého**.
+a Sloboda prejavu = Свобода слова | je = — | základné = основное | právo = право
+a Dôvera = Доверие | sa buduje = строится | roky = годами
+a Bezpečnosť zamestnancov = Безопасность сотрудников | je = — | pre nás = для нас | na prvom mieste = на первом месте
+a Verím = Я верю | v lepšiu budúcnosť = в лучшее будущее
+a Rodina = Семья | je = — | pre mňa = для меня | najväčšia = самая большая | hodnota = ценность
+h Sloboda ___ je základné právo. => «Свобода слова» — sloboda **prejavu** (родительный от prejav).
+h Verím v lepšiu ___. => veriť v + винительный; budúcnosť (женский род на согласную) не меняется.
+h Rodina je pre mňa najväčšia ___. => Именительный: **hodnota**.
+a Vašu žiadosť = Ваше заявление | sme obdržali = мы получили | včera = вчера
+a Lístky = Билеты | si môžete = можно | zakúpiť = приобрести | online = онлайн
+a Konferencia = Конференция | sa uskutoční = состоится | v máji = в мае
+a Ak si želáte = Если желаете | môžeme = мы можем | vás = вам | informovať = сообщить | e-mailom = по электронной почте
+a Radi = рады | vám = вам | budeme = Мы будем | nápomocní = помочь
+h Vašu žiadosť sme ___ včera. => «Мы получили» — l-форма мн. ч.: obdrža**li**.
+h Konferencia sa ___ v máji. => Совершенный вид в настоящем = будущее: sa **uskutoční** (состоится).
+h Ak si ___, môžeme vás informovať e-mailom. => Вежливо на «vy»: želať si → si žel**áte**.
 
 # 44
 a Zaujímam sa o = Я интересуюсь | históriu = историей | Slovenska = Словакии

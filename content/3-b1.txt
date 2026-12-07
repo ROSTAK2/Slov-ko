@@ -74,7 +74,7 @@ w referencie | рекомендации
 w motivačný list | мотивационное письмо
 w priložiť | приложить
 s V prílohe posielam svoj životopis. | В приложении отправляю своё резюме.
-s Mám vysokoškolské vzdelanie. | У меня высшее образование.
+s Mám stredoškolské vzdelanie s maturitou. | У меня среднее образование с аттестатом.
 s Mám tri roky praxe v logistike. | У меня три года опыта в логистике.
 s K žiadosti priložte motivačný list. | К заявлению приложите мотивационное письмо.
 s Referencie vám pošlem na požiadanie. | Рекомендации вышлю вам по запросу.
@@ -488,7 +488,7 @@ w ťahák | шпаргалка
 s Zajtra mám ústnu skúšku. | Завтра у меня устный экзамен.
 s Z písomky som dostal jednotku. | За контрольную я получил единицу (высшую отметку).
 s Ak prepadneš, máš opravný termín. | Если провалишься, у тебя есть пересдача.
-s Na skúške sa nesmie používať ťahák. | На экзамене нельзя пользоваться шпаргалкой.
+s Ťahák na skúške sa nevypláca. | Шпаргалка на экзамене себя не оправдывает.
 s Uspel som na prvý pokus! | Я сдал с первой попытки!
 f Zajtra mám ústnu ___. | skúšku | skúška, skúšky, skúške | Завтра у меня устный экзамен.
 f Ak ___, máš opravný termín. | prepadneš | prepadnem, prepadol, prepadnúť | Если провалишься, у тебя есть пересдача.
@@ -763,7 +763,7 @@ w zatiaľ čo | в то время как
 w kedykoľvek | когда угодно
 w počkať | подождать
 s Keď prídem domov, zavolám ti. | Когда приду домой, позвоню тебе.
-s Počkaj, kým sa vrátim. | Подожди, пока я вернусь.
+s Kým budeš variť, ja upracem. | Пока ты будешь готовить, я уберу.
 s Len čo to dokončím, pošlem ti to. | Как только закончу, пришлю тебе.
 s Odkedy tu bývam, učím sa po slovensky. | С тех пор как я здесь живу, я учу словацкий.
 s Zavolaj mi kedykoľvek. | Позвони мне когда угодно.
@@ -859,7 +859,7 @@ w daňový úrad | налоговая (служба)
 w zdravotné poistenie | медицинская страховка
 w sociálna poisťovňa | соцстрах
 w živnostník | ИП (предприниматель)
-s Daňové priznanie treba podať do konca marca. | Налоговую декларацию нужно подать до конца марта.
+s Daňové priznanie mi robí účtovníčka. | Налоговую декларацию мне делает бухгалтер.
 s Ako živnostník platím odvody sám. | Как ИП я сам плачу отчисления.
 s Zamestnávateľ platí za mňa zdravotné poistenie. | Работодатель платит за меня медицинскую страховку.
 s Daň z príjmu je devätnásť percent. | Подоходный налог — девятнадцать процентов.

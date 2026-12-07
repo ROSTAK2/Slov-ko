@@ -24,7 +24,7 @@ h Firma poskytuje stravné ___. => poskytovať + винительный, мн. �
 h Kedy dostanem ___ väzbu? => dostať + винительный: spätná → spätn**ú** väzbu.
 h Aké sú možnosti kariérneho ___? => «Возможности чего?» — родительный: rast → rast**u**.
 a V prílohe = В приложении | posielam = отправляю | svoj = своё | životopis = резюме
-a Mám = У меня | vysokoškolské = высшее | vzdelanie = образование
+a Mám = У меня | stredoškolské vzdelanie = среднее образование | s maturitou = с аттестатом
 a Mám = У меня | tri roky = три года | praxe = опыта | v logistike = в логистике
 a K žiadosti = К заявлению | priložte = приложите | motivačný list = мотивационное письмо
 a Referencie = Рекомендации | vám = вам | pošlem = вышлю | na požiadanie = по запросу
@@ -202,7 +202,7 @@ h Na ___ ukážte študentský preukaz. => na + местный: vrátnica → vr
 a Zajtra = Завтра | mám = у меня | ústnu skúšku = устный экзамен
 a Z písomky = За контрольную | som dostal = я получил | jednotku = единицу
 a Ak prepadneš = Если провалишься | máš = у тебя есть | opravný termín = пересдача
-a Na skúške = На экзамене | sa nesmie = нельзя | používať = пользоваться | ťahák = шпаргалкой
+a Ťahák = Шпаргалка | na skúške = на экзамене | sa nevypláca = себя не оправдывает
 a Uspel som = Я сдал | na prvý pokus = с первой попытки
 h Zajtra mám ústnu ___. => mať + винительный: skúška → skúšk**u**.
 h Ak ___, máš opravný termín. => «Ты» → окончание **-š**: prepadn**eš**.
@@ -318,7 +318,7 @@ h Opýtala sa, ___ prídem. => Вопрос «ли» в косвенной ре�
 h Povedal, ___ je chorý. => «что» после «сказал» = **že**.
 h Zaujíma ma, ___ to stojí. => «сколько» = **koľko**.
 a Keď = Когда | prídem = приду | domov = домой | zavolám ti = позвоню тебе
-a Počkaj = Подожди | kým = пока | sa vrátim = я вернусь
+a Kým = Пока | budeš variť = ты будешь готовить | ja = я | upracem = уберу
 a Len čo = Как только | to = (это) | dokončím = закончу | pošlem ti = пришлю тебе | to = (это)
 a Odkedy = С тех пор как | tu = здесь | bývam = я живу | učím sa = я учу | po slovensky = словацкий
 a Zavolaj mi = Позвони мне | kedykoľvek = когда угодно
@@ -359,7 +359,7 @@ a Účtenku = Чек | si nechajte = оставьте себе
 h Minulý mesiac som ___ veľa peňazí. => Прошедшее время с «som» — l-форма: minúť → min**ul**.
 h Platím mesačnú ___. => platiť + винительный: splátka → splátk**u**.
 h Máte ___ pre študentov? => mať + винительный: zľava → zľav**u**.
-a Daňové priznanie = Налоговую декларацию | treba = нужно | podať = подать | do konca marca = до конца марта
+a Daňové priznanie = Налоговую декларацию | mi = мне | robí = делает | účtovníčka = бухгалтер
 a Ako živnostník = Как ИП | platím = я плачу | odvody = отчисления | sám = сам
 a Zamestnávateľ = Работодатель | platí = платит | za mňa = за меня | zdravotné poistenie = медицинскую страховку
 a Daň z príjmu = Подоходный налог | je = — | devätnásť percent = девятнадцать процентов

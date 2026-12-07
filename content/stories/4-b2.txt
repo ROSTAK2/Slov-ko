@@ -1,0 +1,125 @@
+# Истории к разделам B2. Вопросы по-словацки.
+
+# 31 | Posledná ponuka | Последнее предложение
+Nákupca: Vaša cenová ponuka je pre nás, žiaľ, príliš vysoká. | Ваше ценовое предложение для нас, к сожалению, слишком высокое.
+Olena: Rozumiem. Pri odbere nad tisíc kusov vám môžeme dať množstevnú zľavu päť percent. | Понимаю. При заказе свыше тысячи штук мы можем дать вам скидку за объём пять процентов.
+Nákupca: Konkurencia nám ponúka o desať percent nižšiu cenu. | Конкуренты предлагают нам цену на десять процентов ниже.
+? Akú zľavu ponúka Olena najprv? | Päť percent | Desať percent, Žiadnu
+Olena: Za takú cenu by sme nepokryli ani náklady. Môžeme však predĺžiť splatnosť faktúr na šesťdesiat dní. | По такой цене мы не покрыли бы даже расходы. Но мы можем продлить срок оплаты счетов до шестидесяти дней.
+Nákupca: A čo záloha? | А что с предоплатой?
+Olena: Za predpokladu dlhodobej zmluvy od zálohy upustíme. Toto je naša posledná ponuka. | При условии долгосрочного договора мы откажемся от предоплаты. Это наше последнее предложение.
+? Za akej podmienky nebude záloha? | Pri dlhodobej zmluve | Pri platbe vopred, Nikdy
+Nákupca: Dobre, to je obojstranne výhodné. Pošlite nám návrh zmluvy. | Хорошо, это взаимовыгодно. Пришлите нам проект договора.
+? Na koľko dní sa predĺži splatnosť? | Na šesťdesiat | Na tridsať, Na štrnásť
+
+# 32 | Nehoda na diaľnici | Авария на шоссе
+Moderátorka: Dobrý večer. Na diaľnici D1 pri Trnave sa dnes ráno zrazili tri autá. | Добрый вечер. На шоссе D1 у Трнавы сегодня утром столкнулись три машины.
+Moderátorka: Dvaja ľudia boli zranení a prevezení do nemocnice. | Два человека пострадали и были доставлены в больницу.
+? Koľko áut sa zrazilo? | Tri | Dve, Päť
+Moderátorka: Diaľnica bola na tri hodiny uzavretá v smere na Bratislavu. | Шоссе было перекрыто на три часа в направлении Братиславы.
+Moderátorka: Podľa polície bola príčinou nehody hmla a vysoká rýchlosť. | По данным полиции, причиной аварии стали туман и высокая скорость.
+? Čo spôsobilo nehodu? | Hmla a rýchlosť | Ľad a sneh, Opitý vodič
+Moderátorka: Vyšetrovanie pokračuje. Polícia hľadá svedkov, ktorí nehodu videli. | Расследование продолжается. Полиция ищет свидетелей, которые видели аварию.
+? Koho hľadá polícia? | Svedkov | Vodiča, Obete
+
+# 33 | Dovolenka alebo PN? | Отпуск или больничный?
+Ivan: Pani Nováková, budúci týždeň by som si chcel čerpať dovolenku. | Пани Новакова, на следующей неделе я хотел бы взять отпуск.
+Personalistka: Koľko dní vám ešte ostáva? | Сколько дней у вас ещё осталось?
+Ivan: Podľa systému osem. Ale minulý mesiac som robil nadčasy. | По системе восемь. Но в прошлом месяце я работал сверхурочно.
+? Koľko dní dovolenky Ivanovi ostáva? | Osem | Päť, Dvadsať
+Personalistka: Za nadčasy môžete dostať príplatok alebo náhradné voľno. | За сверхурочные можете получить надбавку или отгул.
+Ivan: Radšej náhradné voľno. A ešte otázka: syn je chorý, musím zostať doma? | Лучше отгул. И ещё вопрос: сын болен, мне нужно остаться дома?
+Personalistka: Áno, lekár vám vystaví OČR. Potvrdenie doneste do troch dní. | Да, врач выпишет вам больничный по уходу. Справку принесите в течение трёх дней.
+? Čo si Ivan vyberie za nadčasy? | Náhradné voľno | Príplatok, Nič
+? Prečo potrebuje Ivan OČR? | Syn je chorý | Je chorý on, Má dovolenku
+
+# 34 | Konzultácia s vedúcim | Консультация с научным руководителем
+Vedúci: Prečítal som si vašu kapitolu. Argumenty sú dobré, ale chýba mi štruktúra. | Я прочитал вашу главу. Аргументы хорошие, но мне не хватает структуры.
+Olena: Čo by som mala zmeniť? | Что мне стоило бы изменить?
+Vedúci: Používajte spájacie výrazy: predovšetkým, okrem toho, z toho vyplýva. | Используйте связующие выражения: прежде всего, кроме того, из этого следует.
+? Čo chýba v kapitole? | Štruktúra | Argumenty, Zdroje
+Vedúci: A pozor: tretí odsek ste prevzali doslovne bez uvedenia zdroja. | И внимание: третий абзац вы взяли дословно без указания источника.
+Olena: To som nevedela. Myslela som, že stačí zoznam literatúry. | Я этого не знала. Я думала, что достаточно списка литературы.
+Vedúci: Nestačí. Buď ho citujte, alebo ho parafrázujte. Inak to systém označí ako plagiát. | Недостаточно. Либо цитируйте его, либо перефразируйте. Иначе система отметит это как плагиат.
+? Čo je problém tretieho odseku? | Je prevzatý doslovne bez zdroja | Je príliš krátky, Má chyby
+? Čo má Olena urobiť? | Citovať alebo parafrázovať | Vymazať celú kapitolu, Nič
+
+# 35 | Hoax v skupine | Фейк в группе
+Marek: Videla si tú správu? Vraj od januára nebudú cudzinci môcť voliť. | Ты видела ту новость? Говорят, с января иностранцы не смогут голосовать.
+Jana: Kde si to čítal? | Где ты это читал?
+Marek: Niekto to zdieľal v skupine na Facebooku. Má to tisíce zdieľaní. | Кто-то поделился этим в группе на Фейсбуке. У этого тысячи репостов.
+? Kde Marek čítal správu? | Na Facebooku | V novinách, V televízii
+Jana: To je hoax. Zákon sa nemenil, overila som si to na stránke ministerstva. | Это фейк. Закон не менялся, я проверила это на сайте министерства.
+Marek: Hm, a ten profil, ktorý to zverejnil, má len dvoch sledovateľov. | Хм, а у того профиля, который это опубликовал, всего два подписчика.
+Jana: Typický falošný profil. Nezdieľaj to ďalej! | Типичный фейковый профиль. Не распространяй это дальше!
+? Ako si Jana overila informáciu? | Na stránke ministerstva | Opýtala sa kamarátky, Nijako
+? Koľko sledovateľov má profil? | Dvoch | Tisíce, Sto
+
+# 36 | Nerob z komára somára | Не делай из мухи слона
+Peter: Mám toho plné zuby! Šéf mi zase vrátil správu. | Я сыт этим по горло! Начальник опять вернул мне отчёт.
+Jana: Fakt? A čo povedal? | Правда? И что он сказал?
+Peter: Že tam chýba jedna tabuľka. | Что там не хватает одной таблицы.
+? Prečo šéf vrátil správu? | Chýbala tabuľka | Bola príliš dlhá, Bola neskoro
+Jana: Ale veď to je jedna tabuľka! Nerob z komára somára. | Да ведь это одна таблица! Не делай из мухи слона.
+Peter: Hej, máš pravdu. Ale tie grafy sú pre mňa španielska dedina. | Ага, ты права. Но эти графики для меня — китайская грамота.
+Jana: Pomôžem ti. V Exceli som ako ryba vo vode. | Я тебе помогу. В Экселе я как рыба в воде.
+? Čo znamená «španielska dedina»? | Niečo nezrozumiteľné | Malá obec, Dovolenka v Španielsku
+Peter: Si zlatá! Pozývam ťa na kávu. | Ты золото! Приглашаю тебя на кофе.
+? Kto je v Exceli ako ryba vo vode? | Jana | Peter, Šéf
+
+# 37 | Víkend v horách | Выходные в горах
+Ivan: Tak kam pôjdeme v sobotu? | Так куда пойдём в субботу?
+Marek: Navrhujem Kriváň. Výstup trvá asi štyri hodiny po červenej značke. | Предлагаю Кривань. Подъём около четырёх часов по красной маркировке.
+Ivan: Štyri hodiny? Nie som si istý, či to zvládnem. | Четыре часа? Не уверен, что я справлюсь.
+? Ako dlho trvá výstup? | Asi štyri hodiny | Dve hodiny, Celý deň
+Marek: Zvládneš! Prespíme na chate a ráno pôjdeme na vrchol. | Справишься! Переночуем в приюте, а утром пойдём на вершину.
+Marek: Cestou späť sa zastavíme na salaši. Ochutnáš bryndzové halušky a žinčicu. | На обратном пути заедем на пастушью ферму. Попробуешь галушки с брынзой и сыворотку.
+Ivan: To znie lepšie ako samotný výstup! | Это звучит лучше, чем само восхождение!
+? Kde budú spať? | Na chate | V stane, V hoteli
+? Čo ochutná Ivan na salaši? | Halušky a žinčicu | Kapustnicu, Lokše
+
+# 38 | Hodnotiaci rozhovor | Оценочное собеседование
+Šéfka: Olena, ďakujem, že ste si našli čas. Poďme zhodnotiť uplynulý rok. | Олена, спасибо, что нашли время. Давайте подведём итоги прошедшего года.
+Šéfka: Svoje ciele ste splnili na sto desať percent. To je výborný výsledok. | Свои цели вы выполнили на сто десять процентов. Это отличный результат.
+? Na koľko percent splnila Olena ciele? | Na sto desať | Na sto, Na deväťdesiat
+Šéfka: V ktorej oblasti by ste sa chceli ďalej rozvíjať? | В какой области вы хотели бы развиваться дальше?
+Olena: Rada by som viedla vlastný tím. A zlepšiť sa v prezentovaní. | Я бы хотела руководить своей командой. И улучшиться в презентациях.
+Šéfka: Výborne. Od marca budete mentorkou pre dvoch nováčikov. | Отлично. С марта вы будете наставником для двух новичков.
+? Čím bude Olena od marca? | Mentorkou | Riaditeľkou, Nováčikom
+Olena: Ďakujem za dôveru. Nesklamem vás. | Спасибо за доверие. Я вас не подведу.
+? Pre koľkých nováčikov bude mentorkou? | Pre dvoch | Pre troch, Pre jedného
+
+# 39 | Balík, ktorý neprišiel | Посылка, которая не пришла
+Peter: Dobrý deň, objednal som si u vás slúchadlá, ale zásielka neprišla. | Добрый день, я заказал у вас наушники, но посылка не пришла.
+Operátorka: Môžete mi dať číslo objednávky? | Можете дать мне номер заказа?
+Peter: Áno, štyri, sedem, dva, deväť. Podľa sledovania zásielky bola doručená včera. | Да, четыре, семь, два, девять. По отслеживанию посылки она была доставлена вчера.
+? Čo si Peter objednal? | Slúchadlá | Telefón, Práčku
+Operátorka: Vidím, že kuriér ju nechal u suseda. | Я вижу, что курьер оставил её у соседа.
+Peter: Ale ja som dal súhlas len na doručenie do rúk! | Но я давал согласие только на вручение лично!
+Operátorka: Ospravedlňujeme sa. Ak zásielku nenájdete, pošleme vám nové slúchadlá zadarmo. | Приносим извинения. Если вы не найдёте посылку, мы пришлём вам новые наушники бесплатно.
+? Kde nechal kuriér zásielku? | U suseda | Na pošte, Pred dverami
+? Čo sa stane, ak Peter zásielku nenájde? | Dostane nové slúchadlá | Vrátia mu polovicu, Nič
+
+# 40 | Päť rokov na Slovensku | Пять лет в Словакии
+Novinárka: Ivan, na Slovensku žijete päť rokov. Ako by ste zhodnotili tento čas? | Иван, вы живёте в Словакии пять лет. Как бы вы оценили это время?
+Ivan: Začiatky boli ťažké. Nerozumel som ani v obchode. | Начало было трудным. Я не понимал даже в магазине.
+Ivan: Ale ľudia mi boli nápomocní a postupne som si zvykol. | Но люди мне помогали, и постепенно я привык.
+? Aké boli Ivanove začiatky? | Ťažké | Ľahké, Nudné
+Novinárka: Čo je pre vás dnes najväčšia hodnota? | Что для вас сегодня самая большая ценность?
+Ivan: Bezpečnosť a dôvera. Tu sa nebojím o budúcnosť svojich detí. | Безопасность и доверие. Здесь я не боюсь за будущее своих детей.
+Novinárka: A slovenčina? | А словацкий?
+Ivan: Minulý mesiac som úspešne zložil skúšku na úrovni B2! | В прошлом месяце я успешно сдал экзамен на уровне B2!
+? Akú skúšku zložil Ivan? | B2 | A2, C1
+? O čo sa Ivan na Slovensku nebojí? | O budúcnosť detí | O prácu, O zdravie
+
+# 44 | Idem pre chlieb | Я иду за хлебом
+Mama: Peter, zvykol si si už na život v Bratislave? | Петер, ты уже привык к жизни в Братиславе?
+Peter: Áno, už som si zvykol. Zaujímam sa o miestnu kultúru a hrám na gitare v kapele. | Да, уже привык. Я интересуюсь местной культурой и играю на гитаре в группе.
+? Na akom nástroji hrá Peter? | Na gitare | Na klavíri, Na bubnoch
+Mama: A ako sa má Jana? | А как дела у Яны?
+Peter: Dobre. Včera som jej gratuloval k narodeninám. Teraz sa pripravuje na štátnice. | Хорошо. Вчера я поздравил её с днём рождения. Сейчас она готовится к госэкзаменам.
+? Komu gratuloval Peter? | Jane | Mame, Šéfovi
+Mama: A ty? Neprišiel si o prácu? | А ты? Ты не потерял работу?
+Peter: Nie, všetko je v pohode. Prepáč, musím ísť pre chlieb a potom za lekárom. | Нет, всё в порядке. Извини, мне нужно сходить за хлебом, а потом к врачу.
+? Čo znamená «ísť za lekárom»? | Ísť k lekárovi | Ísť po lekárovi, Hľadať lekára
+? Na čo sa pripravuje Jana? | Na štátnice | Na svadbu, Na dovolenku

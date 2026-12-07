@@ -61,6 +61,40 @@ s Zmluva je platná od prvého januára. | Договор действителе
 f Zmluva je ___ do konca roka. | platná | platný, platné, platnosť | Договор действителен до конца года.
 f Uzavreli sme ___ s dodávateľom. | zmluvu | zmluva, zmluvy, zmluve | Мы заключили договор с поставщиком.
 f Faktúra je splatná do tridsiatich ___. | dní | dni, dňa, dňoch | Счёт подлежит оплате в течение тридцати дней.
+## Dodávatelia
+w dodávateľ | поставщик
+w odberateľ | покупатель, заказчик (оптовый)
+w množstevná zľava | скидка за объём
+w záloha | предоплата, аванс
+w dodacie podmienky | условия поставки
+w dlhodobý | долгосрочный
+w spoľahlivý partner | надёжный партнёр
+w vopred | заранее
+s Hľadáme nového dodávateľa obalov. | Мы ищем нового поставщика упаковки.
+s Pri odbere nad tisíc kusov poskytujeme množstevnú zľavu. | При заказе свыше тысячи штук мы даём скидку за объём.
+s Požadujeme zálohu tridsať percent vopred. | Мы требуем предоплату тридцать процентов заранее.
+s Dodacie podmienky sú uvedené v zmluve. | Условия поставки указаны в договоре.
+s Máme záujem o dlhodobú spoluprácu. | Мы заинтересованы в долгосрочном сотрудничестве.
+f Hľadáme nového ___ obalov. | dodávateľa | dodávateľ, dodávateľom, dodávateľovi | Мы ищем нового поставщика упаковки.
+f Požadujeme ___ tridsať percent vopred. | zálohu | záloha, zálohy, zálohe | Мы требуем предоплату тридцать процентов заранее.
+f Máme záujem o ___ spoluprácu. | dlhodobú | dlhodobá, dlhodobej, dlhodobý | Мы заинтересованы в долгосрочном сотрудничестве.
+## Zdvorilé odmietnutie
+w žiaľ | к сожалению
+w bohužiaľ | к сожалению, увы
+w vyjsť v ústrety | пойти навстречу
+w akceptovať | принять, согласиться
+w posledná ponuka | последнее предложение
+w momentálne | в данный момент
+w zvážiť | обдумать, взвесить
+w ľutovať | сожалеть
+s Žiaľ, za túto cenu to nemôžeme akceptovať. | К сожалению, по этой цене мы не можем это принять.
+s Radi by sme vám vyšli v ústrety. | Мы были бы рады пойти вам навстречу.
+s Toto je naša posledná ponuka. | Это наше последнее предложение.
+s Momentálne nemáme voľné kapacity. | В данный момент у нас нет свободных мощностей.
+s Ľutujeme, ale musíme vašu ponuku odmietnuť. | Сожалеем, но мы вынуждены отклонить ваше предложение.
+f Radi by sme vám ___ v ústrety. | vyšli | vyjsť, vyjdeme, vyšiel | Мы были бы рады пойти вам навстречу.
+f Toto je naša ___ ponuka. | posledná | posledný, poslednú, poslednej | Это наше последнее предложение.
+f ___, ale musíme vašu ponuku odmietnuť. | Ľutujeme | Ľutovať, Ľutuje, Ľutoval | Сожалеем, но мы вынуждены отклонить ваше предложение.
 
 # 32 | B2 | Trpný rod | Страдательный залог и причастия | 📑 🏷️
 > **Страдательный залог — два способа:**
@@ -125,6 +159,40 @@ s Všetky otázky týkajúce sa zmluvy posielajte mne. | Все вопросы, 
 f ___ deň sme pokračovali. | Nasledujúci | Nasledujúca, Nasledujúce, Nasledujúcom | На следующий день мы продолжили.
 f Otázky ___ sa platu riešime osobne. | týkajúce | týkajúci, týkajúca, týkať | Вопросы, касающиеся зарплаты, мы решаем лично.
 f Obráťte sa na ___ oddelenie. | príslušné | príslušný, príslušná, príslušnom | Обратитесь в соответствующий отдел.
+## Nápisy a oznámenia
+w vstup zakázaný | вход воспрещён
+w fajčenie zakázané | курение запрещено
+w mimo prevádzky | не работает (вне эксплуатации)
+w vypredané | распродано
+w obsadené | занято
+w rezervované | забронировано
+w z technických príčin | по техническим причинам
+w ďakujeme za pochopenie | спасибо за понимание
+s Výťah je mimo prevádzky. | Лифт не работает.
+s Predajňa je dnes z technických príčin zatvorená. | Магазин сегодня закрыт по техническим причинам.
+s Lístky na koncert sú vypredané. | Билеты на концерт распроданы.
+s Tento stôl je rezervovaný. | Этот стол забронирован.
+s Ďakujeme za pochopenie. | Спасибо за понимание.
+f Výťah je mimo ___. | prevádzky | prevádzka, prevádzku, prevádzke | Лифт не работает.
+f Lístky na koncert sú ___. | vypredané | vypredaný, vypredaná, vypredať | Билеты на концерт распроданы.
+f Tento stôl je ___. | rezervovaný | rezervovaná, rezervované, rezervovať | Этот стол забронирован.
+## Správy z regiónu
+w zranený | раненый, пострадавший
+w zatknutý | арестованный
+w prevezený | доставленный, перевезённый
+w evakuovaný | эвакуированный
+w zničený | уничтоженный, разрушенный
+w obeť | жертва
+w svedok | свидетель
+w vyšetrovanie | расследование
+s Pri nehode boli zranení dvaja ľudia. | В аварии пострадали два человека.
+s Vodič bol prevezený do nemocnice. | Водителя доставили в больницу.
+s Budova bola evakuovaná. | Здание было эвакуировано.
+s Podozrivý bol zatknutý ešte v ten deň. | Подозреваемый был арестован в тот же день.
+s Polícia hľadá svedkov. | Полиция ищет свидетелей.
+f Pri nehode boli ___ dvaja ľudia. | zranení | zranený, zranené, zranených | В аварии пострадали два человека.
+f Budova bola ___. | evakuovaná | evakuovaný, evakuované, evakuovať | Здание было эвакуировано.
+f Polícia hľadá ___. | svedkov | svedok, svedkovia, svedkami | Полиция ищет свидетелей.
 
 # 33 | B2 | Pracovné právo | Трудовое право: договор, отпуск, увольнение | 📋 ⚖️
 > **Zákonník práce** — Трудовой кодекс. Основные понятия:
@@ -193,6 +261,40 @@ s Na konci mi vydajú zápočtový list. | В конце мне выдадут �
 f Dal som ___. | výpoveď | výpovede, výpoveďou, výpovedný | Я подал заявление об увольнении.
 f Výpovedná ___ začína plynúť od prvého dňa mesiaca. | lehota | lehoty, lehotu, lehote | Срок предупреждения начинает течь с первого числа месяца.
 f Má nárok na ___. | odstupné | odstupného, odstupným, odstupnom | Он имеет право на выходное пособие.
+## Materská a PN
+w materská dovolenka | декретный отпуск
+w rodičovská dovolenka | отпуск по уходу за ребёнком
+w rodičovský príspevok | пособие по уходу за ребёнком
+w PN | больничный
+w práceneschopný | нетрудоспособный (на больничном)
+w nemocenské | пособие по болезни
+w OČR | больничный по уходу за ребёнком
+w potvrdenie od lekára | справка от врача
+s Kolegyňa je na materskej dovolenke. | Коллега в декретном отпуске.
+s Od pondelka som na PN. | С понедельника я на больничном.
+s Prvých desať dní platí nemocenské zamestnávateľ. | Первые десять дней пособие по болезни платит работодатель.
+s Dieťa je choré, musím ísť na OČR. | Ребёнок болен, мне нужно взять больничный по уходу.
+s Potvrdenie od lekára treba doniesť do troch dní. | Справку от врача нужно принести в течение трёх дней.
+f Kolegyňa je na materskej ___. | dovolenke | dovolenka, dovolenku, dovolenky | Коллега в декретном отпуске.
+f ___ pondelka som na PN. | Od | Do, Na, V | С понедельника я на больничном.
+f Potvrdenie treba doniesť do troch ___. | dní | dni, dňoch, dňami | Справку нужно принести в течение трёх дней.
+## Bezpečnosť pri práci
+w BOZP | охрана труда (ТБ)
+w ochranné pomôcky | средства защиты
+w pracovný úraz | производственная травма
+w prilba | каска
+w rukavice | перчатки
+w dodržiavať | соблюдать
+w predpis | правило, предписание
+w hasiaci prístroj | огнетушитель
+s Každý nový zamestnanec musí absolvovať školenie BOZP. | Каждый новый сотрудник должен пройти инструктаж по охране труда.
+s Na stavbe je povinná prilba. | На стройке каска обязательна.
+s Pracovný úraz treba ihneď nahlásiť. | О производственной травме нужно сразу сообщить.
+s Dodržiavajte bezpečnostné predpisy. | Соблюдайте правила безопасности.
+s Hasiaci prístroj je pri dverách. | Огнетушитель у двери.
+f Na stavbe je povinná ___. | prilba | prilbu, prilby, prilbe | На стройке каска обязательна.
+f ___ bezpečnostné predpisy. | Dodržiavajte | Dodržiavať, Dodržiavam, Dodržal | Соблюдайте правила безопасности.
+f Pracovný úraz treba ihneď ___. | nahlásiť | nahlásim, nahlásil, nahlásenie | О производственной травме нужно сразу сообщить.
 
 # 34 | B2 | Akademické písanie | Академический стиль и аргументация | 🔬 📖
 > **Книжные связки:**
@@ -258,6 +360,40 @@ s Vzorka zahŕňala päťsto ľudí. | Выборка включала пять�
 f Údaje ___ z roku 2023. | pochádzajú | pochádza, pochádzať, pochádzajúci | Данные относятся к 2023 году.
 f Do výskumu sa zapojilo tristo ___. | respondentov | respondenti, respondent, respondentom | В исследовании участвовали триста респондентов.
 f ___ autora je to chyba. | Podľa | Pre, Od, Za | По мнению автора, это ошибка.
+## Spájacie výrazy
+w navyše | более того
+w okrem toho | кроме того
+w naopak | наоборот
+w v dôsledku | вследствие
+w inými slovami | другими словами
+w predovšetkým | прежде всего
+w napríklad | например
+w z toho vyplýva | из этого следует
+s Metóda je lacná a navyše rýchla. | Метод дешёвый и, более того, быстрый.
+s Okrem toho treba zohľadniť náklady. | Кроме того, нужно учесть расходы.
+s V dôsledku krízy klesol dopyt. | Вследствие кризиса упал спрос.
+s Inými slovami, projekt nie je rentabilný. | Другими словами, проект нерентабелен.
+s Z toho vyplýva, že hypotéza je správna. | Из этого следует, что гипотеза верна.
+f ___ toho treba zohľadniť náklady. | Okrem | Navyše, Naopak, Napríklad | Кроме того, нужно учесть расходы.
+f V ___ krízy klesol dopyt. | dôsledku | dôsledok, dôsledkom, dôsledky | Вследствие кризиса упал спрос.
+f Z toho ___, že hypotéza je správna. | vyplýva | vyplývať, vyplynie, vyplýval | Из этого следует, что гипотеза верна.
+## Plagiát a etika
+w plagiát | плагиат
+w parafrázovať | перефразировать
+w citácia | цитата, ссылка
+w autorské práva | авторские права
+w originálny | оригинальный
+w kontrola originality | проверка на оригинальность
+w uviesť zdroj | указать источник
+w doslovne | дословно
+s Každá práca prechádza kontrolou originality. | Каждая работа проходит проверку на оригинальность.
+s Ak text preberáte doslovne, musíte uviesť zdroj. | Если вы берёте текст дословно, нужно указать источник.
+s Myšlienky autora môžete parafrázovať. | Мысли автора можно перефразировать.
+s Plagiát je vážne porušenie pravidiel. | Плагиат — серьёзное нарушение правил.
+s Fotografie sú chránené autorskými právami. | Фотографии защищены авторскими правами.
+f Každá práca prechádza ___ originality. | kontrolou | kontrola, kontrolu, kontroly | Каждая работа проходит проверку на оригинальность.
+f Ak text preberáte ___, musíte uviesť zdroj. | doslovne | doslovný, doslovná, doslovné | Если вы берёте текст дословно, нужно указать источник.
+f Fotografie sú chránené ___ právami. | autorskými | autorské, autorských, autorským | Фотографии защищены авторскими правами.
 
 # 35 | B2 | Spoločnosť a médiá | Общество, СМИ, дискуссия | 📰 📺
 > **Как спорить на B2:**
@@ -324,6 +460,40 @@ s Moji rodičia sú už na dôchodku. | Мои родители уже на пе
 f Rodičia sú na ___. | dôchodku | dôchodok, dôchodkom, dôchodky | Родители на пенсии.
 f Musíme chrániť životné ___. | prostredie | prostredia, prostrediu, prostredím | Мы должны защищать окружающую среду.
 f ___ cudzincov trvá roky. | Integrácia | Integráciu, Integrácie, Integrovať | Интеграция иностранцев занимает годы.
+## Sociálne siete
+w sociálne siete | соцсети
+w sledovať | следить, подписаться
+w sledovateľ | подписчик
+w zdieľať | делиться, репостить
+w komentovať | комментировать
+w hoax | фейк, ложная новость
+w falošný profil | фейковый профиль
+w zverejniť | опубликовать
+s Na sociálnych sieťach trávim veľa času. | Я провожу много времени в соцсетях.
+s Ten profil sleduje desaťtisíc ľudí. | На этот профиль подписаны десять тысяч человек.
+s Nezdieľaj to, je to hoax. | Не репость это, это фейк.
+s Fotku zverejnil bez môjho súhlasu. | Он опубликовал фото без моего согласия.
+s Ten účet je falošný profil. | Этот аккаунт — фейковый профиль.
+f Na sociálnych ___ trávim veľa času. | sieťach | siete, sietí, sieťami | Я провожу много времени в соцсетях.
+f ___ to, je to hoax. | Nezdieľaj | Nezdieľať, Nezdieľam, Nezdieľal | Не репость это, это фейк.
+f Fotku zverejnil bez môjho ___. | súhlasu | súhlas, súhlasom, súhlase | Он опубликовал фото без моего согласия.
+## Voľby
+w voľby | выборы
+w voliť | голосовать, выбирать
+w kandidovať | баллотироваться
+w politická strana | политическая партия
+w vláda | правительство
+w opozícia | оппозиция
+w parlament | парламент
+w volebná účasť | явка на выборах
+s Voľby budú na jeseň. | Выборы будут осенью.
+s Cudzinci s trvalým pobytom môžu voliť v komunálnych voľbách. | Иностранцы с ПМЖ могут голосовать на муниципальных выборах.
+s Volebná účasť bola nízka. | Явка на выборах была низкой.
+s Vláda predložila nový zákon. | Правительство представило новый закон.
+s Opozícia s návrhom nesúhlasí. | Оппозиция не согласна с предложением.
+f ___ budú na jeseň. | Voľby | Voľbách, Volieb, Voľbami | Выборы будут осенью.
+f Volebná účasť bola ___. | nízka | nízky, nízke, nízku | Явка на выборах была низкой.
+f Opozícia s ___ nesúhlasí. | návrhom | návrh, návrhu, návrhy | Оппозиция не согласна с предложением.
 
 # 36 | B2 | Frazeológia | Пословицы, идиомы, разговорная речь | 🦟 🥧
 > **Словаки любят пословицы:**
@@ -387,6 +557,40 @@ s Neber si to k srdcu. | Не принимай это близко к сердц
 f Ten hluk mi ide na ___. | nervy | nerv, nervoch, nervami | Этот шум действует мне на нервы.
 f Zabili sme dve muchy jednou ___. | ranou | rana, ranu, rane | Мы убили двух зайцев одним выстрелом.
 f Keď dostal ponuku, bol v siedmom ___. | nebi | nebo, neba, nebom | Когда он получил предложение, он был на седьмом небе.
+## Zvieratá v idiómoch
+w zdravý ako rybička | здоров как бык
+w ako ryba vo vode | как рыба в воде
+w kúpiť mačku vo vrecku | купить кота в мешке
+w robiť z komára somára | делать из мухи слона
+w hrať sa na mŕtveho chrobáka | прикидываться ничего не знающим
+w mať motýle v bruchu | бабочки в животе
+w španielska dedina | китайская грамота
+w nosiť drevo do lesa | ехать в Тулу со своим самоваром
+s Starý otec je stále zdravý ako rybička. | Дедушка всё ещё здоров как бык.
+s V novej práci sa cíti ako ryba vo vode. | На новой работе он чувствует себя как рыба в воде.
+s Nerob z komára somára! | Не делай из мухи слона!
+s Bez zmluvy kupuješ mačku vo vrecku. | Без договора ты покупаешь кота в мешке.
+s Matematika je pre mňa španielska dedina. | Математика для меня — китайская грамота.
+f Starý otec je stále zdravý ako ___. | rybička | rybičku, rybičky, rybičke | Дедушка всё ещё здоров как бык.
+f Nerob z komára ___! | somára | somár, somárom, somárovi | Не делай из мухи слона!
+f Matematika je pre mňa španielska ___. | dedina | dedinu, dediny, dedine | Математика для меня — китайская грамота.
+## Hovorové výrazy
+w fakt | правда, реально
+w hej | ага, да (разг.)
+w nekecaj | не болтай, не ври (разг.)
+w to je jedno | всё равно
+w čo ja viem | ну не знаю
+w pohoda | нормально, спокойно
+w mať toho plné zuby | быть сытым по горло
+w vravím ti | говорю тебе
+s Fakt? Nekecaj! | Правда? Да ладно!
+s Hej, pôjdem s tebou. | Ага, я пойду с тобой.
+s To je mi jedno. | Мне всё равно.
+s Mám toho plné zuby. | Я сыт этим по горло.
+s Všetko v pohode, nerob si starosti. | Всё нормально, не волнуйся.
+f To je mi ___. | jedno | jeden, jedna, jednu | Мне всё равно.
+f Mám toho plné ___. | zuby | zub, zubov, zuboch | Я сыт этим по горло.
+f Všetko v ___, nerob si starosti. | pohode | pohoda, pohodu, pohody | Всё нормально, не волнуйся.
 
 # 37 | B2 | Slovensko | Реалии: регионы, история, традиции | 🏰 ⛰️
 > **Немного фактов:**
@@ -452,6 +656,40 @@ s Každý región má svoje zvyky. | У каждого региона свои �
 f Na Štedrý večer jeme ___. | kapra | kapor, kaprovi, kaprom | В Сочельник мы едим карпа.
 f Na ___ noc je šibačka. | Veľkú | Veľká, Veľkej, Veľkou | На Пасху бывает шибачка.
 f Vianoce ___ v kruhu rodiny. | oslavujeme | oslavuje, oslavovať, oslávený | Рождество мы празднуем в кругу семьи.
+## Slovenská kuchyňa
+w bryndzové halušky | галушки с брынзой
+w kapustnica | капустняк (суп из квашеной капусты)
+w oštiepok | копчёный овечий сыр
+w lokše | картофельные лепёшки
+w vyprážaný syr | жареный сыр в панировке
+w žinčica | овечья сыворотка
+w salaš | пастушья ферма (колыба)
+w ochutnať | попробовать (на вкус)
+s Bryndzové halušky sú národné jedlo Slovenska. | Галушки с брынзой — национальное блюдо Словакии.
+s Na Vianoce varíme kapustnicu. | На Рождество мы варим капустняк.
+s Na salaši sme ochutnali oštiepok aj žinčicu. | На ферме мы попробовали копчёный сыр и сыворотку.
+s Vyprážaný syr s hranolčekmi je obľúbený obed. | Жареный сыр с картошкой фри — популярный обед.
+s Lokše sa jedia s husacou masťou. | Лепёшки едят с гусиным жиром.
+f Na Vianoce varíme ___. | kapustnicu | kapustnica, kapustnice, kapustnici | На Рождество мы варим капустняк.
+f Na ___ sme ochutnali oštiepok. | salaši | salaš, salašu, salašom | На ферме мы попробовали копчёный сыр.
+f Bryndzové halušky sú národné ___ Slovenska. | jedlo | jedla, jedlom, jedle | Галушки с брынзой — национальное блюдо Словакии.
+## Turistika
+w turistika | пеший туризм, походы
+w turistický chodník | туристическая тропа
+w značka | маркировка, знак
+w chata | горный приют, дача
+w vrchol | вершина
+w jaskyňa | пещера
+w horská služba | горноспасательная служба
+w výstup | восхождение, подъём
+s Ideme po červenej značke až na vrchol. | Мы идём по красной маркировке до самой вершины.
+s Výstup trvá asi štyri hodiny. | Подъём занимает около четырёх часов.
+s Prespíme na chate pod Kriváňom. | Переночуем в приюте под Криванем.
+s Na Slovensku je veľa jaskýň. | В Словакии много пещер.
+s Pri úraze volajte horskú službu. | При травме звоните в горноспасательную службу.
+f Ideme po červenej ___. | značke | značka, značku, značky | Мы идём по красной маркировке.
+f Prespíme na ___ pod Kriváňom. | chate | chata, chatu, chaty | Переночуем в приюте под Криванем.
+f Na Slovensku je veľa ___. | jaskýň | jaskyne, jaskyňa, jaskyniach | В Словакии много пещер.
 
 # 38 | B2 | Vedenie tímu | Руководство командой | 🧭 🏆
 > **Руководитель говорит иначе:**
@@ -514,6 +752,40 @@ s Záleží mi na dobrej pracovnej atmosfére. | Мне важна хороша�
 f Konflikt treba ___ hneď. | riešiť | riešim, riešil, riešenie | Конфликт нужно решать сразу.
 f Záleží mi ___ tíme. | na | o, v, pri | Мне важна команда.
 f Išlo len o ___. | nedorozumenie | nedorozumenia, nedorozumením, nedorozumení | Это было просто недоразумение.
+## Hodnotiaci rozhovor
+w hodnotiaci rozhovor | оценочное собеседование
+w plnenie cieľov | выполнение целей
+w kompetencie | компетенции
+w rozvoj | развитие
+w odmena | вознаграждение
+w napredovať | продвигаться, прогрессировать
+w očakávať | ожидать
+w oblasť | область, сфера
+s Raz ročne máme hodnotiaci rozhovor. | Раз в год у нас оценочное собеседование.
+s Ciele ste splnili na sto percent. | Вы выполнили цели на сто процентов.
+s V ktorej oblasti by ste sa chceli rozvíjať? | В какой области вы хотели бы развиваться?
+s Za výsledky dostanete odmenu. | За результаты вы получите вознаграждение.
+s Vidím, že rýchlo napredujete. | Я вижу, что вы быстро прогрессируете.
+f Raz ___ máme hodnotiaci rozhovor. | ročne | ročný, rok, roku | Раз в год у нас оценочное собеседование.
+f V ktorej ___ by ste sa chceli rozvíjať? | oblasti | oblasť, oblasťou, oblastí | В какой области вы хотели бы развиваться?
+f Za výsledky dostanete ___. | odmenu | odmena, odmeny, odmene | За результаты вы получите вознаграждение.
+## Nový kolega
+w nováčik | новичок
+w mentor | наставник
+w zaučiť | обучить (на месте)
+w oboznámiť sa | ознакомиться
+w firemná kultúra | корпоративная культура
+w prístupové údaje | данные для входа
+w predstaviť sa | представиться
+w obrátiť sa na | обратиться к
+s Toto je Michal, náš nováčik. | Это Михал, наш новичок.
+s Prvé dva týždne ťa bude zaúčať Peter. | Первые две недели тебя будет обучать Петер.
+s Oboznámte sa, prosím, s internými pravidlami. | Ознакомьтесь, пожалуйста, с внутренними правилами.
+s Prístupové údaje dostaneš e-mailom. | Данные для входа получишь по почте.
+s S otázkami sa môžeš obrátiť na mňa. | С вопросами можешь обращаться ко мне.
+f Prvé dva týždne ťa bude ___ Peter. | zaúčať | zaúča, zaučil, zaúčaj | Первые две недели тебя будет обучать Петер.
+f Oboznámte sa, prosím, s internými ___. | pravidlami | pravidlá, pravidiel, pravidlách | Ознакомьтесь, пожалуйста, с внутренними правилами.
+f S otázkami sa môžeš obrátiť na ___. | mňa | ma, mne, mnou | С вопросами можешь обращаться ко мне.
 
 # 39 | B2 | Reklamácie a sťažnosti | Претензии, жалобы, решение проблем | 🧾 🛠️
 > **reklamácia** — претензия по товару (ремонт, замена, возврат по гарантии), **sťažnosť** — жалоба (на услугу, сотрудника, шум...).
@@ -579,6 +851,40 @@ s Zabezpečíme, aby ste dostali tovar okamžite. | Мы обеспечим, ч�
 f Musíme ___ podobným chybám. | predísť | predídeme, predišiel, predchádzajúci | Мы должны предотвратить подобные ошибки.
 f Aká je ___ problému? | príčina | príčinu, príčiny, príčinou | Какова причина проблемы?
 f Systém zlyhal ___ chybe. | kvôli | pre, cez, za | Система дала сбой из-за ошибки.
+## Nákup cez internet
+w internetový obchod | интернет-магазин
+w odstúpiť od zmluvy | отказаться от договора
+w do štrnástich dní | в течение четырнадцати дней
+w zásielka | посылка, отправление
+w kuriér | курьер
+w sledovanie zásielky | отслеживание посылки
+w dobierka | наложенный платёж
+w vrátiť tovar | вернуть товар
+s Tovar kúpený cez internet môžete vrátiť do štrnástich dní. | Товар, купленный через интернет, можно вернуть в течение четырнадцати дней.
+s Od zmluvy môžete odstúpiť bez udania dôvodu. | Вы можете отказаться от договора без указания причины.
+s Zásielku doručí kuriér zajtra. | Посылку доставит курьер завтра.
+s Zaplatím na dobierku. | Я заплачу наложенным платежом.
+s Číslo na sledovanie zásielky vám pošleme e-mailom. | Номер для отслеживания посылки пришлём вам по почте.
+f Tovar môžete vrátiť do štrnástich ___. | dní | dni, dňoch, dňa | Товар можно вернуть в течение четырнадцати дней.
+f Od ___ môžete odstúpiť bez udania dôvodu. | zmluvy | zmluva, zmluvu, zmluve | Вы можете отказаться от договора без указания причины.
+f Zaplatím na ___. | dobierku | dobierka, dobierky, dobierke | Я заплачу наложенным платежом.
+## Servis a oprava
+w servis | сервис, мастерская
+w záručná oprava | гарантийный ремонт
+w náhradný diel | запчасть
+w odhad ceny | оценка стоимости
+w technik | техник
+w vymeniť batériu | заменить батарею
+w opravený | отремонтированный
+w nefungovať | не работать
+s Práčka nefunguje, zavolám servis. | Стиральная машина не работает, вызову мастера.
+s Oprava je v rámci záruky zadarmo. | Ремонт по гарантии бесплатный.
+s Čakáme na náhradný diel. | Мы ждём запчасть.
+s Technik príde medzi ôsmou a dvanástou. | Техник придёт между восемью и двенадцатью.
+s Telefón bude opravený do piatku. | Телефон будет отремонтирован до пятницы.
+f Čakáme na náhradný ___. | diel | dielu, dielom, diely | Мы ждём запчасть.
+f Technik príde medzi ___ a dvanástou. | ôsmou | osem, ôsmej, ôsma | Техник придёт между восемью и двенадцатью.
+f Telefón bude ___ do piatku. | opravený | opravená, opravené, opraviť | Телефон будет отремонтирован до пятницы.
 
 # 40 | B2 | Záverečné opakovanie | Итоговое повторение B2 | 🏁 🎖️
 > **Поздравляем — вы на финишной прямой!** Чек-лист уровня B2:
@@ -644,6 +950,40 @@ s Napokon by som chcel poďakovať všetkým. | Наконец, я хотел б
 f Postupujeme v súlade ___ zmluvou. | so | s, z, k | Мы действуем в соответствии с договором.
 f S ohľadom ___ situáciu sme termín posunuli. | na | o, k, za | С учётом ситуации мы перенесли срок.
 f Z ___ vyplýva, že plán je reálny. | uvedeného | uvedené, uvedenému, uvedeným | Из вышесказанного следует, что план реален.
+## Abstraktné pojmy
+w sloboda | свобода
+w spravodlivosť | справедливость
+w rovnosť | равенство
+w dôvera | доверие
+w bezpečnosť | безопасность
+w budúcnosť | будущее
+w hodnota | ценность
+w úcta | уважение
+s Sloboda prejavu je základné právo. | Свобода слова — основное право.
+s Dôvera sa buduje roky. | Доверие строится годами.
+s Bezpečnosť zamestnancov je pre nás na prvom mieste. | Безопасность сотрудников для нас на первом месте.
+s Verím v lepšiu budúcnosť. | Я верю в лучшее будущее.
+s Rodina je pre mňa najväčšia hodnota. | Семья для меня — самая большая ценность.
+f Sloboda ___ je základné právo. | prejavu | prejav, prejavom, prejave | Свобода слова — основное право.
+f Verím v lepšiu ___. | budúcnosť | budúcnosti, budúcnosťou, budúci | Я верю в лучшее будущее.
+f Rodina je pre mňa najväčšia ___. | hodnota | hodnotu, hodnoty, hodnote | Семья для меня — самая большая ценность.
+## Formálne a hovorové
+w obdržať | получить (офиц.)
+w zakúpiť | приобрести (офиц.)
+w želať si | желать (офиц.)
+w zahájiť | начать, открыть (офиц.)
+w nápomocný | полезный, готовый помочь
+w informovať sa | осведомиться, узнать
+w uskutočniť sa | состояться
+w ukončiť | завершить
+s Vašu žiadosť sme obdržali včera. | Ваше заявление мы получили вчера.
+s Lístky si môžete zakúpiť online. | Билеты можно приобрести онлайн.
+s Konferencia sa uskutoční v máji. | Конференция состоится в мае.
+s Ak si želáte, môžeme vás informovať e-mailom. | Если желаете, мы можем сообщить вам по электронной почте.
+s Radi vám budeme nápomocní. | Мы будем рады вам помочь.
+f Vašu žiadosť sme ___ včera. | obdržali | obdržať, obdržíme, obdržal | Ваше заявление мы получили вчера.
+f Konferencia sa ___ v máji. | uskutoční | uskutočniť, uskutočnil, uskutočnia | Конференция состоится в мае.
+f Ak si ___, môžeme vás informovať e-mailom. | želáte | želať, želám, želal | Если желаете, мы можем сообщить вам по почте.
 
 # 44 | B2 | Slovesá a predložky | Ловушки: глаголы с «чужими» предлогами и падежами | 🧷 🎯
 > Самые коварные ошибки на B2 — предлоги и падежи после глаголов: по-русски одно, по-словацки другое.
