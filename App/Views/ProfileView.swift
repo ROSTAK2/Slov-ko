@@ -24,6 +24,8 @@ struct ProfileView: View {
                         Text("20 XP — нормально").tag(20)
                         Text("30 XP — серьёзно").tag(30)
                         Text("50 XP — интенсив").tag(50)
+                        Text("80 XP — очень интенсивно").tag(80)
+                        Text("120 XP — марафон").tag(120)
                     }
                 }
 

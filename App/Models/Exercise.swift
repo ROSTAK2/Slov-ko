@@ -122,11 +122,16 @@ enum ExerciseFactory {
     /// `known` — слова, которые уже есть в словаре ученика (остальные помечаются как новые).
     /// `speaking` — можно ли давать упражнения на произношение.
     static func make(lesson: Lesson, unitWords: [WordPair], allWords: [WordPair],
-                     unitSentences: [SentencePair], known: Set<String>, speaking: Bool) -> [Exercise] {
+                     unitSentences: [SentencePair], known: Set<String>, speaking: Bool,
+                     tier: Int = 1) -> [Exercise] {
         let pool = unitWords.shuffled() + allWords.shuffled()
         let sentencePool = unitSentences + lesson.sentences
         if lesson.isReview {
             return review(lesson: lesson, pool: pool, sentencePool: sentencePool, speaking: speaking)
+        }
+        if tier >= 2 {
+            return tiered(lesson: lesson, pool: pool, sentencePool: sentencePool,
+                          speaking: speaking, hard: tier >= 3)
         }
 
         let words = lesson.words.shuffled()
@@ -157,6 +162,53 @@ enum ExerciseFactory {
         }
         body += fillExercises(Array(lesson.fills.prefix(3)))
         return head + body.shuffled()
+    }
+
+    /// Уровни 2 и 3 урока: больше письма и аудирования; на уровне 3 — без подсказок
+    /// и с бо́льшим числом лишних плиток.
+    static func tiered(lesson: Lesson, pool: [WordPair], sentencePool: [SentencePair],
+                       speaking: Bool, hard: Bool) -> [Exercise] {
+        let words = lesson.words.shuffled()
+        var out: [Exercise] = []
+        for (i, w) in words.prefix(5).enumerated() {
+            switch (i, hard) {
+            case (0, false): out.append(choice(w, toSlovak: true, pool: pool))
+            case (2, _): out.append(listenChoice(w, pool: pool))
+            default: out.append(typeWord(w))
+            }
+        }
+        let skTiles = sentencePool.flatMap { tokens($0.sk) }
+        let ruTiles = sentencePool.flatMap { tokens($0.ru) }
+        let extra = hard ? 5 : 3
+        for (i, s) in lesson.sentences.shuffled().prefix(hard ? 6 : 5).enumerated() {
+            switch i % 5 {
+            case 0: out.append(buildSlovak(s, tilePool: skTiles, listening: false, extra: extra))
+            case 1: out.append(dictation(s))
+            case 2: out.append(hard ? buildSlovak(s, tilePool: skTiles, listening: true, extra: extra)
+                                    : buildRussian(s, tilePool: ruTiles))
+            case 3: out.append(sentenceChoice(s, tilePool: skTiles) ?? dictation(s))
+            default: out.append(tokens(s.sk).count <= 9 ? dictation(s) : buildRussian(s, tilePool: ruTiles))
+            }
+        }
+        if speaking {
+            let short = lesson.sentences.filter { tokens($0.sk).count <= 8 }.shuffled()
+            for s in short.prefix(hard ? 2 : 1) { out.append(speak(s)) }
+        }
+        let fills = lesson.fills.shuffled()
+        for (i, f) in fills.prefix(3).enumerated() {
+            out.append(i == 1 || hard ? (spotError(f) ?? fill(f)) : fill(f))
+        }
+        let matchable = distinctPairs(Array(words.dropFirst(5)) + Array(words.prefix(2)))
+        let first = matchable.count >= 3 ? [match(Array(matchable.prefix(5)), audio: true)] : []
+        var result = first + out.shuffled()
+        if hard {
+            // Уровень 3 — без подсказок: всё по памяти.
+            for i in result.indices where result[i].kind != .speak {
+                result[i].hints = nil
+                result[i].isNew = false
+            }
+        }
+        return result
     }
 
     /// «Повторение» в конце раздела: всё вперемешку, больше письма и аудирования.
@@ -313,14 +365,14 @@ enum ExerciseFactory {
         return e
     }
 
-    static func buildSlovak(_ s: SentencePair, tilePool: [String], listening: Bool) -> Exercise {
+    static func buildSlovak(_ s: SentencePair, tilePool: [String], listening: Bool, extra: Int = 3) -> Exercise {
         let answerTokens = tokens(s.sk)
         var e = Exercise(kind: .build, instruction: listening ? "Нажмите на то, что услышите" : "Переведите на словацкий")
         e.prompt = listening ? "" : s.ru
         e.listening = listening
         e.promptAudio = listening ? s.sk : nil
         e.autoplay = listening
-        e.options = (answerTokens + distractors(for: answerTokens, from: tilePool, count: 3)).shuffled()
+        e.options = (answerTokens + distractors(for: answerTokens, from: tilePool, count: extra)).shuffled()
         e.optionsSlovak = true
         e.answer = answerTokens.joined(separator: " ")
         e.answerIsSlovak = true

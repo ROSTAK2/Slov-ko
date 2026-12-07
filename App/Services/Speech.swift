@@ -53,7 +53,7 @@ final class Speech {
         return false
     }
 
-    func speak(_ text: String, slow: Bool = false) {
+    func speak(_ text: String, slow: Bool = false, pitch: Float = 1) {
         let clean = Self.pronounceable(text)
         guard !clean.trimmingCharacters(in: .whitespaces).isEmpty else { return }
         let session = AVAudioSession.sharedInstance()
@@ -67,6 +67,7 @@ final class Speech {
         let utterance = AVSpeechUtterance(string: clean)
         utterance.voice = voice
         utterance.rate = slow ? rate * 0.6 : rate
+        utterance.pitchMultiplier = pitch
         synthesizer.speak(utterance)
     }
 

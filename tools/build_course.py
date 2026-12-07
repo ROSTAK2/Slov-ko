@@ -136,10 +136,62 @@ def annotate(sentence, chunks, where, errors):
     sentence["ruw"] = ru_words
 
 
+# ---------- истории ----------
+
+STORY_RE = re.compile(r"^# (\d+) \| (.+?) \| (.+)$")
+
+
+def parse_stories(path, stories, errors):
+    story = None
+    for n, raw in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        line = raw.strip()
+        where = f"{path.name}:{n}"
+        if not line:
+            continue
+        m = STORY_RE.match(line)
+        if m:
+            story = {"id": f"s{m[1]}", "title": m[2].strip(), "titleRu": m[3].strip(), "steps": []}
+            stories[int(m[1])] = (story, where)
+        elif line.startswith("#"):
+            continue
+        elif story is None:
+            errors.append(f"{where}: строка вне истории")
+        elif line.startswith("?"):
+            parts = [x.strip() for x in line[1:].split("|")]
+            if len(parts) != 3:
+                errors.append(f"{where}: вопрос: «? вопрос | ответ | неверные, варианты»")
+                continue
+            options = [o.strip() for o in parts[2].split(",") if o.strip()]
+            if parts[1] in options or len(options) < 1:
+                errors.append(f"{where}: ответ среди неверных вариантов или нет вариантов")
+            story["steps"].append({"question": parts[0], "answer": parts[1], "options": options})
+        else:
+            speaker, text = (line.split(":", 1) + [""])[:2] if ":" in line.split("|")[0] else ("", line)
+            parts = [x.strip() for x in text.split("|")]
+            if len(parts) != 2 or not all(parts):
+                errors.append(f"{where}: реплика: «Имя: текст | перевод»")
+                continue
+            step = {"sk": parts[0], "ru": parts[1]}
+            if speaker.strip():
+                step["speaker"] = speaker.strip()
+            story["steps"].append(step)
+
+
 def main():
     units, errors = [], []
     for path in sorted((ROOT / "content").glob("*.txt")):
         parse_course(path, units, errors)
+    stories = {}
+    for path in sorted((ROOT / "content" / "stories").glob("*.txt")):
+        parse_stories(path, stories, errors)
+    unit_ids = {u["id"] for u in units}
+    for uid, (story, where) in stories.items():
+        if uid not in unit_ids:
+            errors.append(f"{where}: нет раздела {uid}")
+        elif not any("question" in st for st in story["steps"]):
+            errors.append(f"{where}: в истории нет вопросов")
+        else:
+            next(u for u in units if u["id"] == uid)["story"] = story
     alignments, tips = {}, {}
     for path in sorted((ROOT / "content" / "hints").glob("*.txt")):
         parse_hints(path, alignments, tips, errors)
@@ -221,6 +273,7 @@ def main():
     out.write_text(json.dumps(course, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     lessons = sum(len(u["lessons"]) for u in units)
     words = sum(len(l["words"]) for u in units for l in u["lessons"] if not l.get("review"))
+    print(f"Историй: {sum(1 for u in units if u.get('story'))}")
     print(f"OK: {len(units)} разделов, {lessons} уроков (вкл. повторения), {words} слов, "
           f"словарь подсказок {len(dict_sk)}/{len(dict_ru)} → {out.name}")
     if missing_align or missing_tips:

@@ -9,6 +9,8 @@ enum LessonKind {
 final class LessonSession: ObservableObject {
     let lesson: Lesson
     let kind: LessonKind
+    /// Уровень прохода урока (1–3).
+    let tier: Int
     let totalCount: Int
     let startedAt = Date()
 
@@ -28,9 +30,10 @@ final class LessonSession: ObservableObject {
     var lastAnswer = ""
     var rewarded = false
 
-    init(lesson: Lesson, exercises: [Exercise], kind: LessonKind) {
+    init(lesson: Lesson, exercises: [Exercise], kind: LessonKind, tier: Int = 1) {
         self.lesson = lesson
         self.kind = kind
+        self.tier = tier
         self.queue = exercises
         self.totalCount = max(exercises.count, 1)
     }
@@ -41,7 +44,7 @@ final class LessonSession: ObservableObject {
 
     var xpEarned: Int {
         switch kind {
-        case .course, .ai: return 10 + (mistakes == 0 ? 5 : 0)
+        case .course, .ai: return 10 + (tier - 1) * 3 + (mistakes == 0 ? 5 : 0)
         case .practice: return 5
         }
     }
@@ -154,8 +157,8 @@ struct LessonView: View {
     @State private var lastHearts = Int.max
     @State private var showHearts = false
 
-    init(lesson: Lesson, exercises: [Exercise], kind: LessonKind) {
-        _session = StateObject(wrappedValue: LessonSession(lesson: lesson, exercises: exercises, kind: kind))
+    init(lesson: Lesson, exercises: [Exercise], kind: LessonKind, tier: Int = 1) {
+        _session = StateObject(wrappedValue: LessonSession(lesson: lesson, exercises: exercises, kind: kind, tier: tier))
     }
 
     var body: some View {
@@ -506,6 +509,10 @@ struct LessonCompleteView: View {
 
     private var headline: String {
         if session.kind == .practice { return "Тренировка завершена!" }
+        if session.kind == .course && !session.lesson.isReview {
+            if session.tier >= 3 { return session.mistakes == 0 ? "Легенда! Без ошибок 👑" : "Урок освоен полностью! 👑" }
+            if session.tier == 2 { return "Уровень 2 из 3 пройден!" }
+        }
         return session.mistakes == 0 ? "Без единой ошибки!" : "Урок пройден!"
     }
 
@@ -521,7 +528,7 @@ struct LessonCompleteView: View {
         SoundFX.shared.play(.complete)
         switch session.kind {
         case .course:
-            store.completeLesson(session.lesson, xp: session.xpEarned, markCompleted: true)
+            store.completeLesson(session.lesson, xp: session.xpEarned, markCompleted: true, tier: session.tier)
             session.newWordMistakes.forEach { store.markWeak($0) }
         case .ai:
             store.completeLesson(session.lesson, xp: session.xpEarned, markCompleted: false)

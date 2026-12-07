@@ -42,6 +42,26 @@ struct Lesson: Codable, Identifiable, Hashable {
     var isReview: Bool { review == true }
 }
 
+/// Шаг истории: реплика (speaker + sk + ru) или вопрос на понимание.
+struct StoryStep: Codable, Hashable {
+    var speaker: String? = nil
+    var sk: String? = nil
+    var ru: String? = nil
+    var question: String? = nil
+    var answer: String? = nil
+    var options: [String]? = nil
+
+    var isQuestion: Bool { question != nil }
+}
+
+/// Короткая история-диалог к разделу: чтение + аудирование + вопросы.
+struct Story: Codable, Hashable, Identifiable {
+    var id: String
+    var title: String
+    var titleRu: String
+    var steps: [StoryStep]
+}
+
 struct CourseUnit: Codable, Identifiable {
     var id: Int
     var level: String
@@ -54,6 +74,7 @@ struct CourseUnit: Codable, Identifiable {
     var art: String? = nil
     /// Номер на карте (по порядку); id не меняется, на нём держится прогресс.
     var number: Int? = nil
+    var story: Story? = nil
 
     var displayNumber: Int { number ?? id }
 }
@@ -102,13 +123,37 @@ final class CourseStore: ObservableObject {
         units.first { unit in unit.lessons.contains { $0.id == lessonID } }
     }
 
-    /// Первый непройденный урок — «текущий» на карте.
+    /// «Текущий» урок на карте — первый непройденный ПОСЛЕ самого дальнего пройденного.
+    /// Так новые уроки, добавленные в уже пройденные разделы, не отбрасывают ученика назад:
+    /// они просто становятся открытыми.
     func currentLessonID(completed: Set<String>) -> String? {
-        allLessons.first { !completed.contains($0.id) }?.id
+        let lastDone = allLessons.lastIndex { completed.contains($0.id) } ?? -1
+        if lastDone + 1 < allLessons.count,
+           let next = allLessons[(lastDone + 1)...].first(where: { !completed.contains($0.id) }) {
+            return next.id
+        }
+        return allLessons.first { !completed.contains($0.id) }?.id
     }
 
     func isUnlocked(_ lessonID: String, completed: Set<String>, unlockAll: Bool) -> Bool {
-        unlockAll || completed.contains(lessonID) || currentLessonID(completed: completed) == lessonID
+        if unlockAll || completed.contains(lessonID) { return true }
+        guard let current = currentLessonID(completed: completed),
+              let currentIndex = allLessons.firstIndex(where: { $0.id == current }),
+              let index = allLessons.firstIndex(where: { $0.id == lessonID }) else { return false }
+        return index <= currentIndex
+    }
+
+    /// История раздела открывается, когда пройдены все обычные уроки раздела.
+    func isStoryUnlocked(_ unit: CourseUnit, completed: Set<String>, unlockAll: Bool) -> Bool {
+        unlockAll || unit.lessons.filter { !$0.isReview }.allSatisfy { completed.contains($0.id) }
+    }
+
+    static let levelOrder = ["A1", "A2", "B1", "B2"]
+
+    /// Разделы, которые нужно пройти до цели (уровень включительно).
+    func units(upTo goal: String) -> [CourseUnit] {
+        let limit = Self.levelOrder.firstIndex(of: goal) ?? (Self.levelOrder.count - 1)
+        return units.filter { (Self.levelOrder.firstIndex(of: $0.level) ?? 0) <= limit }
     }
 
     /// «A1 · раздел 5 из 44» — где ученик сейчас.

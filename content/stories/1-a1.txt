@@ -1,0 +1,129 @@
+# Истории к разделам. Формат:
+#   # номер_раздела | Название по-словацки | Название по-русски
+#   Имя: реплика по-словацки | перевод
+#   ? вопрос на понимание | правильный ответ | неверный, варианты
+
+# 1 | Ahoj, ja som Ivan | Привет, я Иван
+Ivan: Dobrý deň! | Добрый день!
+Jana: Dobrý deň! Ako sa máte? | Добрый день! Как у вас дела?
+Ivan: Ďakujem, dobre. Ja som Ivan. | Спасибо, хорошо. Я Иван.
+Jana: Teší ma, ja som Jana. | Очень приятно, я Яна.
+? Как зовут девушку? | Яна | Анна, Петра
+Ivan: Ty si študentka? | Ты студентка?
+Jana: Áno, som študentka. A ty? | Да, я студентка. А ты?
+Ivan: Nie, nie som študent. | Нет, я не студент.
+? Иван — студент? | Нет | Да, Неизвестно
+Jana: Dovidenia, Ivan! | До свидания, Иван!
+Ivan: Ahoj, Jana! Pekný deň! | Пока, Яна! Хорошего дня!
+
+# 2 | Hovoríš po slovensky? | Ты говоришь по-словацки?
+Marek: Ahoj! Odkiaľ si? | Привет! Откуда ты?
+Olena: Som z Ukrajiny, z Kyjeva. | Я из Украины, из Киева.
+Marek: Hovoríš po slovensky? | Ты говоришь по-словацки?
+Olena: Trochu. Hovorím po rusky a po anglicky. | Немного. Я говорю по-русски и по-английски.
+? Откуда Олена? | Из Украины | Из России, Из Чехии
+Marek: Ja som Slovák. Bývam v Bratislave. | Я словак. Я живу в Братиславе.
+Olena: Ja tu teraz študujem. | А я здесь сейчас учусь.
+Marek: Rozumieš mi? | Ты меня понимаешь?
+Olena: Áno, ale hovor, prosím, pomaly. | Да, но говори, пожалуйста, медленно.
+? О чём просит Олена? | Говорить медленно | Говорить по-английски, Говорить громче
+
+# 3 | Kedy je porada? | Когда совещание?
+Šéf: Dobré ráno, Peter! Koľko je hodín? | Доброе утро, Петер! Который час?
+Peter: Je osem hodín. | Восемь часов.
+Šéf: V pondelok máme poradu. | В понедельник у нас совещание.
+Peter: O koľkej? | Во сколько?
+Šéf: O pol desiatej. | В половине десятого.
+? Когда совещание? | В понедельник | Во вторник, В пятницу
+Peter: A v piatok pracujem do piatej? | А в пятницу я работаю до пяти?
+Šéf: Nie, v piatok končíme o tretej. | Нет, в пятницу мы заканчиваем в три.
+Peter: Super, ďakujem! | Супер, спасибо!
+? До скольки работают в пятницу? | До трёх | До пяти, До девяти
+
+# 4 | Moja rodina | Моя семья
+Anna: Máš veľkú rodinu? | У тебя большая семья?
+Ivan: Áno. Mám brata a dve sestry. | Да. У меня есть брат и две сестры.
+Anna: A čo robí tvoj brat? | А чем занимается твой брат?
+Ivan: Môj brat je inžinier. Pracuje v Prahe. | Мой брат — инженер. Он работает в Праге.
+? Кем работает брат Ивана? | Инженером | Врачом, Учителем
+Anna: Ja mám malú rodinu. Mám iba mamu a psa. | А у меня маленькая семья. Только мама и собака.
+Ivan: Ako sa volá tvoj pes? | Как зовут твою собаку?
+Anna: Rex. Je starý, ale veľmi milý. | Рекс. Он старый, но очень милый.
+? Какой у Анны пёс? | Старый и милый | Молодой и большой, Маленький и злой
+
+# 5 | Kde je pošta? | Где почта?
+Turista: Prepáčte, kde je pošta? | Извините, где почта?
+Pani: Pošta je na námestí. | Почта на площади.
+Turista: Je to ďaleko? | Это далеко?
+Pani: Nie, je to blízko. Choďte rovno a potom doľava. | Нет, это близко. Идите прямо, а потом налево.
+? Где почта? | На площади | Рядом с вокзалом, На Главной улице
+Turista: A je tu niekde lekáreň? | А здесь где-нибудь есть аптека?
+Pani: Áno, lekáreň je vedľa banky, oproti pošte. | Да, аптека рядом с банком, напротив почты.
+Turista: Ďakujem veľmi pekne! | Большое спасибо!
+? Где аптека? | Рядом с банком | На вокзале, За школой
+
+# 6 | V kaviarni | В кафе
+Čašník: Dobrý deň, čo si dáte? | Добрый день, что будете?
+Lucia: Dám si kávu s mliekom. | Я возьму кофе с молоком.
+Tomáš: A ja čaj a polievku. | А я — чай и суп.
+Čašník: Polievka dnes nie je, žiaľ. | Супа сегодня, к сожалению, нет.
+Tomáš: Tak si dám šalát. | Тогда я возьму салат.
+? Что заказала Луция? | Кофе с молоком | Чай, Суп
+Lucia: Zaplatíme, prosím. Môžem platiť kartou? | Счёт, пожалуйста. Можно оплатить картой?
+Čašník: Samozrejme. | Конечно.
+? Почему Томаш взял салат? | Супа не было | Он не ест мясо, Салат дешевле
+
+# 7 | Petrov deň | День Петера
+Peter: Vstávam o šiestej, lebo začínam skoro. | Я встаю в шесть, потому что рано начинаю.
+Peter: Ráno sa umývam, obliekam sa a raňajkujem doma. | Утром я умываюсь, одеваюсь и завтракаю дома.
+Peter: Do práce chodím pešo. | На работу я хожу пешком.
+? Во сколько встаёт Петер? | В шесть | В семь, В восемь
+Peter: Večer varím večeru a čítam knihu. | Вечером я готовлю ужин и читаю книгу.
+Peter: Niekedy pozerám film, ale nikdy nepijem kávu večer. | Иногда я смотрю фильм, но никогда не пью кофе вечером.
+? Чего Петер никогда не делает вечером? | Не пьёт кофе | Не читает, Не готовит
+
+# 8 | Nová kolegyňa | Новая коллега
+Šéf: Toto je Mária, naša nová kolegyňa. | Это Мария, наша новая коллега.
+Mária: Dobrý deň, teší ma. | Добрый день, очень приятно.
+Ivan: Teší ma. Aké je vaše povolanie? | Очень приятно. Какая у вас профессия?
+Mária: Som účtovníčka. A vy? | Я бухгалтер. А вы?
+Ivan: Pracujem ako programátor. | Я работаю программистом.
+? Кем работает Мария? | Бухгалтером | Программистом, Врачом
+Šéf: Mária pracuje s vami v kancelárii. | Мария работает с вами в офисе.
+Ivan: Výborne! Obedujeme o dvanástej. | Отлично! Мы обедаем в двенадцать.
+? Во сколько обед? | В двенадцать | В час, В одиннадцать
+
+# 9 | Tlačiareň nefunguje | Принтер не работает
+Ivan: Prepáčte, môžete mi pomôcť? | Извините, можете мне помочь?
+Zuzana: Samozrejme. Čo potrebujete? | Конечно. Что вам нужно?
+Ivan: Musím vytlačiť dokument, ale tlačiareň nefunguje. | Мне нужно распечатать документ, но принтер не работает.
+? Какая проблема у Ивана? | Не работает принтер | Он забыл пароль, Нет бумаги
+Zuzana: Je tam papier? | Там есть бумага?
+Ivan: Áno, papier je v tlačiarni. | Да, бумага в принтере.
+Zuzana: Tak zavolám technika. Mohli by ste chvíľu počkať? | Тогда я позвоню технику. Не могли бы вы немного подождать?
+Ivan: Áno, žiadny problém. Ďakujem! | Да, без проблем. Спасибо!
+? Что сделает Зузана? | Позвонит технику | Распечатает документ, Купит бумагу
+
+# 10 | Na kurze slovenčiny | На курсе словацкого
+Lektorka: Dobrý deň! Ako sa voláte? | Добрый день! Как вас зовут?
+Olena: Volám sa Olena. Som začiatočníčka. | Меня зовут Олена. Я начинающая.
+Lektorka: Prečo sa učíte po slovensky? | Почему вы учите словацкий?
+Olena: Budúci rok chcem študovať na univerzite v Bratislave. | В следующем году я хочу учиться в университете в Братиславе.
+? Зачем Олена учит словацкий? | Хочет учиться в университете | Хочет работать в банке, Едет в отпуск
+Lektorka: Výborne. Kurz je v pondelok a v stredu o šiestej. | Отлично. Курс в понедельник и в среду в шесть.
+Olena: Máme aj domácu úlohu? | У нас есть и домашнее задание?
+Lektorka: Áno, každý deň. Bez práce nie sú koláče! | Да, каждый день. Без труда не выловишь и рыбку из пруда!
+? Когда проходит курс? | В понедельник и в среду | Во вторник и в четверг, Каждый день
+
+# 41 | Úžasné jahody | Потрясающая клубника
+Ivan: Dobrý deň, kde je tu obchod? | Добрый день, где здесь магазин?
+Predavač: Obchod je hneď tu, vedľa pošty. | Магазин прямо здесь, рядом с почтой.
+Ivan: Chcem kúpiť čerstvý chlieb a ovocie. | Я хочу купить свежий хлеб и фрукты.
+? Какой хлеб хочет Иван? | Свежий | Черствый, Белый
+Predavač: Chlieb je čerstvý, z rána. A jahody sú úžasné! | Хлеб свежий, утренний. А клубника потрясающая!
+Ivan: Úžasné? To je dobré, alebo zlé? | Потрясающая? Это хорошо или плохо?
+Predavač: Dobré! Úžasný znamená veľmi dobrý. | Хорошо! «Úžasný» значит «очень хороший».
+? Что значит «úžasný»? | Потрясающий | Ужасный, Обычный
+Ivan: Ďakujem! A kde je tu záchod? | Спасибо! А где здесь туалет?
+Predavač: Záchod je vzadu. Pozor, schody! | Туалет сзади. Осторожно, ступеньки!
+? Что значит «Pozor!»? | Осторожно! | Позор!, Стоп!

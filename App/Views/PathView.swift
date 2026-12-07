@@ -93,10 +93,31 @@ struct VoiceBanner: View {
     }
 }
 
+/// Запуск урока с карты: какой урок и какой уровень прохода (1–3).
+struct LessonStart: Identifiable {
+    let id = UUID()
+    let lesson: Lesson
+    let tier: Int
+}
+
+/// Элемент тропинки раздела: урок или история.
+enum PathItem: Identifiable {
+    case lesson(Lesson)
+    case story(Story)
+
+    var id: String {
+        switch self {
+        case .lesson(let lesson): return lesson.id
+        case .story(let story): return "story-" + story.id
+        }
+    }
+}
+
 struct PathView: View {
     @EnvironmentObject var store: ProgressStore
     @EnvironmentObject var course: CourseStore
-    @State private var activeLesson: Lesson?
+    @State private var activeLesson: LessonStart?
+    @State private var activeStory: Story?
     @State private var guideUnit: CourseUnit?
     @State private var noHeartsAlert = false
 
@@ -108,6 +129,9 @@ struct PathView: View {
                     if course.units.isEmpty {
                         Text("Курс не найден в приложении.").padding(40)
                     }
+                    PlanCard()
+                        .padding(.horizontal, 16)
+                        .padding(.top, 14)
                     ForEach(Array(course.units.enumerated()), id: \.element.id) { unitIndex, unit in
                         if unitIndex == 0 || course.units[unitIndex - 1].level != unit.level {
                             LevelDivider(level: unit.level)
@@ -118,24 +142,33 @@ struct PathView: View {
                                 .padding(.horizontal, 16)
                                 .padding(.top, 20)
                                 .padding(.bottom, 18)
-                            ForEach(Array(unit.lessons.enumerated()), id: \.element.id) { index, lesson in
+                            ForEach(Array(items(for: unit).enumerated()), id: \.element.id) { index, item in
                                 let swing = zigzag(index) * (unit.id.isMultiple(of: 2) ? -1 : 1)
                                 ZStack {
                                     if index == 1, let art = unit.art {
                                         UnitArt(art: art, color: Theme.unitColor(unit.id))
                                             .offset(x: swing > 0 ? -110 : 110, y: 44)
                                     }
-                                    LessonNode(
-                                        lesson: lesson,
-                                        color: Theme.unitColor(unit.id),
-                                        status: status(of: lesson, current: current)
-                                    ) {
-                                        open(lesson)
+                                    switch item {
+                                    case .lesson(let lesson):
+                                        LessonNode(
+                                            lesson: lesson,
+                                            color: Theme.unitColor(unit.id),
+                                            status: status(of: lesson, current: current),
+                                            level: store.lessonLevel(lesson.id)
+                                        ) {
+                                            open(lesson)
+                                        }
+                                        .offset(x: swing)
+                                    case .story(let story):
+                                        StoryNode(story: story, status: storyStatus(unit, story)) {
+                                            openStory(unit, story)
+                                        }
+                                        .offset(x: swing)
                                     }
-                                    .offset(x: swing)
                                 }
                                 .padding(.vertical, 10)
-                                .id(lesson.id)
+                                .id(item.id)
                             }
                         }
                         .padding(.bottom, 16)
@@ -196,8 +229,13 @@ struct PathView: View {
                 }
             }
         }
-        .fullScreenCover(item: $activeLesson) { lesson in
-            LessonView(lesson: lesson, exercises: exercises(for: lesson), kind: .course)
+        .fullScreenCover(item: $activeLesson) { start in
+            LessonView(lesson: start.lesson, exercises: exercises(for: start.lesson, tier: start.tier),
+                       kind: .course, tier: start.tier)
+                .environmentObject(store)
+        }
+        .fullScreenCover(item: $activeStory) { story in
+            StoryView(story: story)
                 .environmentObject(store)
         }
         .sheet(item: $guideUnit) { unit in
@@ -238,10 +276,43 @@ struct PathView: View {
             return
         }
         SoundFX.shared.play(.pop)
-        activeLesson = lesson
+        // Пройденный урок открывается на следующем уровне (до 3-го), «Повторение» — всегда одно.
+        let tier = lesson.isReview ? 1 : min(3, store.lessonLevel(lesson.id) + 1)
+        activeLesson = LessonStart(lesson: lesson, tier: tier)
     }
 
-    private func exercises(for lesson: Lesson) -> [Exercise] {
+    /// Уроки раздела + история перед «Повторением».
+    private func items(for unit: CourseUnit) -> [PathItem] {
+        var out: [PathItem] = []
+        for lesson in unit.lessons {
+            if lesson.isReview, let story = unit.story {
+                out.append(.story(story))
+            }
+            out.append(.lesson(lesson))
+        }
+        if let story = unit.story, !unit.lessons.contains(where: { $0.isReview }) {
+            out.append(.story(story))
+        }
+        return out
+    }
+
+    private func storyStatus(_ unit: CourseUnit, _ story: Story) -> LessonNode.Status {
+        if store.state.completedStories.contains(story.id) { return .done }
+        return course.isStoryUnlocked(unit, completed: store.state.completedLessons, unlockAll: store.state.unlockAll)
+            ? .current : .locked
+    }
+
+    private func openStory(_ unit: CourseUnit, _ story: Story) {
+        guard course.isStoryUnlocked(unit, completed: store.state.completedLessons, unlockAll: store.state.unlockAll)
+                || store.state.completedStories.contains(story.id) else {
+            Haptics.error()
+            return
+        }
+        SoundFX.shared.play(.pop)
+        activeStory = story
+    }
+
+    private func exercises(for lesson: Lesson, tier: Int) -> [Exercise] {
         let unit = course.unit(containing: lesson.id)
         return ExerciseFactory.make(
             lesson: lesson,
@@ -249,7 +320,8 @@ struct PathView: View {
             allWords: course.allWords,
             unitSentences: unit?.lessons.filter { !$0.isReview }.flatMap { $0.sentences } ?? [],
             known: Set(store.state.cards.keys),
-            speaking: store.speakingAllowed
+            speaking: store.speakingAllowed,
+            tier: tier
         )
     }
 
@@ -424,6 +496,8 @@ struct LessonNode: View {
     let lesson: Lesson
     let color: Color
     let status: Status
+    /// Уровень урока 0–3 (как короны в Duolingo).
+    var level: Int = 0
     let onTap: () -> Void
     @State private var bounce = false
     @State private var pulse = false
@@ -448,6 +522,9 @@ struct LessonNode: View {
                     .foregroundColor(status == .locked ? Color(.systemGray) : .white)
             }
             .buttonStyle(NodeButtonStyle(fill: fill))
+            .overlay(alignment: .topTrailing) {
+                levelBadge.offset(x: 10, y: -6)
+            }
             .background(
                 ZStack {
                     if status == .current {
@@ -474,17 +551,46 @@ struct LessonNode: View {
         .frame(maxWidth: .infinity)
     }
 
+    private var mastered: Bool { lesson.isReview || level >= 3 }
+
     private var fill: Color {
         switch status {
         case .locked: return Theme.locked
-        case .done: return Theme.gold
+        case .done: return mastered ? Theme.gold : color
         default: return color
+        }
+    }
+
+    /// Три точки: сколько уровней урока пройдено; корона — урок освоен полностью.
+    @ViewBuilder
+    private var levelBadge: some View {
+        if !lesson.isReview && level > 0 {
+            if level >= 3 {
+                Image(systemName: "crown.fill")
+                    .font(.system(size: 11, weight: .heavy))
+                    .foregroundColor(.white)
+                    .frame(width: 26, height: 26)
+                    .background(Circle().fill(Theme.orange))
+                    .overlay(Circle().stroke(Color.white, lineWidth: 2))
+            } else {
+                HStack(spacing: 3) {
+                    ForEach(0..<3, id: \.self) { i in
+                        Circle()
+                            .fill(i < level ? Theme.gold : Color(.systemGray4))
+                            .frame(width: 6, height: 6)
+                    }
+                }
+                .padding(.horizontal, 6)
+                .padding(.vertical, 5)
+                .background(Capsule().fill(Color(.systemBackground)))
+                .overlay(Capsule().stroke(Color(.systemGray4), lineWidth: 1.5))
+            }
         }
     }
 
     private var icon: String {
         switch status {
-        case .done: return lesson.isReview ? "crown.fill" : "checkmark"
+        case .done: return mastered ? "crown.fill" : "checkmark"
         case .current: return lesson.isReview ? "dumbbell.fill" : "star.fill"
         case .open: return lesson.isReview ? "dumbbell.fill" : "play.fill"
         case .locked: return "lock.fill"
@@ -544,5 +650,31 @@ struct GuideView: View {
                 }
             }
         }
+    }
+}
+
+
+/// Узел истории на тропинке.
+struct StoryNode: View {
+    let story: Story
+    let status: LessonNode.Status
+    let onTap: () -> Void
+
+    var body: some View {
+        VStack(spacing: 6) {
+            Button(action: onTap) {
+                Image(systemName: status == .locked ? "lock.fill" : (status == .done ? "book.closed.fill" : "book.fill"))
+                    .font(.system(size: 26, weight: .heavy))
+                    .foregroundColor(status == .locked ? Color(.systemGray) : .white)
+            }
+            .buttonStyle(NodeButtonStyle(fill: status == .locked ? Theme.locked : (status == .done ? Theme.gold : Theme.orange)))
+            Text("История: \(story.title)")
+                .font(.caption.weight(.semibold))
+                .foregroundColor(status == .locked ? .secondary : .primary)
+                .lineLimit(1)
+                .padding(.top, 8)
+                .frame(maxWidth: 200)
+        }
+        .frame(maxWidth: .infinity)
     }
 }

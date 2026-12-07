@@ -41,6 +41,13 @@ struct AppState: Codable {
     /// "gemini" (бесплатный ключ Google) или "claude" (платный ключ Anthropic).
     var tutorProvider: String = "gemini"
     var geminiModel: String = "gemini-flash-latest"
+    /// Уровень урока: 1–3 прохода с усложнением (как короны в Duolingo).
+    var lessonLevels: [String: Int] = [:]
+    var completedStories: Set<String> = []
+    /// Сколько уроков и историй пройдено по дням — для расчёта темпа.
+    var activityByDay: [String: Int] = [:]
+    var goalLevel: String = "B2"
+    var goalDate: Date? = nil
 
     init() {}
 
@@ -73,6 +80,11 @@ struct AppState: Codable {
         blitzBest = try c.decodeIfPresent(Int.self, forKey: .blitzBest) ?? d.blitzBest
         tutorProvider = try c.decodeIfPresent(String.self, forKey: .tutorProvider) ?? d.tutorProvider
         geminiModel = try c.decodeIfPresent(String.self, forKey: .geminiModel) ?? d.geminiModel
+        lessonLevels = try c.decodeIfPresent([String: Int].self, forKey: .lessonLevels) ?? d.lessonLevels
+        completedStories = try c.decodeIfPresent(Set<String>.self, forKey: .completedStories) ?? d.completedStories
+        activityByDay = try c.decodeIfPresent([String: Int].self, forKey: .activityByDay) ?? d.activityByDay
+        goalLevel = try c.decodeIfPresent(String.self, forKey: .goalLevel) ?? d.goalLevel
+        goalDate = try c.decodeIfPresent(Date.self, forKey: .goalDate) ?? d.goalDate
     }
 }
 
@@ -201,9 +213,26 @@ final class ProgressStore: ObservableObject {
 
     // MARK: - Уроки
 
-    func completeLesson(_ lesson: Lesson, xp: Int, markCompleted: Bool) {
+    /// Уровень урока 0–3. Пройденные до появления уровней уроки считаются уровнем 1.
+    func lessonLevel(_ id: String) -> Int {
+        max(state.lessonLevels[id] ?? 0, state.completedLessons.contains(id) ? 1 : 0)
+    }
+
+    func completeStory(_ story: Story, xp: Int) {
         var s = state
-        if markCompleted { s.completedLessons.insert(lesson.id) }
+        s.completedStories.insert(story.id)
+        s.activityByDay[Self.dayKey(), default: 0] += 1
+        state = s
+        addXP(xp)
+    }
+
+    func completeLesson(_ lesson: Lesson, xp: Int, markCompleted: Bool, tier: Int = 1) {
+        var s = state
+        if markCompleted {
+            s.completedLessons.insert(lesson.id)
+            s.lessonLevels[lesson.id] = max(s.lessonLevels[lesson.id] ?? 0, min(3, tier))
+            s.activityByDay[Self.dayKey(), default: 0] += 1
+        }
         let firstDue = Date().addingTimeInterval(12 * 3600)
         for w in lesson.words where s.cards[w.sk] == nil {
             s.cards[w.sk] = Card(sk: w.sk, ru: w.ru, interval: 0, ease: 2.5, due: firstDue, reps: 0, lapses: 0)
@@ -319,6 +348,8 @@ final class ProgressStore: ObservableObject {
         fresh.tutorModel = state.tutorModel
         fresh.tutorProvider = state.tutorProvider
         fresh.geminiModel = state.geminiModel
+        fresh.goalLevel = state.goalLevel
+        fresh.goalDate = state.goalDate
         fresh.speechRate = state.speechRate
         fresh.soundsOn = state.soundsOn
         fresh.heartsNotify = state.heartsNotify
