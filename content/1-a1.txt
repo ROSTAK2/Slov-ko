@@ -67,6 +67,40 @@ s Som z Ukrajiny. | Я из Украины.
 f Prepáčte, ako sa ___? | voláte | volám, volá, volajú | Извините, как вас зовут?
 f Ja sa ___ Peter. | volám | voláš, volá, voláte | Меня зовут Петер.
 f Odkiaľ ___ ty? | si | som, sú, sme | Откуда ты?
+## Zdvorilosť
+w dobrú noc | спокойной ночи
+w maj sa | пока, всего хорошего
+w vitajte | добро пожаловать
+w nech sa páči | пожалуйста (вот, возьмите)
+w niet za čo | не за что
+w s dovolením | разрешите
+w ospravedlňujem sa | прошу прощения
+w čau | привет, пока (разг.)
+s Dobrú noc, mama! | Спокойной ночи, мама!
+s Vitajte na Slovensku! | Добро пожаловать в Словакию!
+s Nech sa páči, tu je káva. | Пожалуйста, вот кофе.
+s Ďakujem, niet za čo. | Спасибо, не за что.
+s Čau, maj sa! | Пока, всего хорошего!
+f ___ na Slovensku! | Vitajte | Vitajú, Víta, Vitať | Добро пожаловать в Словакию!
+f Ďakujem! — Niet za ___. | čo | čím, kto, ako | Спасибо! — Не за что.
+f Dobrú ___, deti! | noc | noci, nocou, nociam | Спокойной ночи, дети!
+## Otázky
+w čo | что
+w ako | как
+w prečo | почему
+w kedy | когда
+w koľko | сколько
+w aký | какой
+w ktorý | который
+w ešte | ещё
+s Čo je to? | Что это?
+s Ako sa voláš? | Как тебя зовут?
+s Prečo si tu? | Почему ты здесь?
+s Kedy si doma? | Когда ты дома?
+s Koľko máš rokov? | Сколько тебе лет?
+f ___ sa voláš? | Ako | Čo, Kto, Kde | Как тебя зовут?
+f ___ rokov máš? | Koľko | Kedy, Ako, Aký | Сколько тебе лет?
+f ___ je to? Ivan. | Kto | Čo, Ako, Kde | Кто это? Иван.
 
 # 2 | A1 | Ľudia a jazyky | Языки, национальности, спряжение глаголов | 🗣️ 🌍
 > **Настоящее время.** Окончания у всех глаголов похожи: **-m, -š, —, -me, -te**, а в 3-м лице мн. числа — разные:
@@ -130,6 +164,40 @@ s Teraz študujem na univerzite. | Сейчас я учусь в универс�
 f Kde ___ ty? | bývaš | bývam, býva, bývajú | Где ты живёшь?
 f Ja ___ v kancelárii. | pracujem | pracuješ, pracuje, pracujú | Я работаю в офисе.
 f Oni ___ na univerzite. | študujú | študuje, študujem, študujeme | Они учатся в университете.
+## Susedné krajiny
+w Nemecko | Германия
+w Rakúsko | Австрия
+w Poľsko | Польша
+w Maďarsko | Венгрия
+w nemčina | немецкий язык
+w angličtina | английский язык
+w slovenčina | словацкий язык
+w susedný | соседний
+s Slovensko má päť susedných krajín. | У Словакии пять соседних стран.
+s Rakúsko je vedľa Slovenska. | Австрия рядом со Словакией.
+s V Maďarsku hovoria po maďarsky. | В Венгрии говорят по-венгерски.
+s Nemčina je ťažká, ale užitočná. | Немецкий трудный, но полезный.
+s Učím sa slovenčinu a angličtinu. | Я учу словацкий и английский.
+f Bývam v ___. | Poľsku | Poľsko, Poľska, Poľskom | Я живу в Польше.
+f Učím sa ___ a slovenčinu. | angličtinu | angličtina, angličtine, angličtiny | Я учу английский и словацкий.
+f Rakúsko je vedľa ___. | Slovenska | Slovensko, Slovensku, Slovenskom | Австрия рядом со Словакией.
+## Počuť a vidieť
+w počuť | слышать
+w vidieť | видеть
+w pýtať sa | спрашивать
+w čakať | ждать
+w volať | звать, звонить
+w poznať | знать (кого-то)
+w myslieť | думать
+w zopakovať | повторить
+s Prepáčte, nepočujem vás. | Извините, я вас не слышу.
+s Vidíš ten dom? | Ты видишь этот дом?
+s Poznáš Janu? | Ты знаешь Яну?
+s Čakám na kamaráta. | Я жду друга.
+s Môžete to zopakovať, prosím? | Можете это повторить, пожалуйста?
+f Ja ___ Petra. | poznám | poznáš, pozná, poznajú | Я знаю Петра.
+f Oni ___ na autobus. | čakajú | čaká, čakám, čakáš | Они ждут автобус.
+f Ty ma ___? | počuješ | počujem, počuje, počujú | Ты меня слышишь?
 
 # 3 | A1 | Čísla a čas | Числа, время, дни недели | 🕐 📅
 > **Числа 0–20:** nula, jeden, dva, tri, štyri, päť, šesť, sedem, osem, deväť, desať, jedenásť, dvanásť, trinásť, štrnásť, pätnásť, šestnásť, sedemnásť, osemnásť, devätnásť, dvadsať.
@@ -193,6 +261,40 @@ s V nedeľu odpočívam. | В воскресенье я отдыхаю.
 f Prídem v ___. | sobotu | sobota, soboty, sobote | Я приду в субботу.
 f ___ štvrtok mám voľno. | Vo | V, Na, O | В четверг у меня выходной.
 f V ___ pracujem z domu. | stredu | streda, strede, stredy | В среду я работаю из дома.
+## Mesiace
+w január | январь
+w február | февраль
+w marec | март
+w apríl | апрель
+w máj | май
+w jún | июнь
+w júl | июль
+w august | август
+s Narodil som sa v januári. | Я родился в январе.
+s V marci začína jar. | В марте начинается весна.
+s Moje narodeniny sú v júni. | Мой день рождения в июне.
+s V júli a v auguste je leto. | В июле и в августе лето.
+s Kurz trvá od februára do mája. | Курс длится с февраля по май.
+f Narodil som sa v ___. | apríli | apríl, apríla, aprílom | Я родился в апреле.
+f Kurz trvá do ___. | mája | máj, máji, májom | Курс длится до мая.
+f V ___ je leto. | júli | júl, júla, júlom | В июле лето.
+## Ročné obdobia
+w jar | весна
+w leto | лето
+w jeseň | осень
+w zima | зима, холод
+w tridsať | тридцать
+w päťdesiat | пятьдесят
+w päťsto | пятьсот
+w dvesto | двести
+s V lete je teplo, v zime je zima. | Летом тепло, зимой холодно.
+s Na jeseň začína škola. | Осенью начинается школа.
+s Nájom stojí päťsto eur. | Аренда стоит пятьсот евро.
+s Mám tridsať rokov. | Мне тридцать лет.
+s Telefón stojí dvesto eur. | Телефон стоит двести евро.
+f V ___ je teplo. | lete | leto, leta, letom | Летом тепло.
+f Na ___ prší. | jeseň | jesene, jeseňou, jeseni | Осенью идёт дождь.
+f V ___ sneží. | zime | zima, zimu, zimy | Зимой идёт снег.
 
 # 4 | A1 | Rodina | Семья, глагол mať, мой и твой | 👨‍👩‍👧 🏡
 > **mať** (иметь) заменяет русское «у меня есть»: **mám, máš, má, máme, máte, majú**. Отрицание — **nemám** (у меня нет).
@@ -256,6 +358,40 @@ s Máš pekný dom. | У тебя красивый дом.
 f Moja mama je ___. | milá | milý, milé, milí | Моя мама милая.
 f To je ___ mesto. | veľké | veľký, veľká, veľkí | Это большой город.
 f Môj brat je ___. | vysoký | vysoká, vysoké, vysokí | Мой брат высокий.
+## Celá rodina
+w starý otec | дедушка
+w stará mama | бабушка
+w strýko | дядя
+w teta | тётя
+w bratranec | двоюродный брат
+w sesternica | двоюродная сестра
+w vnuk | внук
+w rodičia | родители
+s Moji rodičia bývajú v Kyjeve. | Мои родители живут в Киеве.
+s Stará mama varí výbornú polievku. | Бабушка готовит отличный суп.
+s Mám dvoch bratrancov. | У меня два двоюродных брата.
+s Moja teta je učiteľka. | Моя тётя — учительница.
+s Starý otec má osemdesiat rokov. | Дедушке восемьдесят лет.
+f Moji ___ bývajú v meste. | rodičia | rodičov, rodičom, rodič | Мои родители живут в городе.
+f Navštívim ___. | tetu | teta, tety, tete | Я навещу тётю.
+f Mám dvoch ___. | bratrancov | bratranci, bratranec, bratrancom | У меня два двоюродных брата.
+## Nálada
+w krásny | красивый, прекрасный
+w škaredý | некрасивый
+w dobrý | хороший, добрый
+w zlý | плохой, злой
+w šťastný | счастливый
+w smutný | грустный
+w unavený | усталый
+w veselý | весёлый
+s Dnes som veľmi unavený. | Сегодня я очень устал.
+s Moja sestra je vždy veselá. | Моя сестра всегда весёлая.
+s Prečo si smutná? | Почему ты грустная?
+s Je to krásny deň. | Это прекрасный день.
+s Pes nie je zlý, je dobrý. | Собака не злая, она добрая.
+f Mama je ___. | šťastná | šťastný, šťastné, šťastní | Мама счастлива.
+f Sme veľmi ___. | unavení | unavený, unavená, unavené | Мы очень устали.
+f To je ___ mesto. | krásne | krásny, krásna, krásni | Это красивый город.
 
 # 5 | A1 | V meste | Город: где? куда? предлоги | 🏙️ 🗺️
 > **Где?** — **kde?** → **v / na** + местный падеж: v Bratislav**e**, v bank**e**, v mest**e**, na pošt**e**, na stanic**i**.
@@ -319,6 +455,40 @@ s Počkám ťa pred školou. | Я подожду тебя перед школо�
 f Hľadám ___. | poštu | pošta, pošte, pošty | Я ищу почту.
 f Lekáreň je vedľa ___. | banky | banka, banke, banku | Аптека рядом с банком.
 f Čakám pred ___. | školou | škola, škole, školu | Жду перед школой.
+## Budovy v meste
+w kostol | церковь
+w múzeum | музей
+w divadlo | театр
+w kino | кино, кинотеатр
+w park | парк
+w hotel | гостиница
+w radnica | ратуша
+w most | мост
+s Kino je vedľa parku. | Кинотеатр рядом с парком.
+s V meste je pekný kostol. | В городе красивая церковь.
+s Ideme do divadla. | Мы идём в театр.
+s Hotel je pri moste. | Гостиница у моста.
+s Múzeum je v pondelok zatvorené. | Музей в понедельник закрыт.
+f Ideme do ___. | kina | kino, kine, kinom | Мы идём в кино.
+f Sme v ___. | parku | park, parkom, parky | Мы в парке.
+f Hotel je pri ___. | moste | most, mosta, mostom | Гостиница у моста.
+## Ako sa dostanem?
+w dostať sa | добраться
+w zahnúť | повернуть
+w križovatka | перекрёсток
+w semafor | светофор
+w roh | угол
+w až | до (самого)
+w cez | через
+w približne | примерно
+s Ako sa dostanem na stanicu? | Как мне добраться до вокзала?
+s Na križovatke zahnite doprava. | На перекрёстке поверните направо.
+s Choďte až k semaforu. | Идите до самого светофора.
+s Obchod je za rohom. | Магазин за углом.
+s Je to približne päť minút pešo. | Это примерно пять минут пешком.
+f Na ___ zahnite doľava. | križovatke | križovatka, križovatku, križovatky | На перекрёстке поверните налево.
+f Obchod je za ___. | rohom | roh, rohu, rohy | Магазин за углом.
+f Ako sa ___ do centra? | dostanem | dostať, dostane, dostanú | Как мне добраться до центра?
 
 # 6 | A1 | Jedlo a nákupy | Еда, магазин, винительный падеж, chcieť | 🥐 🛒
 > **chcieť** (хотеть): **chcem, chceš, chce, chceme, chcete, chcú**.
@@ -381,6 +551,40 @@ s Obed je o dvanástej. | Обед в двенадцать.
 f Dám si ___. | polievku | polievka, polievky, polievke | Я возьму суп.
 f Chcela ___ som kávu. | by | bi, aby, sa | Я бы хотела кофе.
 f Môžem ___ účet? | dostať | dostanem, dostane, dostaň | Можно получить счёт?
+## Na trhu
+w jablko | яблоко
+w hruška | груша
+w zemiaky | картофель
+w paradajka | помидор
+w uhorka | огурец
+w cibuľa | лук
+w kilo | килограмм
+w kus | кусок, штука
+s Kilo jabĺk, prosím. | Килограмм яблок, пожалуйста.
+s Koľko stoja paradajky? | Сколько стоят помидоры?
+s Dám si dve uhorky. | Я возьму два огурца.
+s Zemiaky sú lacné. | Картофель дешёвый.
+s Kus koláča, prosím. | Кусок пирога, пожалуйста.
+f Kilo ___, prosím. | jabĺk | jablká, jablko, jablkami | Килограмм яблок, пожалуйста.
+f Dám si dve ___. | uhorky | uhorka, uhoriek, uhorku | Я возьму два огурца.
+f Koľko ___ paradajky? | stoja | stojí, stojím, stojíš | Сколько стоят помидоры?
+## V kuchyni
+w piecť | печь
+w krájať | резать
+w soľ | соль
+w cukor | сахар
+w olej | растительное масло
+w vajce | яйцо
+w ryža | рис
+w hrniec | кастрюля
+s Potrebujem soľ a cukor. | Мне нужны соль и сахар.
+s Krájam cibuľu. | Я режу лук.
+s Ryža je v hrnci. | Рис в кастрюле.
+s Na raňajky mám dve vajcia. | На завтрак у меня два яйца.
+s Mama pečie koláč. | Мама печёт пирог.
+f Ryža je v ___. | hrnci | hrniec, hrnca, hrncom | Рис в кастрюле.
+f Mám dve ___. | vajcia | vajce, vajec, vajciam | У меня два яйца.
+f Potrebujem ___. | soľ | soli, soľou, soliam | Мне нужна соль.
 
 # 7 | A1 | Môj deň | Распорядок дня, возвратные глаголы | ☀️ ⏰
 > **sa / si** — отдельные слова, а не окончание «-ся»:
@@ -443,6 +647,40 @@ s Každý deň chodím na prechádzku. | Каждый день я хожу на 
 f Nikdy ___ mäso. | nejem | jem, ješ, jedia | Я никогда не ем мясо.
 f Ja večer ___ doma. | odpočívam | odpočívaš, odpočíva, odpočívajú | Вечером я отдыхаю дома.
 f My často ___ do kina. | chodíme | chodím, chodia, chodí | Мы часто ходим в кино.
+## Domáce práce
+w umývať riad | мыть посуду
+w vysávať | пылесосить
+w prať | стирать
+w žehliť | гладить (бельё)
+w nakupovať | ходить за покупками
+w vyniesť smeti | вынести мусор
+w poriadok | порядок
+w čistý | чистый
+s V sobotu vysávam a umývam riad. | В субботу я пылесошу и мою посуду.
+s Dnes musím prať. | Сегодня мне нужно стирать.
+s Kto vynesie smeti? | Кто вынесет мусор?
+s V kuchyni je poriadok. | На кухне порядок.
+s Nerád žehlím. | Я не люблю гладить.
+f Ja ___ riad. | umývam | umývaš, umýva, umývajú | Я мою посуду.
+f Musím ___ smeti. | vyniesť | vyniesol, vynesiem, vynes | Мне нужно вынести мусор.
+f Kuchyňa je ___. | čistá | čistý, čisté, čistí | Кухня чистая.
+## Ako často?
+w dopoludnia | до обеда
+w popoludní | после обеда
+w o polnoci | в полночь
+w cez týždeň | в течение недели
+w raz | один раз
+w dvakrát | два раза
+w zvyčajne | обычно
+w občas | время от времени
+s Zvyčajne vstávam o siedmej. | Обычно я встаю в семь.
+s Popoludní som v práci. | После обеда я на работе.
+s Do posilňovne chodím dvakrát týždenne. | В спортзал я хожу два раза в неделю.
+s Občas pozerám futbal. | Время от времени я смотрю футбол.
+s Cez týždeň nemám čas. | В течение недели у меня нет времени.
+f Chodím plávať ___ týždenne. | dvakrát | dva, dvoch, druhý | Я хожу плавать два раза в неделю.
+f ___ vstávam o šiestej. | Zvyčajne | Zvyčajný, Zvyk, Zvyčajná | Обычно я встаю в шесть.
+f ___ som v práci. | Popoludní | Popoludnie, Poludnie, Popoludňajší | После обеда я на работе.
 
 # 8 | A1 | Práca a povolania | Профессии, творительный падеж | 💼 👩‍💻
 > **Профессии** имеют мужскую и женскую форму: učiteľ — učiteľ**ka**, lekár — lekár**ka**, programátor — programátor**ka**, predavač — predavač**ka**.
@@ -506,6 +744,40 @@ s Dnes robím nadčas. | Сегодня я работаю сверхурочно
 f Zajtra mám ___. | voľno | voľna, voľnu, voľnom | Завтра у меня выходной.
 f Idem na ___. | dovolenku | dovolenka, dovolenky, dovolenke | Я ухожу в отпуск.
 f Pracujem na rannú ___. | zmenu | zmena, zmene, zmeny | Я работаю в утреннюю смену.
+## Ďalšie povolania
+w kuchár | повар
+w čašníčka | официантка
+w opatrovateľka | сиделка
+w robotník | рабочий
+w šofér | шофёр
+w skladník | кладовщик
+w upratovačka | уборщица
+w elektrikár | электрик
+s Môj kamarát pracuje ako kuchár. | Мой друг работает поваром.
+s Hľadáme skladníka na ranné zmeny. | Ищем кладовщика на утренние смены.
+s Opatrovateľka pracuje v Rakúsku. | Сиделка работает в Австрии.
+s Elektrikár príde zajtra. | Электрик придёт завтра.
+s Robotníci začínajú o šiestej. | Рабочие начинают в шесть.
+f Hľadáme ___. | skladníka | skladník, skladníkovi, skladníkom | Ищем кладовщика.
+f Pracujem ako ___. | opatrovateľka | opatrovateľku, opatrovateľky, opatrovateľkou | Я работаю сиделкой.
+f ___ začínajú o šiestej. | Robotníci | Robotník, Robotníkov, Robotníkom | Рабочие начинают в шесть.
+## Bezpečnosť v práci
+w šatňa | раздевалка
+w uniforma | униформа
+w prestávka | перерыв
+w pracovisko | рабочее место
+w vedúci | руководитель, начальник
+w školenie | обучение, инструктаж
+w bezpečnosť | безопасность
+w rukavice | перчатки
+s Šatňa je na prízemí. | Раздевалка на первом этаже.
+s V práci nosím uniformu a rukavice. | На работе я ношу униформу и перчатки.
+s Vedúci zmeny je pán Kováč. | Начальник смены — господин Ковач.
+s Zajtra máme školenie o bezpečnosti. | Завтра у нас инструктаж по безопасности.
+s Prestávka je o desiatej. | Перерыв в десять.
+f Nosím ___. | uniformu | uniforma, uniformy, uniforme | Я ношу униформу.
+f Máme školenie o ___. | bezpečnosti | bezpečnosť, bezpečnosťou, bezpečný | У нас инструктаж по безопасности.
+f Šatňa je na ___. | prízemí | prízemie, prízemia, prízemím | Раздевалка на первом этаже.
 
 # 9 | A1 | V kancelárii | Офис, модальные глаголы, вежливые просьбы | 🖨️ 📎
 > **Модальные глаголы** + инфинитив:
@@ -570,6 +842,40 @@ s Počkám na vašu odpoveď. | Я подожду вашего ответа.
 f Mám jednu ___. | otázku | otázka, otázky, otázke | У меня один вопрос.
 f To nie je ___. | problém | problému, problémom, probléme | Это не проблема.
 f Čakám na ___ odpoveď. | vašu | váš, vaša, vaše | Жду вашего ответа.
+## Počítač
+w notebook | ноутбук
+w myš | мышь (компьютерная)
+w klávesnica | клавиатура
+w obrazovka | экран
+w súbor | файл
+w uložiť | сохранить
+w pripojenie | подключение
+w tlačiť | печатать
+s Musím uložiť súbor. | Мне нужно сохранить файл.
+s Internetové pripojenie nefunguje. | Интернет-подключение не работает.
+s Obrazovka je príliš malá. | Экран слишком маленький.
+s Môžem si požičať myš? | Можно одолжить мышь?
+s Notebook je na stole. | Ноутбук на столе.
+f Musím ___ súbor. | uložiť | uložím, uložil, uloženie | Мне нужно сохранить файл.
+f Pracujem na ___. | notebooku | notebook, notebookom, notebooky | Я работаю на ноутбуке.
+f Neviem nájsť ten ___. | súbor | súboru, súborom, súbore | Я не могу найти этот файл.
+## Smiem?
+w smieť | сметь, можно
+w chcieť | хотеть
+w mať rád | любить
+w potrebovať | нуждаться
+w dovolené | разрешено
+w fajčiť | курить
+w vstúpiť | войти
+w viac | больше
+s Smiem vstúpiť? | Можно войти?
+s Tu je fajčenie zakázané. | Здесь курение запрещено.
+s Je tu dovolené parkovať? | Здесь разрешено парковаться?
+s Potrebujem viac času. | Мне нужно больше времени.
+s Mám rád svoju prácu. | Я люблю свою работу.
+f ___ vstúpiť? | Smiem | Smieť, Smie, Smú | Можно войти?
+f Tu sa nesmie ___. | fajčiť | fajčím, fajčí, fajčenie | Здесь нельзя курить.
+f Potrebujem viac ___. | času | čas, časom, čase | Мне нужно больше времени.
 
 # 10 | A1 | Škola a štúdium | Учёба, множественное число | 🎓 📚
 > **Множественное число** (именительный падеж):
@@ -635,6 +941,40 @@ s Po kurze dostanem certifikát. | После курса я получу сер�
 f Prihlásil som ___ na kurz. | sa | si, ma, mi | Я записался на курс.
 f Kurz je pre ___. | začiatočníkov | začiatočníci, začiatočník, začiatočníkom | Курс для начинающих.
 f Mám certifikát zo ___. | slovenčiny | slovenčina, slovenčinu, slovenčine | У меня сертификат по словацкому.
+## V triede
+w tabuľa | доска
+w zošit | тетрадь
+w učebnica | учебник
+w slovník | словарь
+w ceruzka | карандаш
+w strana | страница
+w cvičenie | упражнение
+w pravidlo | правило
+s Otvorte učebnicu na strane desať. | Откройте учебник на странице десять.
+s Napíšte to do zošita. | Напишите это в тетрадь.
+s Pozrite sa na tabuľu. | Посмотрите на доску.
+s Toto cvičenie je ľahké. | Это упражнение лёгкое.
+s Potrebujem dobrý slovník. | Мне нужен хороший словарь.
+f Napíšte to do ___. | zošita | zošit, zošite, zošitom | Напишите это в тетрадь.
+f Otvorte učebnicu na ___ päť. | strane | strana, stranu, strany | Откройте учебник на странице пять.
+f Pozrite sa na ___. | tabuľu | tabuľa, tabule, tabuli | Посмотрите на доску.
+## Skúška
+w test | тест
+w známka | оценка
+w jednotka | «единица» — лучшая оценка (как наша пятёрка)
+w prepadnúť | провалиться (на экзамене)
+w uspieť | успешно сдать
+w pripravovať sa | готовиться
+w termín skúšky | дата экзамена
+w ťahák | шпаргалка
+s Z testu mám jednotku. | За тест у меня пятёрка.
+s Pripravujem sa na skúšku. | Я готовлюсь к экзамену.
+s Bojím sa, že prepadnem. | Боюсь, что провалюсь.
+s Termín skúšky je v piatok. | Дата экзамена — в пятницу.
+s Na skúške sa nesmie používať ťahák. | На экзамене нельзя пользоваться шпаргалкой.
+f Pripravujem sa ___ skúšku. | na | k, o, za | Я готовлюсь к экзамену.
+f Mám dobrú ___. | známku | známka, známky, známke | У меня хорошая оценка.
+f Dúfam, že ___. | uspejem | uspieť, uspel, uspeje | Надеюсь, что сдам.
 
 # 41 | A1 | Falošní priatelia | Ловушки: слова, похожие на русские | ⚠️ 🎭
 > **Ложные друзья** — слова, которые звучат почти как русские, но значат другое. На них русскоговорящие ошибаются чаще всего.

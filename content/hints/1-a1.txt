@@ -28,6 +28,22 @@ a Som = Я | z Ukrajiny = из Украины
 h Prepáčte, ako sa ___? => «Prepáčte» — вежливая форма, значит и дальше на «vy»: ako sa volá**te**?
 h Ja sa ___ Peter. => volať sa: ja sa volá**m**, ty sa voláš, on sa volá. Дословно «я себя зову».
 h Odkiaľ ___ ty? => С «ty» — **si**: Odkiaľ si?
+a Dobrú noc = Спокойной ночи | mama = мама
+a Vitajte = Добро пожаловать | na Slovensku = в Словакию
+a Nech sa páči = Пожалуйста | tu je = вот | káva = кофе
+a Ďakujem = Спасибо | niet za čo = не за что
+a Čau = Пока | maj sa = всего хорошего
+h ___ na Slovensku! => «Добро пожаловать» вежливо — **vitajte** (к одному другу — vitaj).
+h Ďakujem! — Niet za ___. => Устойчивое выражение: niet za **čo** — «не за что».
+h Dobrú ___, deti! => Пожелание — винительный: dobr**ú** noc (noc — женский род, не меняется).
+a Čo = Что | je to = это
+a Ako = Как | sa voláš = тебя зовут
+a Prečo = Почему | si tu = ты здесь
+a Kedy = Когда | si doma = ты дома
+a Koľko = Сколько | máš = тебе | rokov = лет
+h ___ sa voláš? => «Как тебя зовут?» — **Ako** sa voláš? (дословно «как себя зовёшь»).
+h ___ rokov máš? => «Сколько» = **koľko**.
+h ___ je to? Ivan. => О человеке спрашивают **kto** (кто), о вещи — čo (что).
 
 # 2
 a Hovoríte = Вы говорите | po anglicky = по-английски
@@ -54,6 +70,22 @@ a Teraz = Сейчас | študujem = я учусь | na univerzite = в унив
 h Kde ___ ty? => bývať: ja bývam, ty býva**š**, on býva.
 h Ja ___ v kancelárii. => Глаголы на -ovať: pracovať → prac**ujem** (я работаю).
 h Oni ___ na univerzite. => študovať → oni štud**ujú**.
+a Slovensko má = У Словакии | päť = пять | susedných krajín = соседних стран
+a Rakúsko = Австрия | je = (есть — глагол «быть») | vedľa Slovenska = рядом со Словакией
+a V Maďarsku = В Венгрии | hovoria = говорят | po maďarsky = по-венгерски
+a Nemčina = Немецкий | je = (есть — глагол «быть») | ťažká = трудный | ale = но | užitočná = полезный
+a Učím sa = Я учу | slovenčinu = словацкий | a = и | angličtinu = английский
+h Bývam v ___. => «Где?» — v + местный падеж: Poľsko → v Poľsk**u**.
+h Učím sa ___ a slovenčinu. => učiť sa + винительный: angličtina → angličtin**u**.
+h Rakúsko je vedľa ___. => vedľa + родительный: Slovensko → Slovensk**a**.
+a Prepáčte = Извините | nepočujem = я не слышу | vás = вас
+a Vidíš = Ты видишь | ten = этот | dom = дом
+a Poznáš = Ты знаешь | Janu = Яну
+a Čakám na = Я жду | kamaráta = друга
+a Môžete = Можете | to = это | zopakovať = повторить | prosím = пожалуйста
+h Ja ___ Petra. => poznať: ja pozná**m**, ty poznáš, on pozná, oni poznajú.
+h Oni ___ na autobus. => С «oni» у глаголов на -ať — **-ajú**: čaka**jú**.
+h Ty ma ___? => počuť: ja počujem, ty poču**ješ**, on počuje.
 
 # 3
 a Mám = Мне | dvadsaťpäť = двадцать пять | rokov = лет
@@ -80,6 +112,22 @@ a V nedeľu = В воскресенье | odpočívam = я отдыхаю
 h Prídem v ___. => «В какой день» — v + винительный: sobota → v sobot**u**.
 h ___ štvrtok mám voľno. => Перед «št» говорят **vo** — так легче произнести: vo štvrtok.
 h V ___ pracujem z domu. => streda → v stred**u** (винительный, как «в среду»).
+a Narodil som sa = Я родился | v januári = в январе
+a V marci = В марте | začína = начинается | jar = весна
+a Moje = Мой | narodeniny = день рождения | sú = (есть — глагол «быть») | v júni = в июне
+a V júli = В июле | a = и | v auguste = в августе | je = (есть — глагол «быть») | leto = лето
+a Kurz = Курс | trvá = длится | od februára = с февраля | do mája = по май
+h Narodil som sa v ___. => «В каком месяце» — v + местный: apríl → v aprí**li**.
+h Kurz trvá do ___. => do + родительный: máj → do máj**a**.
+h V ___ je leto. => v + местный: júl → v júl**i**.
+a V lete = Летом | je teplo = тепло | v zime = зимой | je zima = холодно
+a Na jeseň = Осенью | začína = начинается | škola = школа
+a Nájom = Аренда | stojí = стоит | päťsto = пятьсот | eur = евро
+a Mám = Мне | tridsať = тридцать | rokov = лет
+a Telefón = Телефон | stojí = стоит | dvesto = двести | eur = евро
+h V ___ je teplo. => «Летом» = v let**e** (v + местный падеж).
+h Na ___ prší. => «Осенью» = na **jeseň** (na + винительный, слово не меняется).
+h V ___ sneží. => «Зимой» = v zim**e** (v + местный падеж).
 
 # 4
 a Toto = Это | je = (есть — глагол «быть») | moja = моя | rodina = семья
@@ -106,6 +154,22 @@ a Máš = У тебя | pekný = красивый | dom = дом
 h Moja mama je ___. => mama — женский род → окончание **-á**: mil**á**.
 h To je ___ mesto. => mesto — средний род → окончание **-é**: veľk**é**.
 h Môj brat je ___. => brat — мужской род → **-ý**: vysok**ý**.
+a Moji = Мои | rodičia = родители | bývajú = живут | v Kyjeve = в Киеве
+a Stará mama = Бабушка | varí = готовит | výbornú = отличный | polievku = суп
+a Mám = У меня | dvoch bratrancov = два двоюродных брата
+a Moja = Моя | teta = тётя | je = (есть — глагол «быть») | učiteľka = учительница
+a Starý otec má = Дедушке | osemdesiat = восемьдесят | rokov = лет
+h Moji ___ bývajú v meste. => Подлежащее — именительный мн. ч.: **rodičia**.
+h Navštívim ___. => navštíviť + винительный: teta → tet**u**.
+h Mám dvoch ___. => О людях после dvaja/dvoch — родительный мн. ч.: bratranc**ov**.
+a Dnes = Сегодня | som = я | veľmi = очень | unavený = устал
+a Moja = Моя | sestra = сестра | je = (есть — глагол «быть») | vždy = всегда | veselá = весёлая
+a Prečo = Почему | si = ты | smutná = грустная
+a Je to = Это | krásny = прекрасный | deň = день
+a Pes = Собака | nie je = не | zlý = злая | je = она | dobrý = добрая
+h Mama je ___. => mama — женский род → šťastn**á**.
+h Sme veľmi ___. => «Мы» (мужчины или смешанная группа) → окончание **-í**: unaven**í**.
+h To je ___ mesto. => mesto — средний род → krásn**e**.
 
 # 5
 a Kde = Где | je = (есть — глагол «быть») | pošta = почта
@@ -132,6 +196,22 @@ a Počkám = Я подожду | ťa = тебя | pred školou = перед шк
 h Hľadám ___. => hľadať + винительный: pošta → pošt**u**.
 h Lekáreň je vedľa ___. => vedľa + родительный: banka → bank**y** (рядом с банком).
 h Čakám pred ___. => pred + творительный: škola → škol**ou** (перед школой).
+a Kino = Кинотеатр | je = (есть — глагол «быть») | vedľa parku = рядом с парком
+a V meste = В городе | je = (есть — глагол «быть») | pekný = красивая | kostol = церковь
+a Ideme = Мы идём | do divadla = в театр
+a Hotel = Гостиница | je = (есть — глагол «быть») | pri moste = у моста
+a Múzeum = Музей | je = (есть — глагол «быть») | v pondelok = в понедельник | zatvorené = закрыт
+h Ideme do ___. => «Куда?» — do + родительный: kino → do kin**a**.
+h Sme v ___. => «Где?» — v + местный: park → v park**u**.
+h Hotel je pri ___. => pri + местный: most → pri most**e**.
+a Ako = Как | sa dostanem = мне добраться | na stanicu = до вокзала
+a Na križovatke = На перекрёстке | zahnite = поверните | doprava = направо
+a Choďte = Идите | až k semaforu = до самого светофора
+a Obchod = Магазин | je = (есть — глагол «быть») | za rohom = за углом
+a Je to = Это | približne = примерно | päť minút = пять минут | pešo = пешком
+h Na ___ zahnite doľava. => «Где?» — na + местный: križovatka → na križovatk**e**.
+h Obchod je za ___. => za + творительный: roh → za roh**om** (за углом).
+h Ako sa ___ do centra? => «Как мне добраться» — будущее совершенного вида: dostan**em**.
 
 # 6
 a Chcem = Я хочу | kávu = кофе | s mliekom = с молоком
@@ -158,6 +238,22 @@ a Obed = Обед | je = (есть — глагол «быть») | o dvanástej
 h Dám si ___. => dať si (взять себе) + винительный: polievka → polievk**u**.
 h Chcela ___ som kávu. => Русское «бы» — словацкое **by**: chcela by som.
 h Môžem ___ účet? => После «môžem» — инфинитив: dosta**ť**.
+a Kilo = Килограмм | jabĺk = яблок | prosím = пожалуйста
+a Koľko = Сколько | stoja = стоят | paradajky = помидоры
+a Dám si = Я возьму | dve = два | uhorky = огурца
+a Zemiaky = Картофель | sú = (есть — глагол «быть») | lacné = дешёвый
+a Kus = Кусок | koláča = пирога | prosím = пожалуйста
+h Kilo ___, prosím. => «Килограмм чего?» — родительный мн. ч.: jablká → **jabĺk**.
+h Dám si dve ___. => 2–4 + именительный мн. ч.: uhork**y**.
+h Koľko ___ paradajky? => paradajky — мн. ч. → sto**ja** (стоят).
+a Potrebujem = Мне нужны | soľ = соль | a = и | cukor = сахар
+a Krájam = Я режу | cibuľu = лук
+a Ryža = Рис | je = (есть — глагол «быть») | v hrnci = в кастрюле
+a Na raňajky = На завтрак | mám = у меня | dve = два | vajcia = яйца
+a Mama = Мама | pečie = печёт | koláč = пирог
+h Ryža je v ___. => v + местный: hrniec → v hrnc**i** («е» выпадает).
+h Mám dve ___. => 2–4 + именительный мн. ч.: vajce → vajci**a**.
+h Potrebujem ___. => potrebovať + винительный; soľ (женский род на согласную) не меняется.
 
 # 7
 a Vstávam = Я встаю | o šiestej = в шесть
@@ -184,6 +280,22 @@ a Každý deň = Каждый день | chodím = я хожу | na prechádzku 
 h Nikdy ___ mäso. => После «nikdy» нужно отрицание, как в русском: nikdy **ne**jem.
 h Ja večer ___ doma. => С «ja» — **-m**: odpočíva**m**.
 h My často ___ do kina. => С «my» — **-me**: chodí**me**.
+a V sobotu = В субботу | vysávam = я пылесошу | a = и | umývam riad = мою посуду
+a Dnes = Сегодня | musím = мне нужно | prať = стирать
+a Kto = Кто | vynesie smeti = вынесет мусор
+a V kuchyni = На кухне | je = (есть — глагол «быть») | poriadok = порядок
+a Nerád žehlím = Я не люблю гладить
+h Ja ___ riad. => umývať: ja umýva**m** (я мою).
+h Musím ___ smeti. => После «musím» — инфинитив: vynies**ť**.
+h Kuchyňa je ___. => kuchyňa — женский род → čist**á**.
+a Zvyčajne = Обычно | vstávam = я встаю | o siedmej = в семь
+a Popoludní = После обеда | som = я | v práci = на работе
+a Do posilňovne = В спортзал | chodím = я хожу | dvakrát = два раза | týždenne = в неделю
+a Občas = Время от времени | pozerám = я смотрю | futbal = футбол
+a Cez týždeň = В течение недели | nemám čas = у меня нет времени
+h Chodím plávať ___ týždenne. => «Сколько раз» = -krát: raz, **dvakrát**, trikrát.
+h ___ vstávam o šiestej. => «Обычно» — наречие: **zvyčajne**.
+h ___ som v práci. => «После обеда» = **popoludní** (наречие).
 
 # 8
 a Aké = Какая | je = (есть — глагол «быть») | vaše = у вас | povolanie = профессия
@@ -210,6 +322,22 @@ a Dnes = Сегодня | robím nadčas = я работаю сверхуроч�
 h Zajtra mám ___. => После «mám» — винительный; «voľno» среднего рода и не меняется.
 h Idem na ___. => na + винительный: dovolenka → dovolenk**u**.
 h Pracujem na rannú ___. => na + винительный: zmena → zmen**u** (и прилагательное тоже: rann**ú**).
+a Môj = Мой | kamarát = друг | pracuje = работает | ako kuchár = поваром
+a Hľadáme = Ищем | skladníka = кладовщика | na ranné zmeny = на утренние смены
+a Opatrovateľka = Сиделка | pracuje = работает | v Rakúsku = в Австрии
+a Elektrikár = Электрик | príde = придёт | zajtra = завтра
+a Robotníci = Рабочие | začínajú = начинают | o šiestej = в шесть
+h Hľadáme ___. => hľadať + винительный; о человеке мужского рода — **-a**: skladník**a**.
+h Pracujem ako ___. => После «ako» — именительный: **opatrovateľka**.
+h ___ začínajú o šiestej. => Подлежащее во мн. ч. (глагол «začínajú»): robotníc**i**.
+a Šatňa = Раздевалка | je = (есть — глагол «быть») | na prízemí = на первом этаже
+a V práci = На работе | nosím = я ношу | uniformu = униформу | a = и | rukavice = перчатки
+a Vedúci zmeny = Начальник смены | je = (есть — глагол «быть») | pán Kováč = господин Ковач
+a Zajtra = Завтра | máme = у нас | školenie = инструктаж | o bezpečnosti = по безопасности
+a Prestávka = Перерыв | je = (есть — глагол «быть») | o desiatej = в десять
+h Nosím ___. => nosiť + винительный: uniforma → uniform**u**.
+h Máme školenie o ___. => o + местный: bezpečnosť → o bezpečnost**i**.
+h Šatňa je na ___. => na + местный: prízemie → na prízem**í**.
 
 # 9
 a Tlačiareň = Принтер | nefunguje = не работает
@@ -236,6 +364,22 @@ a Počkám = Я подожду | na vašu odpoveď = вашего ответа
 h Mám jednu ___. => mať + винительный: otázka → otázk**u** (и jedn**u** тоже).
 h To nie je ___. => После «je» — именительный падеж: problém.
 h Čakám na ___ odpoveď. => odpoveď — женский род, винительный: vaš**u** odpoveď.
+a Musím = Мне нужно | uložiť = сохранить | súbor = файл
+a Internetové pripojenie = Интернет-подключение | nefunguje = не работает
+a Obrazovka = Экран | je = (есть — глагол «быть») | príliš = слишком | malá = маленький
+a Môžem si = Можно | požičať = одолжить | myš = мышь
+a Notebook = Ноутбук | je = (есть — глагол «быть») | na stole = на столе
+h Musím ___ súbor. => После «musím» — инфинитив: uloži**ť**.
+h Pracujem na ___. => na + местный: notebook → na notebook**u**.
+h Neviem nájsť ten ___. => nájsť + винительный; súbor (неодушевлённый) не меняется.
+a Smiem = Можно | vstúpiť = войти
+a Tu = Здесь | je = (есть — глагол «быть») | fajčenie = курение | zakázané = запрещено
+a Je tu = Здесь | dovolené = разрешено | parkovať = парковаться
+a Potrebujem = Мне нужно | viac = больше | času = времени
+a Mám rád = Я люблю | svoju = свою | prácu = работу
+h ___ vstúpiť? => «Можно мне…?» = **smiem** + инфинитив (smieť: ja smiem).
+h Tu sa nesmie ___. => После «nesmie» — инфинитив: fajči**ť**.
+h Potrebujem viac ___. => «Больше чего?» — родительный: čas → čas**u**.
 
 # 10
 a Študujem = Я изучаю | informatiku = информатику
@@ -262,6 +406,22 @@ a Po kurze = После курса | dostanem = я получу | certifikát = 
 h Prihlásil som ___ na kurz. => prihlásiť **sa** — записаться («записать себя»).
 h Kurz je pre ___. => pre + винительный; о людях во мн. ч. — **-ov**: začiatočník**ov**.
 h Mám certifikát zo ___. => z / zo + родительный: slovenčina → slovenčin**y**. Перед «s» пишут **zo**.
+a Otvorte = Откройте | učebnicu = учебник | na strane = на странице | desať = десять
+a Napíšte = Напишите | to = это | do zošita = в тетрадь
+a Pozrite sa = Посмотрите | na tabuľu = на доску
+a Toto = Это | cvičenie = упражнение | je = (есть — глагол «быть») | ľahké = лёгкое
+a Potrebujem = Мне нужен | dobrý = хороший | slovník = словарь
+h Napíšte to do ___. => do + родительный: zošit → do zošit**a**.
+h Otvorte učebnicu na ___ päť. => «На странице» — na + местный: strana → na stran**e**.
+h Pozrite sa na ___. => «Посмотреть на» — na + винительный: tabuľa → tabuľ**u**.
+a Z testu = За тест | mám = у меня | jednotku = пятёрка
+a Pripravujem sa = Я готовлюсь | na skúšku = к экзамену
+a Bojím sa = Боюсь | že = что | prepadnem = провалюсь
+a Termín skúšky = Дата экзамена | je = (есть — глагол «быть») | v piatok = в пятницу
+a Na skúške = На экзамене | sa nesmie = нельзя | používať = пользоваться | ťahák = шпаргалкой
+h Pripravujem sa ___ skúšku. => pripravovať sa **na** + винительный (по-русски «готовиться **к**»).
+h Mám dobrú ___. => mať + винительный: známka → známk**u**.
+h Dúfam, že ___. => Будущее совершенного вида: uspieť → uspej**em** (я сдам).
 
 # 41
 a Moja = Моя | rodina = семья | žije = живёт | v malom meste = в маленьком городе
