@@ -23,6 +23,22 @@ a Projekt = Проект | trval = длился | dva = два | roky = года
 h Už ___ to videla? => «Ты видела» = videla **si**: с «ty» вспомогательный глагол — **si**.
 h Nikdy predtým som ___ v Tatrách. => Отрицание ставится к l-форме: **nebol** som (я не был).
 h Projekt ___ tri mesiace. => projekt — мужской род → trva**l** (без окончания).
+a Minulý víkend = На прошлых выходных | sme boli = мы были | na výlete = на экскурсии
+a Stretli sme sa = Мы встретились | s kamarátmi = с друзьями | v meste = в городе
+a Navštívil som = Я навестил | starú mamu = бабушку
+a Na prechádzke = На прогулке | sme = мы | veľa = много | fotili = фотографировали
+a Vôbec = Совсем | sme sa nenudili = мы не скучали
+h Minulý víkend ___ boli na výlete. => «Мы были» — boli **sme**: при «my» вспомогательный глагол **sme**.
+h Stretol som sa s ___. => s + творительный, мн. ч. на **-mi**: kamaráti → kamarát**mi**.
+h Včera som ___ starú mamu. => Прошедшее время, «я» мужского рода — l-форма: navštívi**l**.
+a Čo = Что | sa stalo = случилось
+a Stratil som = Я потерял | peňaženku = кошелёк
+a Niekto = Кто-то | mi = у меня | ukradol = украл | telefón = телефон
+a Zmeškal som = Я опоздал на | autobus = автобус
+a Našla si = Ты нашла | kľúče = ключи
+h Stratil som ___. => Что потерял? — винительный: peňaženka → peňaženk**u**.
+h Čo sa ___? => «Что случилось?» — средний род: Čo sa stal**o**?
+h Ona ___ kľúče. => nájsť в прошедшем — особая форма: našiel (он), **našla** (она), našli (они).
 
 # 12
 a Kde = Где | je = (есть — глагол «быть») | najbližšia = ближайшая | zastávka = остановка
@@ -49,12 +65,28 @@ a Cesta = Дорога | trvá = занимает | dve hodiny = два часа
 h Mám slovenský vodičský ___. => После «mám» — винительный; preukaz (неодушевлённый) не меняется.
 h Stáli sme v ___. => v + местный: zápcha → v zápch**e**.
 h Idem do práce ___. => «На чём?» — творительный: auto → aut**om**.
+a Letisko = Аэропорт | je = (есть — глагол «быть») | ďaleko = далеко | od centra = от центра
+a Môj = Мой | let = рейс | mešká = задерживается | hodinu = на час
+a Kde = Где | si môžem = я могу | vyzdvihnúť = забрать | batožinu = багаж
+a Kufor = Чемодан | je = (есть — глагол «быть») | príliš = слишком | ťažký = тяжёлый
+a Odlet = Вылет | je = (есть — глагол «быть») | o siedmej = в семь | ráno = утра
+h Idem na ___. => «Куда?» — na + винительный; letisko — средний род, форма не меняется: na **letisko**.
+h Môj kufor je príliš ___. => kufor — мужской род → **ťažký**.
+h Letíme ___. => Чем? (на чём?) — творительный без предлога: lietadlo → lietadl**om**.
+a Zavolám si = Я вызову себе | taxík = такси
+a Do práce = На работу | jazdím = я езжу | na bicykli = на велосипеде
+a Môžete ma = Можете меня | odviezť = отвезти | na túto adresu = по этому адресу
+a Nešoférujem = Я не вожу машину | nemám = у меня нет | vodičský preukaz = прав
+a Cestovné = Проезд | stojí = стоит | dve eurá = два евро
+h Jazdím na ___. => Ездить на чём — na + местный падеж: bicykel → bicykl**i** (беглое «e» выпадает).
+h Môžete ma odviezť na túto ___? => «Куда?» — na + винительный: adresa → adres**u**.
+h Zavolám si ___. => taxík — неодушевлённый мужской род: винительный = именительный, **taxík**.
 
 # 13
 a Hľadám = Ищу | dvojizbový byt = двухкомнатную квартиру | v Bratislave = в Братиславе
 a Byt má = В квартире | veľkú = большая | kuchyňu = кухня | a = и | balkón = балкон
 a Garsónka = Студия | je = (есть — глагол «быть») | malá = маленькая | ale = но | lacná = дешёвая
-a V kúpeľni = В ванной | je = есть | aj = и | práčka = стиральная машина
+a V kúpeľni = В ванной | je = (есть — глагол «быть») | aj = и | práčka = стиральная машина
 a Spálňa = Спальня | je = (есть — глагол «быть») | tichá = тихая
 h Byt má dve ___. => 2–4 + именительный мн. ч.: izba → izb**y**.
 h Varím v ___. => v + местный: kuchyňa → v kuchyn**i**.
@@ -75,6 +107,22 @@ a V sobotu = В субботу | upratujeme = мы убираем | byt = ква
 h Chladnička sa ___. => chladnička — женский род → pokazil**a**.
 h Treba opraviť ___. => kúrenie — средний род, в винительном не меняется.
 h Môj ___ je hlučný. => Подлежащее — в именительном падеже: sused.
+a Hľadám = Ищу | podnájom = съёмное жильё | v centre = в центре
+a Realitná kancelária = Агентство недвижимости | chce = хочет | províziu = комиссию
+a Byt = Квартира | je = (есть — глагол «быть») | voľný = свободна | od prvého marca = с первого марта
+a Hľadáme = Ищем | tichého = тихого | spolubývajúceho = соседа по квартире
+a Zvieratá = Животные | a = и | fajčiari = курильщики | nie sú vítaní = нежелательны
+h Byt je voľný ___ marca. => «С (какого времени)» — **od** + родительный; do = «до».
+h Hľadáme ___ spolubývajúceho. => Одушевлённый мужской род в винительном = родительный: tich**ého**.
+h Kancelária chce ___. => Что хочет? — винительный: provízia → províz**iu**.
+a Z kohútika = Из крана | tečie = течёт | voda = вода
+a V kúpeľni = В ванной | je = (есть — глагол «быть») | pleseň = плесень
+a Treba = Нужно | vymeniť = поменять | žiarovku = лампочку
+a Zvonček = Звонок | nefunguje = не работает
+a Zajtra = Завтра | príde = придёт | opravár = мастер
+h Z ___ tečie voda. => z (из) + родительный: kohútik → kohútik**a**.
+h Treba vymeniť ___. => Что поменять? — винительный: žiarovka → žiarovk**u**.
+h Stratil som ___. => kľúč — неодушевлённый мужской род: винительный = именительный, **kľúč**.
 
 # 14
 a Bolí ma = У меня болит | hlava = голова
@@ -101,6 +149,22 @@ a Zajtra = Завтра | mám = у меня | vyšetrenie = обследова�
 h Mám alergiu ___ orechy. => alergia **na** + винительный — как в русском «аллергия на».
 h Leží v ___. => v + местный: nemocnica → v nemocnic**i**.
 h Musíte ísť na ___. => na + винительный; pohotovosť (женский род на согласную) не меняется.
+a Máte = У вас есть | niečo = что-нибудь | proti bolesti hlavy = от головной боли
+a Tento = Это | liek = лекарство | je = (есть — глагол «быть») | len = только | na predpis = по рецепту
+a Užívajte = Принимайте | jednu tabletku = одну таблетку | po jedle = после еды
+a Potrebujem = Мне нужен | sirup = сироп | proti kašľu = от кашля
+a Má to = У этого есть | nejaké = (какие-нибудь) | vedľajšie účinky = побочные эффекты
+h Máte niečo proti ___ hlavy? => proti + дательный: bolesť → bolest**i** (как kosť → kosti).
+h Liek je len na ___. => «По рецепту» — устойчиво: na **predpis**.
+h Užívajte jednu ___. => Что принимать? — винительный: tabletka → tabletk**u** (как и jedn**u**).
+a Bolí ma = У меня болит | zub = зуб | musím ísť = мне нужно | k zubárovi = к стоматологу
+a Vypadla mi = У меня выпала | plomba = пломба
+a Bez okuliarov = Без очков | zle = плохо | vidím = я вижу
+a Raz za rok = Раз в год | chodím = я хожу | na kontrolu = на осмотр
+a Čakáme = Мы ждём | v čakárni = в приёмной
+h Musím ísť k ___. => k (к) + дательный; к людям мужского рода — **-ovi**: zubár → zubár**ovi**.
+h Bez ___ zle vidím. => bez + родительный; okuliare есть только во мн. ч.: okuliar**ov**.
+h Čakáme v ___. => v + местный падеж: čakáreň → čakár**ni** (как kaviareň → v kaviarni).
 
 # 15
 a Vyplňte = Заполните | tento = этот | formulár = бланк
@@ -127,6 +191,22 @@ a Na úrade = В учреждении | bol = была | dlhý = длинная 
 h Daň z ___ je devätnásť percent. => z + родительный: príjem → z príjm**u** («е» выпадает).
 h Treba sa ___ v poisťovni. => После «treba» — инфинитив: zaregistrova**ť**.
 h Stál som v dlhom ___. => v + местный: rad → v rad**e**.
+a Aké = Какой | máte = у вас | rodné číslo = персональный номер
+a Úradné hodiny = Часы приёма | sú = — | do tretej = до трёх
+a Potrebujete = Вам нужно | zaplatiť = оплатить | kolok = сбор (марку)
+a Na dokumente = На документе | chýba = нет | pečiatka = печати
+a Kópiu = Копию | musíte = нужно | dať overiť = заверить
+h Úradné ___ sú do tretej. => «Часы» — мн. ч.: hodina → hodin**y** (sú — тоже мн. ч.).
+h Na dokumente chýba ___. => chýbať: то, чего нет, — подлежащее в именительном: **pečiatka**.
+h Kópiu musíte dať ___. => dať + инфинитив = «отдать на…»: dať **overiť** — «отдать заверить».
+a Vyplňte = Заполните | meno a priezvisko = имя и фамилию
+a Dátum narodenia = Дату рождения | píšte = пишите | takto = так | deň = день | mesiac = месяц | rok = год
+a Aké je = Какое | vaše = у вас | štátne občianstvo = гражданство
+a Rodinný stav = Семейное положение | ženatý = женат
+a Moja = Моя | sestra = сестра | je = — | vydatá = замужем
+h ___ meno a priezvisko. => Просьба на «вы» — повелительное на **-te**: vyplniť → **Vyplňte**.
+h Som ___, mám manželku. => О мужчине — **ženatý** (у него жена, žena); о женщине — vydatá.
+h Moja sestra je ___. => О женщине — **vydatá** (вышла замуж); о мужчине — ženatý.
 
 # 16
 a Hľadám = Ищу | prácu = работу | na plný úväzok = на полную ставку
@@ -153,6 +233,22 @@ a S radosťou = С радостью | prijímam = принимаю | vašu ponuk
 h Pozvali ma na ___. => na + винительный; pohovor не меняется.
 h Môžem nastúpiť od ___. => od + родительный: pondelok → od pondelk**a** («о» выпадает).
 h Ten termín mi ___. => termín — «он», 3-е лицо: vyhovuj**e**.
+a Hodinová mzda = Почасовая оплата | je = — | osem eur = восемь евро
+a Firma = Фирма | ponúka = предлагает | ubytovanie = жильё | a = и | dopravu do práce = транспорт до работы
+a Nočné zmeny = Ночные смены | sú = — | lepšie platené = лучше оплачиваются
+a Prácu = Работу | som našiel = я нашёл | cez agentúru = через агентство
+a Po troch mesiacoch = Через три месяца | dostanete = вы получите | nástupný bonus = бонус при приёме
+h Firma ponúka ___. => ubytovanie — средний род на -ie: винительный = именительный, **ubytovanie**.
+h Prácu som našiel cez ___. => cez (через) + винительный: agentúra → agentúr**u**.
+h Pracujem na nočnú ___. => na + винительный («в какую смену»): zmena → zmen**u**, и прилагательное nočn**ú**.
+a Som = Я | komunikatívny = коммуникабельный | a = и | flexibilný = гибкий
+a Hľadáme = Ищем | skúseného = опытного | vodiča = водителя
+a Práca = Работа | je = — | fyzicky = физически | náročná = тяжёлая
+a Mám rád = Я люблю | tímovú prácu = работу в команде
+a Pre nás = Для нас | je = — | dôležitá = важна | spoľahlivosť = надёжность
+h Hľadáme ___ vodiča. => vodič — одушевлённый мужской род: винительный = родительный, skúsen**ého**.
+h Práca je fyzicky ___. => práca — женский род → náročn**á**.
+h Mám rád tímovú ___. => mať rád + винительный: práca → prác**u**.
 
 # 17
 a Budúci rok = В следующем году | sa presťahujem = я перееду | na Slovensko = в Словакию
@@ -179,6 +275,22 @@ a Sľúbil som = Я пообещал | že = что | pomôžem = помогу
 h Zajtra ti ___. => Совершенный вид: форма настоящего времени уже означает будущее — zavolá**m** (позвоню).
 h Ja ten e-mail ___ hneď. => napísať → ja napíše**m** (напишу).
 h Sľúbil som, ___ pomôžem. => «что» = **že**.
+a Hodí sa vám = Вам удобна | stretnutie = встреча | v stredu = в среду
+a Musím = Мне нужно | zrušiť = отменить | zajtrajšie = завтрашнюю | stretnutie = встречу
+a Môžeme to = Можем это | presunúť = перенести | na pozajtra = на послезавтра
+a Pozriem sa = Я посмотрю | do kalendára = в календарь
+a Dohodnime si = Давайте договоримся о | termín = времени
+h Pozriem sa do ___. => do + родительный: kalendár → kalendár**a**.
+h Musím ___ stretnutie. => После musím — инфинитив на **-ť**: zrušiť.
+h ___ sa vám streda? => «Подходит» — hodiť sa; streda одна → 3-е лицо ед. ч.: **Hodí** sa.
+a Zajtra = Завтра | bude = будет | búrka = гроза
+a Ráno = Утром | bola = был | hustá = густой | hmla = туман
+a Fúka = Дует | silný = сильный | vietor = ветер
+a V noci = Ночью | bude = будет | mráz = мороз | mínus päť stupňov = минус пять градусов
+a Dnes = Сегодня | je zamračené = пасмурно | ale = но | zajtra = завтра | bude = будет | slnečno = солнечно
+h Fúka silný ___. => vietor — подлежащее, именительный: **vietor** (в других формах «e» выпадает: vetra).
+h Je mínus päť ___. => После 5 и больше — родительный мн. ч.: stupeň → stupň**ov**.
+h Zajtra ___ búrka. => Будущее «быть», 3-е лицо ед. ч.: **bude**.
 
 # 18
 a Už = уже | som urobil = Я сделал | všetky úlohy = все задачи
@@ -205,6 +317,22 @@ a Už = больше | tu = здесь | nebývam = Я не живу
 h Zavolám, hneď ___ skončím. => «как только» = hneď **ako**.
 h Počkaj, ___ sa vrátim. => «пока (не)» = **kým**.
 h ___ som prišiel domov. => «только что» = **práve**.
+a Každý týždeň = Каждую неделю | kupujem = я покупаю | chlieb = хлеб
+a Včera = Вчера | som predal = я продал | auto = машину
+a Často = Часто | dostávam = я получаю | e-maily = письма | od šéfa = от начальника
+a Obchod = Магазин | otvárajú = открывают | o ôsmej = в восемь
+a Otvor = Открой | okno = окно | prosím = пожалуйста
+h Včera som ___ auto. => Один раз и до конца — совершенный вид: **predal** (predával — «продавал»).
+h Každý deň ___ e-maily. => Регулярно — несовершенный вид: **dostávam** (dostanem — «получу»).
+h ___ okno, prosím. => Просьба к одному человеку — повелительное: otvoriť → **Otvor**.
+a Prestalo = Перестал | pršať = дождь
+a Kedy = Когда | sa vrátiš = ты вернёшься | domov = домой
+a Vlak = Поезд | práve = как раз | odchádza = отправляется
+a Zostanem = Я останусь | doma = дома | som chorý = я болен
+a Konečne = Наконец | som tu = я здесь
+h ___ pršať. => Безличное — средний род: **Prestalo** pršať (дословно «перестало дождить»).
+h Kedy sa ___ domov? => Совершенный вид в настоящем = будущее; «ты» → **vrátiš**.
+h Dnes ___ doma. => Совершенный вид — будущее: zostať → «я останусь» = **zostanem**.
 
 # 19
 a Tu je = (говорит — дословно «здесь есть») | Ivan Petrov = Иван Петров | dobrý deň = добрый день
@@ -231,6 +359,22 @@ a Ochotne = Охотно | vám = вам | pomôžem = помогу
 h Prepáčte, že vás ___. => С «ja» — **-m**: ruší**m** (я беспокою).
 h Chcem sa vám ___ za pomoc. => После «chcem» — инфинитив: poďakova**ť**.
 h Dovoľte ___ predstaviť sa. => «Позвольте мне» — дательный: **mi**.
+a Pošli mi = Пришли мне | správu = сообщение
+a Mám = У меня | tri = три | zmeškané hovory = пропущенных звонка
+a Prepáč = Извини | mal som vybitý = у меня разрядился | telefón = телефон
+a Preposlal som ti = Я переслал тебе | tú fotku = это фото
+a Nechaj mi = Оставь мне | hlasovú správu = голосовое сообщение
+h Pošli mi ___. => Что прислать? — винительный: správa → správ**u**.
+h Mám tri zmeškané ___. => После 2, 3, 4 — именительный мн. ч.: hovor → hovor**y**.
+h Potrebujem ___. => potrebovať + винительный: nabíjačka → nabíjačk**u**.
+a Môžeme si = Можем | tykať = перейти на «ты»
+a So šéfom = С начальником | si vykám = я на «вы»
+a Rád som sa = Рад был | s vami = с вами | zoznámil = познакомиться
+a Musím sa = Мне нужно | rozlúčiť = попрощаться | ponáhľam sa = я спешу
+a Slováci = Словаки | sú = — | zdvorilí = вежливые
+h Môžeme si ___? => После môžeme — инфинитив: **tykať**.
+h Rád som sa s vami ___. => Прошедшее, говорит мужчина (rád) → l-форма **zoznámil**.
+h Musím sa ___. => После musím — инфинитив: **rozlúčiť**.
 
 # 20
 a Rád hrám = Я люблю играть | futbal = в футбол
@@ -257,6 +401,22 @@ a Ďakujem = Спасибо | za pozvanie = за приглашение | rád p
 h Všetko najlepšie k ___! => k + дательный: narodeniny → k narodenin**ám**.
 h Pozývam vás na ___. => na + винительный: oslava → oslav**u**.
 h Chcem ti ___ k sviatku. => После «chcem» — инфинитив: zablahoželať.
+a V zime = Зимой | lyžujeme = мы катаемся на лыжах | v Tatrách = в Татрах
+a Každé ráno = Каждое утро | behám = я бегаю | v parku = в парке
+a Slováci = Словаки | milujú = обожают | hokej = хоккей
+a Včera = Вчера | sme prehrali = мы проиграли | zápas = матч
+a Tréning = Тренировка | je = — | v utorok = во вторник | a = и | vo štvrtok = в четверг
+h Každé ráno ___ v parku. => «Я» → окончание **-m**: beh**ám**.
+h Včera sme ___ zápas. => «Мы» в прошедшем — l-форма мн. ч.: prehra**li**.
+h Ideme na ___. => na + винительный (куда?); zápas — неодушевлённый: форма не меняется, **zápas**.
+a Máš chuť = Хочешь | ísť = пойти | večer = вечером | von = куда-нибудь
+a Poďme = Пойдём | spolu = вместе | do kaviarne = в кафе
+a Zraz = Встречаемся | je = — | o siedmej = в семь | pred kinom = перед кинотеатром
+a Škoda = Жаль | dnes = сегодня | nemôžem = не могу
+a Tak = Тогда | inokedy = в другой раз
+h Máš ___ ísť von? => «Хотеть» = mať **chuť** (дословно «иметь вкус/желание»).
+h Poďme do ___. => do + родительный: kaviareň → kaviarn**e**.
+h Zraz je pred ___. => pred (перед) + творительный: kino → kin**om**.
 
 # 42
 a Čakám na = Я жду | autobus = автобус | už = уже | pol hodiny = полчаса

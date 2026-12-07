@@ -62,6 +62,40 @@ s Projekt trval dva roky. | Проект длился два года.
 f Už ___ to videla? | si | sa, je, sme | Ты уже это видела?
 f Nikdy predtým som ___ v Tatrách. | nebol | neboli, nebolo, nie je | Я никогда раньше не был в Татрах.
 f Projekt ___ tri mesiace. | trval | trvala, trvali, trvalo | Проект длился три месяца.
+## Víkend
+w výlet | поездка, экскурсия
+w stretnúť sa | встретиться
+w navštíviť | навестить
+w zabaviť sa | повеселиться
+w prechádzka | прогулка
+w nudiť sa | скучать
+w fotiť | фотографировать
+w kamaráti | друзья
+s Minulý víkend sme boli na výlete. | На прошлых выходных мы были на экскурсии.
+s Stretli sme sa s kamarátmi v meste. | Мы встретились с друзьями в городе.
+s Navštívil som starú mamu. | Я навестил бабушку.
+s Na prechádzke sme veľa fotili. | На прогулке мы много фотографировали.
+s Vôbec sme sa nenudili. | Мы совсем не скучали.
+f Minulý víkend ___ boli na výlete. | sme | som, sú, je | На прошлых выходных мы были на экскурсии.
+f Stretol som sa s ___. | kamarátmi | kamaráti, kamarátov, kamarátom | Я встретился с друзьями.
+f Včera som ___ starú mamu. | navštívil | navštívim, navštíviť, navštív | Вчера я навестил бабушку.
+## Čo sa stalo?
+w stať sa | случиться
+w stratiť | потерять
+w nájsť | найти
+w zmeškať | опоздать (на транспорт), пропустить
+w zlomiť | сломать
+w ukradnúť | украсть
+w polícia | полиция
+w peňaženka | кошелёк
+s Čo sa stalo? | Что случилось?
+s Stratil som peňaženku. | Я потерял кошелёк.
+s Niekto mi ukradol telefón. | Кто-то украл у меня телефон.
+s Zmeškal som autobus. | Я опоздал на автобус.
+s Našla si kľúče? | Ты нашла ключи?
+f Stratil som ___. | peňaženku | peňaženka, peňaženky, peňaženke | Я потерял кошелёк.
+f Čo sa ___? | stalo | stal, stala, stane | Что случилось?
+f Ona ___ kľúče. | našla | našiel, našli, nájde | Она нашла ключи.
 
 # 12 | A2 | Cestovanie a doprava | Транспорт, билеты, ísť и chodiť | 🚋 🚆
 > **ísť** — идти/ехать сейчас, один раз: **Idem** do práce.
@@ -126,6 +160,40 @@ s Cesta trvá dve hodiny. | Дорога занимает два часа.
 f Mám slovenský vodičský ___. | preukaz | preukazu, preukazom, preukaze | У меня словацкие водительские права.
 f Stáli sme v ___. | zápche | zápcha, zápchu, zápchy | Мы стояли в пробке.
 f Idem do práce ___. | autom | auto, auta, aute | Я еду на работу на машине.
+## Letisko
+w letisko | аэропорт
+w lietadlo | самолёт
+w let | рейс, полёт
+w batožina | багаж
+w kufor | чемодан
+w odlet | вылет
+w prílet | прилёт
+w palubný lístok | посадочный талон
+s Letisko je ďaleko od centra. | Аэропорт далеко от центра.
+s Môj let mešká hodinu. | Мой рейс задерживается на час.
+s Kde si môžem vyzdvihnúť batožinu? | Где я могу забрать багаж?
+s Kufor je príliš ťažký. | Чемодан слишком тяжёлый.
+s Odlet je o siedmej ráno. | Вылет в семь утра.
+f Idem na ___. | letisko | letiska, letisku, letiskom | Я еду в аэропорт.
+f Môj kufor je príliš ___. | ťažký | ťažká, ťažké, ťažkí | Мой чемодан слишком тяжёлый.
+f Letíme ___. | lietadlom | lietadlo, lietadla, lietadle | Мы летим самолётом.
+## Taxík a bicykel
+w taxík | такси
+w bicykel | велосипед
+w kolobežka | самокат
+w jazdiť | ездить
+w šoférovať | водить машину
+w odviezť | отвезти
+w adresa | адрес
+w cestovné | плата за проезд
+s Zavolám si taxík. | Я вызову себе такси.
+s Do práce jazdím na bicykli. | На работу я езжу на велосипеде.
+s Môžete ma odviezť na túto adresu? | Можете отвезти меня по этому адресу?
+s Nešoférujem, nemám vodičský preukaz. | Я не вожу машину, у меня нет прав.
+s Cestovné stojí dve eurá. | Проезд стоит два евро.
+f Jazdím na ___. | bicykli | bicykel, bicykla, bicyklom | Я езжу на велосипеде.
+f Môžete ma odviezť na túto ___? | adresu | adresa, adrese, adresy | Можете отвезти меня по этому адресу?
+f Zavolám si ___. | taxík | taxíka, taxíku, taxíkom | Я вызову себе такси.
 
 # 13 | A2 | Bývanie | Жильё и аренда | 🏠 🛋️
 > **Аренда — ключевые слова:**
@@ -188,6 +256,40 @@ s V sobotu upratujeme byt. | В субботу мы убираем кварти�
 f Chladnička sa ___. | pokazila | pokazil, pokazilo, pokazili | Холодильник сломался.
 f Treba opraviť ___. | kúrenie | kúrenia, kúreniu, kúrením | Нужно починить отопление.
 f Môj ___ je hlučný. | sused | suseda, susedia, susedovi | Мой сосед шумный.
+## Hľadám bývanie
+w podnájom | съёмное жильё, субаренда
+w realitná kancelária | агентство недвижимости
+w provízia | комиссия
+w spolubývajúci | сосед по квартире
+w voľný | свободный
+w zvieratá | животные
+w fajčiar | курильщик
+w tichý | тихий
+s Hľadám podnájom v centre. | Ищу съёмное жильё в центре.
+s Realitná kancelária chce províziu. | Агентство недвижимости хочет комиссию.
+s Byt je voľný od prvého marca. | Квартира свободна с первого марта.
+s Hľadáme tichého spolubývajúceho. | Ищем тихого соседа по квартире.
+s Zvieratá a fajčiari nie sú vítaní. | Животные и курильщики нежелательны.
+f Byt je voľný ___ marca. | od | do, z, po | Квартира свободна с марта.
+f Hľadáme ___ spolubývajúceho. | tichého | tichý, tichá, tichému | Ищем тихого соседа по квартире.
+f Kancelária chce ___. | províziu | provízia, provízie, provízii | Агентство хочет комиссию.
+## Poruchy v byte
+w tiecť | течь
+w kohútik | кран
+w pleseň | плесень
+w žiarovka | лампочка
+w dvere | дверь
+w kľúč | ключ
+w zvonček | дверной звонок
+w opravár | мастер (по ремонту)
+s Z kohútika tečie voda. | Из крана течёт вода.
+s V kúpeľni je pleseň. | В ванной плесень.
+s Treba vymeniť žiarovku. | Нужно поменять лампочку.
+s Zvonček nefunguje. | Звонок не работает.
+s Zajtra príde opravár. | Завтра придёт мастер.
+f Z ___ tečie voda. | kohútika | kohútik, kohútiku, kohútikom | Из крана течёт вода.
+f Treba vymeniť ___. | žiarovku | žiarovka, žiarovky, žiarovke | Нужно поменять лампочку.
+f Stratil som ___. | kľúč | kľúča, kľúču, kľúčom | Я потерял ключ.
 
 # 14 | A2 | Zdravie | Здоровье, у врача, дательный падеж | 🩺 💊
 > **«У меня болит»** = **Bolí ma** + именительный: **Bolí ma hlava.** Во мн. числе — **Bolia ma zuby.**
@@ -252,6 +354,40 @@ s Zajtra mám vyšetrenie v nemocnici. | Завтра у меня обследо
 f Mám alergiu ___ orechy. | na | s, v, od | У меня аллергия на орехи.
 f Leží v ___. | nemocnici | nemocnica, nemocnicu, nemocnice | Он лежит в больнице.
 f Musíte ísť na ___. | pohotovosť | pohotovosti, pohotovosťou, pohotovostí | Вам нужно в неотложку.
+## V lekárni
+w tabletka | таблетка
+w sirup | сироп
+w na predpis | по рецепту
+w bez predpisu | без рецепта
+w bolesť | боль
+w dávkovanie | дозировка
+w vedľajší účinok | побочный эффект
+w teplomer | градусник
+s Máte niečo proti bolesti hlavy? | У вас есть что-нибудь от головной боли?
+s Tento liek je len na predpis. | Это лекарство только по рецепту.
+s Užívajte jednu tabletku po jedle. | Принимайте одну таблетку после еды.
+s Potrebujem sirup proti kašľu. | Мне нужен сироп от кашля.
+s Má to nejaké vedľajšie účinky? | У этого есть побочные эффекты?
+f Máte niečo proti ___ hlavy? | bolesti | bolesť, bolesťou, bolestí | У вас есть что-нибудь от головной боли?
+f Liek je len na ___. | predpis | predpisu, predpisom, predpise | Лекарство только по рецепту.
+f Užívajte jednu ___. | tabletku | tabletka, tabletky, tabletke | Принимайте одну таблетку.
+## Zubár a okuliare
+w zubár | стоматолог
+w plomba | пломба
+w vytrhnúť | вырвать
+w okuliare | очки
+w šošovky | контактные линзы
+w zrak | зрение
+w kontrola | осмотр, проверка
+w čakáreň | приёмная, зал ожидания
+s Bolí ma zub, musím ísť k zubárovi. | У меня болит зуб, мне нужно к стоматологу.
+s Vypadla mi plomba. | У меня выпала пломба.
+s Bez okuliarov zle vidím. | Без очков я плохо вижу.
+s Raz za rok chodím na kontrolu. | Раз в год я хожу на осмотр.
+s Čakáme v čakárni. | Мы ждём в приёмной.
+f Musím ísť k ___. | zubárovi | zubár, zubára, zubárom | Мне нужно к стоматологу.
+f Bez ___ zle vidím. | okuliarov | okuliare, okuliaroch, okuliarmi | Без очков я плохо вижу.
+f Čakáme v ___. | čakárni | čakáreň, čakárne, čakárňou | Мы ждём в приёмной.
 
 # 15 | A2 | Úrady | Учреждения, документы, вид на жительство | 🛂 📄
 > **Главные учреждения для иностранца:**
@@ -316,6 +452,40 @@ s Na úrade bol dlhý rad. | В учреждении была длинная о�
 f Daň z ___ je devätnásť percent. | príjmu | príjem, príjmom, príjme | Подоходный налог — девятнадцать процентов.
 f Treba sa ___ v poisťovni. | zaregistrovať | zaregistrujem, zaregistroval, zaregistrujte | Нужно зарегистрироваться в страховой.
 f Stál som v dlhom ___. | rade | rad, radu, radom | Я стоял в длинной очереди.
+## Na úrade
+w občiansky preukaz | удостоверение личности
+w rodné číslo | персональный номер (как ИНН)
+w trvalé bydlisko | постоянное место жительства
+w úradné hodiny | часы приёма
+w kolok | гербовая марка (сбор)
+w pečiatka | печать
+w overiť | заверить
+w úradník | чиновник, служащий
+s Aké máte rodné číslo? | Какой у вас персональный номер?
+s Úradné hodiny sú do tretej. | Часы приёма — до трёх.
+s Potrebujete zaplatiť kolok. | Вам нужно оплатить сбор (марку).
+s Na dokumente chýba pečiatka. | На документе нет печати.
+s Kópiu musíte dať overiť. | Копию нужно заверить.
+f Úradné ___ sú do tretej. | hodiny | hodina, hodín, hodinách | Часы приёма — до трёх.
+f Na dokumente chýba ___. | pečiatka | pečiatku, pečiatky, pečiatke | На документе нет печати.
+f Kópiu musíte dať ___. | overiť | overím, overil, overenie | Копию нужно заверить.
+## Formulár
+w meno a priezvisko | имя и фамилия
+w dátum narodenia | дата рождения
+w miesto narodenia | место рождения
+w štátne občianstvo | гражданство
+w rodinný stav | семейное положение
+w ženatý | женат
+w vydatá | замужем
+w vyplniť | заполнить
+s Vyplňte meno a priezvisko. | Заполните имя и фамилию.
+s Dátum narodenia píšte takto: deň, mesiac, rok. | Дату рождения пишите так: день, месяц, год.
+s Aké je vaše štátne občianstvo? | Какое у вас гражданство?
+s Rodinný stav: ženatý. | Семейное положение: женат.
+s Moja sestra je vydatá. | Моя сестра замужем.
+f ___ meno a priezvisko. | Vyplňte | Vyplniť, Vyplním, Vyplnil | Заполните имя и фамилию.
+f Som ___, mám manželku. | ženatý | vydatá, ženatá, vydatý | Я женат, у меня есть жена.
+f Moja sestra je ___. | vydatá | ženatá, vydatý, ženatý | Моя сестра замужем.
 
 # 16 | A2 | Hľadám prácu | Поиск работы, вакансии, резюме | 🔎 📝
 > **Читаем вакансию:**
@@ -380,6 +550,40 @@ s S radosťou prijímam vašu ponuku. | С радостью принимаю в�
 f Pozvali ma na ___. | pohovor | pohovoru, pohovorom, pohovore | Меня пригласили на собеседование.
 f Môžem nastúpiť od ___. | pondelka | pondelok, pondelku, pondelkom | Могу приступить с понедельника.
 f Ten termín mi ___. | vyhovuje | vyhovujú, vyhovujem, vyhovovať | Эта дата мне подходит.
+## Pracovné podmienky
+w hodinová mzda | почасовая оплата
+w nočná zmena | ночная смена
+w ubytovanie | жильё (от работодателя)
+w doprava do práce | транспорт до работы
+w stravné | компенсация питания
+w agentúra | агентство (по трудоустройству)
+w nástupný bonus | бонус при приёме на работу
+w lepšie platený | лучше оплачиваемый
+s Hodinová mzda je osem eur. | Почасовая оплата — восемь евро.
+s Firma ponúka ubytovanie a dopravu do práce. | Фирма предлагает жильё и транспорт до работы.
+s Nočné zmeny sú lepšie platené. | Ночные смены лучше оплачиваются.
+s Prácu som našiel cez agentúru. | Работу я нашёл через агентство.
+s Po troch mesiacoch dostanete nástupný bonus. | Через три месяца вы получите бонус при приёме.
+f Firma ponúka ___. | ubytovanie | ubytovania, ubytovaní, ubytovaním | Фирма предлагает жильё.
+f Prácu som našiel cez ___. | agentúru | agentúra, agentúry, agentúre | Работу я нашёл через агентство.
+f Pracujem na nočnú ___. | zmenu | zmena, zmene, zmeny | Я работаю в ночную смену.
+## Zručnosti a vlastnosti
+w komunikatívny | коммуникабельный
+w flexibilný | гибкий
+w presný | пунктуальный, точный
+w skúsený | опытный
+w náročný | трудный, требовательный
+w tímová práca | работа в команде
+w spoľahlivosť | надёжность
+w dôležitý | важный
+s Som komunikatívny a flexibilný. | Я коммуникабельный и гибкий.
+s Hľadáme skúseného vodiča. | Ищем опытного водителя.
+s Práca je fyzicky náročná. | Работа физически тяжёлая.
+s Mám rád tímovú prácu. | Я люблю работу в команде.
+s Pre nás je dôležitá spoľahlivosť. | Для нас важна надёжность.
+f Hľadáme ___ vodiča. | skúseného | skúsený, skúsená, skúseným | Ищем опытного водителя.
+f Práca je fyzicky ___. | náročná | náročný, náročné, náročnú | Работа физически тяжёлая.
+f Mám rád tímovú ___. | prácu | práca, práce, práci | Я люблю работу в команде.
 
 # 17 | A2 | Budúcnosť | Будущее время, погода, обещания | 🔮 🌦️
 > **Будущее время — как в русском:**
@@ -445,6 +649,40 @@ s Sľúbil som, že pomôžem. | Я пообещал, что помогу.
 f Zajtra ti ___. | zavolám | zavolať, zavoláš, zavolajú | Завтра я тебе позвоню.
 f Ja ten e-mail ___ hneď. | napíšem | napíše, napíšu, napísať | Я напишу это письмо сразу.
 f Sľúbil som, ___ pomôžem. | že | aby, keď, ak | Я пообещал, что помогу.
+## Stretnutia
+w kalendár | календарь
+w stretnutie | встреча
+w dohodnúť si | договориться (о встрече)
+w zrušiť | отменить
+w presunúť | перенести
+w hodí sa | подходит, удобно
+w pozajtra | послезавтра
+w zajtrajší | завтрашний
+s Hodí sa vám stretnutie v stredu? | Вам удобна встреча в среду?
+s Musím zrušiť zajtrajšie stretnutie. | Мне нужно отменить завтрашнюю встречу.
+s Môžeme to presunúť na pozajtra? | Можем перенести это на послезавтра?
+s Pozriem sa do kalendára. | Я посмотрю в календарь.
+s Dohodnime si termín. | Давайте договоримся о времени.
+f Pozriem sa do ___. | kalendára | kalendár, kalendári, kalendárom | Я посмотрю в календарь.
+f Musím ___ stretnutie. | zrušiť | zruším, zrušil, zrušenie | Мне нужно отменить встречу.
+f ___ sa vám streda? | Hodí | Hodia, Hodiť, Hodil | Вам подходит среда?
+## Aké bude počasie?
+w búrka | гроза
+w hmla | туман
+w vietor | ветер
+w mráz | мороз
+w stupeň | градус
+w oblačno | облачно
+w slnečno | солнечно
+w zamračené | пасмурно
+s Zajtra bude búrka. | Завтра будет гроза.
+s Ráno bola hustá hmla. | Утром был густой туман.
+s Fúka silný vietor. | Дует сильный ветер.
+s V noci bude mráz, mínus päť stupňov. | Ночью будет мороз, минус пять градусов.
+s Dnes je zamračené, ale zajtra bude slnečno. | Сегодня пасмурно, но завтра будет солнечно.
+f Fúka silný ___. | vietor | vetra, vetrom, vetre | Дует сильный ветер.
+f Je mínus päť ___. | stupňov | stupne, stupeň, stupňa | Минус пять градусов.
+f Zajtra ___ búrka. | bude | budú, je, budem | Завтра будет гроза.
 
 # 18 | A2 | Vid slovies | Совершенный и несовершенный вид | 🔁 ✅
 > **Вид работает почти как в русском!**
@@ -510,6 +748,40 @@ s Už tu nebývam. | Я здесь больше не живу.
 f Zavolám, hneď ___ skončím. | ako | keď, že, aby | Позвоню, как только закончу.
 f Počkaj, ___ sa vrátim. | kým | čo, ako, že | Подожди, пока я вернусь.
 f ___ som prišiel domov. | Práve | Pravý, Pravda, Právo | Я только что пришёл домой.
+## Kupovať a kúpiť
+w kupovať | покупать
+w predávať | продавать
+w predať | продать
+w posielať | отправлять
+w dostávať | получать
+w dostať | получить
+w otvárať | открывать
+w otvoriť | открыть
+s Každý týždeň kupujem chlieb. | Каждую неделю я покупаю хлеб.
+s Včera som predal auto. | Вчера я продал машину.
+s Často dostávam e-maily od šéfa. | Я часто получаю письма от начальника.
+s Obchod otvárajú o ôsmej. | Магазин открывают в восемь.
+s Otvor okno, prosím. | Открой окно, пожалуйста.
+f Včera som ___ auto. | predal | predával, predám, predať | Вчера я продал машину.
+f Každý deň ___ e-maily. | dostávam | dostanem, dostal, dostať | Каждый день я получаю письма.
+f ___ okno, prosím. | Otvor | Otvárať, Otvoril, Otvorím | Открой окно, пожалуйста.
+## Prestať a vrátiť sa
+w prestať | перестать
+w vrátiť sa | вернуться
+w odísť | уйти, уехать
+w odchádzať | уходить, отправляться
+w prichádzať | приходить, прибывать
+w zostať | остаться
+w zmeniť sa | измениться
+w konečne | наконец
+s Prestalo pršať. | Дождь перестал.
+s Kedy sa vrátiš domov? | Когда ты вернёшься домой?
+s Vlak práve odchádza. | Поезд как раз отправляется.
+s Zostanem doma, som chorý. | Я останусь дома, я болен.
+s Konečne som tu! | Наконец я здесь!
+f ___ pršať. | Prestalo | Prestal, Prestala, Prestať | Дождь перестал.
+f Kedy sa ___ domov? | vrátiš | vrátim, vráti, vrátiť | Когда ты вернёшься домой?
+f Dnes ___ doma. | zostanem | zostaneš, zostal, zostať | Сегодня я останусь дома.
 
 # 19 | A2 | Telefón a e-mail | Звонки, письма, вежливость | 📞 ✉️
 > **По телефону:**
@@ -578,6 +850,40 @@ s Ochotne vám pomôžem. | Охотно вам помогу.
 f Prepáčte, že vás ___. | ruším | rušíš, ruší, rušíme | Извините, что вас беспокою.
 f Chcem sa vám ___ za pomoc. | poďakovať | poďakujem, poďakoval, ďakujem | Хочу поблагодарить вас за помощь.
 f Dovoľte ___ predstaviť sa. | mi | ma, ja, môj | Позвольте представиться.
+## Správy a hovory
+w správa | сообщение
+w odpísať | ответить (письменно)
+w preposlať | переслать
+w fotka | фото
+w hlasová správa | голосовое сообщение
+w zmeškaný hovor | пропущенный звонок
+w vybitý | разряженный
+w nabíjačka | зарядка
+s Pošli mi správu. | Пришли мне сообщение.
+s Mám tri zmeškané hovory. | У меня три пропущенных звонка.
+s Prepáč, mal som vybitý telefón. | Извини, у меня разрядился телефон.
+s Preposlal som ti tú fotku. | Я переслал тебе это фото.
+s Nechaj mi hlasovú správu. | Оставь мне голосовое сообщение.
+f Pošli mi ___. | správu | správa, správy, správe | Пришли мне сообщение.
+f Mám tri zmeškané ___. | hovory | hovor, hovorov, hovoru | У меня три пропущенных звонка.
+f Potrebujem ___. | nabíjačku | nabíjačka, nabíjačky, nabíjačke | Мне нужна зарядка.
+## Tykať či vykať?
+w tykať | обращаться на «ты»
+w vykať | обращаться на «вы»
+w slečna | девушка (обращение)
+w pozdraviť | поздороваться
+w rozlúčiť sa | попрощаться
+w zoznámiť sa | познакомиться
+w oslovenie | обращение
+w zdvorilý | вежливый
+s Môžeme si tykať? | Можем перейти на «ты»?
+s So šéfom si vykám. | С начальником я на «вы».
+s Rád som sa s vami zoznámil. | Рад был с вами познакомиться.
+s Musím sa rozlúčiť, ponáhľam sa. | Мне нужно попрощаться, я спешу.
+s Slováci sú zdvorilí. | Словаки вежливые.
+f Môžeme si ___? | tykať | tykáme, tykal, tykaj | Можем перейти на «ты»?
+f Rád som sa s vami ___. | zoznámil | zoznámiť, zoznámim, zoznámila | Рад был с вами познакомиться.
+f Musím sa ___. | rozlúčiť | rozlúčim, rozlúčil, rozlúčenie | Мне нужно попрощаться.
 
 # 20 | A2 | Voľný čas | Досуг с коллегами, сравнения | ⚽ 🎉
 > **Сравнительная степень:** **-ší / -ejší**: nový → nov**ší**, lacný → lacn**ejší**, zaujímavý → zaujímav**ejší**.
@@ -642,6 +948,40 @@ s Ďakujem za pozvanie, rád prídem. | Спасибо за приглашени
 f Všetko najlepšie k ___! | narodeninám | narodeniny, narodenín, narodeninách | С днём рождения!
 f Pozývam vás na ___. | oslavu | oslava, oslavy, oslave | Приглашаю вас на праздник.
 f Chcem ti ___ k sviatku. | zablahoželať | zablahoželám, zablahoželal, blahoželáš | Хочу поздравить тебя с праздником.
+## Šport
+w behať | бегать
+w lyžovať | кататься на лыжах
+w korčuľovať sa | кататься на коньках
+w posilňovňa | спортзал
+w zápas | матч
+w prehrať | проиграть
+w tréning | тренировка
+w hokej | хоккей
+s V zime lyžujeme v Tatrách. | Зимой мы катаемся на лыжах в Татрах.
+s Každé ráno behám v parku. | Каждое утро я бегаю в парке.
+s Slováci milujú hokej. | Словаки обожают хоккей.
+s Včera sme prehrali zápas. | Вчера мы проиграли матч.
+s Tréning je v utorok a vo štvrtok. | Тренировка во вторник и в четверг.
+f Každé ráno ___ v parku. | behám | beháš, behá, behajú | Каждое утро я бегаю в парке.
+f Včera sme ___ zápas. | prehrali | prehral, prehráme, prehrať | Вчера мы проиграли матч.
+f Ideme na ___. | zápas | zápasu, zápasom, zápase | Мы идём на матч.
+## Pozvanie von
+w mať chuť | хотеть, иметь желание
+w ísť von | пойти куда-нибудь (погулять)
+w spolu | вместе
+w zraz | встреча, место сбора
+w kaviareň | кафе
+w pivo | пиво
+w škoda | жаль
+w inokedy | в другой раз
+s Máš chuť ísť večer von? | Хочешь вечером куда-нибудь пойти?
+s Poďme spolu do kaviarne. | Пойдём вместе в кафе.
+s Zraz je o siedmej pred kinom. | Встречаемся в семь перед кинотеатром.
+s Škoda, dnes nemôžem. | Жаль, сегодня не могу.
+s Tak inokedy! | Тогда в другой раз!
+f Máš ___ ísť von? | chuť | chute, chuťou, chutí | Хочешь пойти куда-нибудь?
+f Poďme do ___. | kaviarne | kaviareň, kaviarni, kaviarňou | Пойдём в кафе.
+f Zraz je pred ___. | kinom | kino, kina, kine | Встречаемся перед кинотеатром.
 
 # 42 | A2 | Pasce gramatiky | Ловушки: где нельзя переводить дословно | 🪤 🧠
 > Здесь собраны конструкции, в которых русскоговорящие ошибаются чаще всего — дословный перевод с русского не работает.

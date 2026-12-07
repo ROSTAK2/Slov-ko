@@ -1,0 +1,149 @@
+# Истории к разделам A2 (формат — как в 1-a1.txt)
+
+# 11 | Aký bol víkend? | Как прошли выходные?
+Jana: Ahoj, Ivan! Aký bol víkend? | Привет, Иван! Как прошли выходные?
+Ivan: Super! V sobotu sme boli na výlete v Tatrách. | Супер! В субботу мы были на экскурсии в Татрах.
+Jana: S kým si tam bol? | С кем ты там был?
+Ivan: S kolegami z práce. Veľa sme chodili a fotili. | С коллегами с работы. Мы много ходили и фотографировали.
+? Где был Иван в субботу? | В Татрах | В Вене, Дома
+Jana: A v nedeľu? | А в воскресенье?
+Ivan: V nedeľu som stratil peňaženku! | В воскресенье я потерял кошелёк!
+Jana: Nie! Čo sa stalo? | Нет! Что случилось?
+Ivan: Nechal som ju v autobuse. Ale vodič ju našiel. | Я оставил его в автобусе. Но водитель его нашёл.
+? Что случилось в воскресенье? | Иван потерял кошелёк | Ивана обокрали, Иван опоздал на автобус
+Jana: Tak to je šťastie! | Ну это везение!
+? Кто нашёл кошелёк? | Водитель | Яна, Полиция
+
+# 12 | Na letisku | В аэропорту
+Olena: Prepáčte, kde je odlet do Londýna? | Извините, где вылет в Лондон?
+Pracovníčka: Váš let mešká dve hodiny. | Ваш рейс задерживается на два часа.
+Olena: Dve hodiny? To je dlho! | Два часа? Это долго!
+? На сколько задерживается рейс? | На два часа | На час, На три часа
+Pracovníčka: Máte batožinu? | У вас есть багаж?
+Olena: Áno, jeden kufor. Je dosť ťažký. | Да, один чемодан. Он довольно тяжёлый.
+Pracovníčka: Môže mať najviac dvadsať kíl. | Он может весить максимум двадцать килограммов.
+Olena: Dobre. A ako sa dostanem do centra, keď sa vrátim? | Хорошо. А как я доберусь до центра, когда вернусь?
+Pracovníčka: Autobusom alebo taxíkom. Taxík je drahší. | Автобусом или на такси. Такси дороже.
+? Что дороже? | Такси | Автобус, Поезд
+Olena: Tak pôjdem autobusom. Ďakujem! | Тогда поеду автобусом. Спасибо!
+? Как Олена поедет в центр? | Автобусом | На такси, На велосипеде
+
+# 13 | Kohútik tečie | Течёт кран
+Ivan: Dobrý deň, pani Kováčová. Tu je Ivan z bytu číslo päť. | Добрый день, пани Ковачова. Это Иван из квартиры номер пять.
+Majiteľka: Dobrý deň. Čo sa deje? | Добрый день. Что происходит?
+Ivan: V kúpeľni tečie kohútik a nefunguje zvonček. | В ванной течёт кран и не работает звонок.
+? Что не работает? | Звонок | Свет, Холодильник
+Majiteľka: Ďakujem, že voláte. Zajtra príde opravár. | Спасибо, что звоните. Завтра придёт мастер.
+Ivan: O koľkej? Do piatej som v práci. | Во сколько? До пяти я на работе.
+Majiteľka: Môže prísť o šiestej? | Может он прийти в шесть?
+Ivan: Áno, to sa mi hodí. | Да, мне это подходит.
+? Когда придёт мастер? | Завтра в шесть | Сегодня в пять, Завтра в пять
+Majiteľka: A nájomné zaplatíte ako vždy, do pätnásteho? | А аренду заплатите как всегда, до пятнадцатого?
+Ivan: Samozrejme. Dovidenia! | Конечно. До свидания!
+? До какого числа платят аренду? | До пятнадцатого | До первого, До пятого
+
+# 14 | U lekára | У врача
+Lekárka: Dobrý deň. Čo vás trápi? | Добрый день. Что вас беспокоит?
+Peter: Bolí ma hrdlo a mám teplotu. | У меня болит горло и температура.
+Lekárka: Odkedy? | С каких пор?
+Peter: Od včera. Celú noc som kašľal. | Со вчерашнего дня. Всю ночь я кашлял.
+? Что болит у Петера? | Горло | Голова, Живот
+Lekárka: Máte chrípku. Zostaňte tri dni doma. | У вас грипп. Оставайтесь три дня дома.
+Peter: Potrebujem aj potvrdenie pre zamestnávateľa. | Мне нужна и справка для работодателя.
+Lekárka: Dobre. Tu je recept. Liek si kúpite v lekárni. | Хорошо. Вот рецепт. Лекарство купите в аптеке.
+? Сколько дней Петер должен быть дома? | Три | Два, Пять
+Lekárka: Užívajte jednu tabletku ráno a jednu večer. | Принимайте одну таблетку утром и одну вечером.
+Peter: Ďakujem, pani doktorka. | Спасибо, пани доктор.
+? Как принимать таблетки? | Утром и вечером | Только утром, После обеда
+
+# 15 | Na cudzineckej polícii | В миграционной полиции
+Úradník: Dobrý deň. Čo potrebujete? | Добрый день. Что вам нужно?
+Olena: Chcem požiadať o prechodný pobyt. | Я хочу подать на временное проживание.
+Úradník: Máte všetky dokumenty? Pas, fotky, potvrdenie o ubytovaní? | У вас есть все документы? Паспорт, фото, подтверждение о жилье?
+Olena: Áno, ale nemám výpis z registra trestov. | Да, но у меня нет справки о несудимости.
+? Какого документа нет у Олены? | Справки о несудимости | Паспорта, Фото
+Úradník: Bez neho to nejde. Musí byť preložený a overený. | Без неё не получится. Она должна быть переведена и заверена.
+Olena: Dobre. Aké sú úradné hodiny? | Хорошо. Какие часы приёма?
+Úradník: V pondelok a v stredu od ôsmej do tretej. | В понедельник и в среду с восьми до трёх.
+? Когда приём? | В понедельник и в среду | Каждый день, Во вторник и в четверг
+Olena: Ďakujem, prídem v stredu. | Спасибо, я приду в среду.
+? Каким должен быть документ? | Переведённым и заверенным | Только переведённым, Любым
+
+# 16 | Pohovor | Собеседование
+Personalistka: Dobrý deň, posaďte sa. Prečo chcete pracovať u nás? | Добрый день, садитесь. Почему вы хотите работать у нас?
+Ivan: Mám päť rokov skúseností ako vodič a rád pracujem v tíme. | У меня пять лет опыта работы водителем, и я люблю работать в команде.
+Personalistka: Máte vodičský preukaz na nákladné auto? | У вас есть права на грузовик?
+Ivan: Áno, mám. | Да, есть.
+? Кем работал Иван? | Водителем | Поваром, Учителем
+Personalistka: Práca je na zmeny, aj v noci. Nevadí vám to? | Работа посменная, и ночью тоже. Вас это не смущает?
+Ivan: Nevadí. Aký je plat? | Не смущает. Какая зарплата?
+Personalistka: Hodinová mzda je deväť eur, nočné zmeny sú lepšie platené. | Почасовая оплата девять евро, ночные смены оплачиваются лучше.
+? Сколько платят в час? | Девять евро | Восемь евро, Десять евро
+Ivan: Ponúkate aj ubytovanie? | Вы предлагаете и жильё?
+Personalistka: Áno, prvé tri mesiace zadarmo. | Да, первые три месяца бесплатно.
+? Сколько месяцев жильё бесплатно? | Три | Один, Шесть
+
+# 17 | Plány na víkend | Планы на выходные
+Marek: Čo budeš robiť cez víkend? | Что ты будешь делать на выходных?
+Jana: Ak bude pekne, pôjdeme na Kamzík. | Если будет хорошая погода, мы пойдём на Камзик.
+Marek: Podľa predpovede bude v sobotu pršať. | По прогнозу в субботу будет дождь.
+? Какая погода будет в субботу? | Дождь | Солнце, Снег
+Jana: Tak pôjdeme v nedeľu. V nedeľu bude slnečno. | Тогда пойдём в воскресенье. В воскресенье будет солнечно.
+Marek: Môžem ísť s vami? | Можно мне пойти с вами?
+Jana: Jasné! Zraz je o deviatej na zastávke. | Конечно! Встречаемся в девять на остановке.
+? Где встреча? | На остановке | У кинотеатра, Дома у Яны
+Marek: Dobre, budem tam. Zoberiem aj kameru. | Хорошо, буду там. Возьму и камеру.
+Jana: Ale nezabudni teplú bundu, ráno bude zima! | Но не забудь тёплую куртку, утром будет холодно!
+? Что Яна советует взять? | Тёплую куртку | Зонт, Еду
+
+# 18 | Konečne doma | Наконец дома
+Mama: Ahoj, Peter! Už si sa vrátil? | Привет, Петер! Ты уже вернулся?
+Peter: Áno, konečne som doma. Celý deň som robil. | Да, наконец я дома. Весь день я работал.
+Mama: Urobil si aj ten projekt? | А тот проект ты сделал?
+Peter: Robil som ho celý týždeň a dnes som ho konečne urobil! | Я делал его всю неделю, и сегодня наконец сделал!
+? Когда Петер закончил проект? | Сегодня | Вчера, Ещё не закончил
+Mama: Výborne! Kúpil si chlieb? | Отлично! Ты купил хлеб?
+Peter: Nie, zabudol som. Kúpim ho zajtra ráno. | Нет, забыл. Куплю его завтра утром.
+? Что Петер забыл? | Купить хлеб | Позвонить маме, Закрыть окно
+Mama: Dobre. A otvor okno, je tu teplo. | Хорошо. И открой окно, здесь тепло.
+Peter: Hneď ho otvorím. | Сейчас открою.
+? «Kúpim» — это… | Будущее время | Настоящее время, Прошедшее время
+
+# 19 | Telefonát do firmy | Звонок в фирму
+Recepčná: Firma Technostav, dobrý deň, prosím. | Фирма «Техностав», добрый день, слушаю.
+Ivan: Dobrý deň, tu je Ivan Petrov. Môžem hovoriť s pánom Horváthom? | Добрый день, это Иван Петров. Могу я поговорить с паном Хорватом?
+Recepčná: Žiaľ, pán Horváth má teraz poradu. | К сожалению, у пана Хорвата сейчас совещание.
+? Почему Хорват не может говорить? | У него совещание | Он болен, Он в отпуске
+Ivan: Môžem mu nechať odkaz? | Могу я оставить ему сообщение?
+Recepčná: Samozrejme. Aké máte číslo? | Конечно. Какой у вас номер?
+Ivan: Nula deväť, štyri, osem... Poslal som mu aj e-mail. | Ноль девять, четыре, восемь... Я отправил ему и письмо.
+Recepčná: Dobre, poviem mu to. Zavolá vám po obede. | Хорошо, я ему передам. Он перезвонит вам после обеда.
+? Когда Хорват перезвонит? | После обеда | Утром, Завтра
+Ivan: Ďakujem, ste veľmi milá. Dovidenia. | Спасибо, вы очень любезны. До свидания.
+? Что ещё отправил Иван? | Письмо | Фото, Документы
+
+# 20 | Hokej a pivo | Хоккей и пиво
+Marek: Máš chuť ísť dnes večer von? | Хочешь сегодня вечером куда-нибудь пойти?
+Ivan: Kam? | Куда?
+Marek: Do krčmy. Hrá Slovensko proti Česku! | В пивную. Словакия играет против Чехии!
+? Кто играет? | Словакия и Чехия | Словакия и Канада, Чехия и Финляндия
+Ivan: Ja hokej veľmi nepoznám. Je to lepšie ako futbal? | Я хоккей плохо знаю. Это лучше, чем футбол?
+Marek: Pre Slovákov je hokej najlepší šport na svete! | Для словаков хоккей — лучший спорт на свете!
+Ivan: Dobre, prídem. O koľkej? | Хорошо, приду. Во сколько?
+Marek: Zápas začína o ôsmej. Zraz o pol ôsmej. | Матч начинается в восемь. Встречаемся в половине восьмого.
+? Во сколько встреча? | В половине восьмого | В восемь, В семь
+Ivan: Super. Ale ja platím prvé pivo! | Супер. Но первое пиво — за мной!
+? Какой спорт для словаков лучший? | Хоккей | Футбол, Лыжи
+
+# 42 | Myslím na teba | Я думаю о тебе
+Olena: Ahoj, Marek! Prepáč, čakáš dlho? | Привет, Марек! Извини, ты долго ждёшь?
+Marek: Ahoj! Nie, čakám na teba len desať minút. | Привет! Нет, жду тебя всего десять минут.
+Olena: Bola som u lekára. Bolí ma hlava. | Я была у врача. У меня болит голова.
+? Где была Олена? | У врача | На работе, В магазине
+Marek: Chudák! A čo ti povedal? | Бедняжка! И что он тебе сказал?
+Olena: Mám veľa stresu. Stále myslím na prácu. | У меня много стресса. Я всё время думаю о работе.
+? Как сказать «думаю о работе»? | Myslím na prácu | Myslím o práci, Myslím pre prácu
+Marek: Tak na prácu nemysli! Teším sa na víkend, ideme do kina. | Тогда не думай о работе! Я жду не дождусь выходных, мы идём в кино.
+Olena: Super. Kedy začína film? | Супер. Когда начинается фильм?
+Marek: O hodinu. Musíme ísť. | Через час. Нам надо идти.
+? «O hodinu» значит… | Через час | Час назад, В час
