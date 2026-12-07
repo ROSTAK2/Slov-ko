@@ -340,9 +340,13 @@ struct LessonView: View {
                         .scaleEffect(session.isComboMilestone ? 1.1 : 1)
                 }
                 Spacer()
-                if isWrong && TutorClient.hasKey {
+                if isWrong {
                     Button {
-                        showExplain = true
+                        if TutorClient.hasKey {
+                            showExplain = true
+                        } else {
+                            ClaudeLink.open(ClaudeLink.explain(exercise, userAnswer: session.lastAnswer))
+                        }
                     } label: {
                         Label("Почему?", systemImage: "sparkles")
                             .font(.subheadline.weight(.bold))
@@ -581,7 +585,7 @@ struct ExplainSheet: View {
         }
         .task {
             do {
-                text = try await TutorClient.explainMistake(model: store.state.tutorModel,
+                text = try await TutorClient.explainMistake(model: store.activeTutorModel,
                                                            exercise: exercise, userAnswer: userAnswer)
             } catch {
                 self.error = error.localizedDescription

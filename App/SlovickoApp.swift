@@ -48,6 +48,7 @@ struct RootView: View {
         .onAppear {
             Speech.shared.rate = Float(store.state.speechRate)
             SoundFX.shared.enabled = store.state.soundsOn
+            TutorClient.provider = TutorProvider(rawValue: store.state.tutorProvider) ?? .gemini
             showOnboarding = !store.state.onboarded
         }
         .fullScreenCover(isPresented: $showOnboarding) {

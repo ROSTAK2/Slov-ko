@@ -78,34 +78,56 @@ struct ProfileView: View {
                 }
 
                 Section {
+                    Picker("Провайдер", selection: $store.state.tutorProvider) {
+                        ForEach(TutorProvider.allCases) { provider in
+                            Text(provider.title).tag(provider.rawValue)
+                        }
+                    }
+                    .onChange(of: store.state.tutorProvider) { value in
+                        TutorClient.provider = TutorProvider(rawValue: value) ?? .gemini
+                        apiKey = ""
+                        keySaved = TutorClient.hasKey
+                    }
                     if keySaved {
                         Label("Ключ сохранён", systemImage: "checkmark.seal.fill")
                             .foregroundColor(Theme.green)
                         Button("Удалить ключ", role: .destructive) {
-                            Keychain.save("", for: TutorClient.apiKeyName)
+                            Keychain.save("", for: TutorClient.keyName(for: TutorClient.provider))
                             keySaved = false
                         }
                     } else {
-                        SecureField("sk-ant-…", text: $apiKey)
+                        SecureField(isGemini ? "Ключ из aistudio.google.com (AIza…)" : "sk-ant-…", text: $apiKey)
                             .textInputAutocapitalization(.never)
                             .autocorrectionDisabled()
                         Button("Сохранить ключ") {
-                            Keychain.save(apiKey.trimmingCharacters(in: .whitespacesAndNewlines), for: TutorClient.apiKeyName)
+                            Keychain.save(apiKey.trimmingCharacters(in: .whitespacesAndNewlines),
+                                          for: TutorClient.keyName(for: TutorClient.provider))
                             apiKey = ""
                             keySaved = TutorClient.hasKey
                         }
                         .disabled(apiKey.trimmingCharacters(in: .whitespaces).isEmpty)
                     }
-                    Picker("Модель", selection: $store.state.tutorModel) {
-                        ForEach(TutorModel.allCases) { model in
-                            Text(model.title).tag(model.rawValue)
+                    if isGemini {
+                        Picker("Модель", selection: $store.state.geminiModel) {
+                            ForEach(GeminiModel.allCases) { model in
+                                Text(model.title).tag(model.rawValue)
+                            }
                         }
+                        .pickerStyle(.navigationLink)
+                    } else {
+                        Picker("Модель", selection: $store.state.tutorModel) {
+                            ForEach(TutorModel.allCases) { model in
+                                Text(model.title).tag(model.rawValue)
+                            }
+                        }
+                        .pickerStyle(.navigationLink)
                     }
-                    .pickerStyle(.navigationLink)
                 } header: {
                     Text("ИИ-репетитор")
                 } footer: {
-                    Text("Ключ с console.anthropic.com хранится только на этом iPhone и отправляется только в Anthropic API.")
+                    Text(isGemini
+                         ? "Бесплатный ключ: aistudio.google.com → Get API key. Хранится только на этом iPhone. Gemini не работает в России без VPN; на бесплатном тарифе Google может использовать переписку для улучшения моделей."
+                         : "Ключ с console.anthropic.com хранится только на этом iPhone и отправляется только в Anthropic API.")
                 }
 
                 Section {
@@ -145,8 +167,15 @@ struct ProfileView: View {
             } message: {
                 Text("Уроки, опыт, серия и словарь будут удалены.")
             }
-            .onAppear { keySaved = TutorClient.hasKey }
+            .onAppear {
+                TutorClient.provider = TutorProvider(rawValue: store.state.tutorProvider) ?? .gemini
+                keySaved = TutorClient.hasKey
+            }
         }
+    }
+
+    private var isGemini: Bool {
+        store.state.tutorProvider == TutorProvider.gemini.rawValue
     }
 
     private var voiceHint: String {

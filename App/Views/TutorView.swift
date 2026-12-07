@@ -60,13 +60,7 @@ struct TutorView: View {
 
     var body: some View {
         NavigationStack {
-            Group {
-                if hasKey {
-                    content
-                } else {
-                    noKey
-                }
-            }
+            content
             .navigationTitle("Репетитор")
             .onAppear {
                 hasKey = TutorClient.hasKey
@@ -80,6 +74,71 @@ struct TutorView: View {
 
     private var content: some View {
         List {
+            Section {
+                ForEach(Scenarios.all) { scenario in
+                    Button {
+                        Haptics.tap()
+                        let weak = store.practiceWords(limit: 8).map { $0.sk }
+                        ClaudeLink.open(ClaudeLink.conversation(scenario, level: level, weakWords: weak))
+                    } label: {
+                        HStack(spacing: 14) {
+                            Text(scenario.emoji).font(.title)
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(scenario.title).font(.headline).foregroundColor(.primary)
+                                Text(scenario.details).font(.subheadline).foregroundColor(.secondary)
+                            }
+                            Spacer(minLength: 4)
+                            Image(systemName: "arrow.up.right.square")
+                                .foregroundColor(Theme.blue)
+                        }
+                        .padding(.vertical, 4)
+                    }
+                    .buttonStyle(.plain)
+                }
+                Button {
+                    Haptics.tap()
+                    ClaudeLink.open(ClaudeLink.weakWordsPractice(store.practiceWords(limit: 10), level: level))
+                } label: {
+                    Label("Тренировка моих трудных слов", systemImage: "brain.head.profile")
+                        .font(.headline)
+                }
+                .disabled(store.state.cards.isEmpty)
+            } header: {
+                Text("Бесплатно — в приложении Claude")
+            } footer: {
+                Text("Откроется Claude с готовым заданием под ваш уровень (\(level)) и ваши трудные слова — тратится лимит вашей подписки Claude, без ключей. Текст задания также копируется: если поле ввода пустое, просто вставьте его.")
+            }
+
+            if hasKey {
+                builtInSections
+            } else {
+                setupSection
+            }
+        }
+    }
+
+    private var setupSection: some View {
+        Section {
+            VStack(alignment: .leading, spacing: 8) {
+                Text("Бесплатно с Google Gemini:").font(.headline)
+                Text("1. Откройте **aistudio.google.com** и войдите с Google-аккаунтом.")
+                Text("2. Нажмите **Get API key → Create API key**.")
+                Text("3. Скопируйте ключ и вставьте его: **Профиль → ИИ-репетитор**.")
+                Text("Gemini API не работает в России — там нужен VPN. В Словакии работает без него. На бесплатном тарифе Google может использовать переписку для улучшения своих моделей — не пишите туда личных данных.")
+                    .font(.footnote)
+                    .foregroundColor(.secondary)
+                    .padding(.top, 4)
+            }
+            .padding(.vertical, 4)
+        } header: {
+            Text("Разговор и новые уроки прямо в Slovíčko")
+        } footer: {
+            Text("Можно и через платный ключ Claude API — выберите провайдера в Профиле.")
+        }
+    }
+
+    @ViewBuilder
+    private var builtInSections: some View {
             Section {
                 ForEach(Scenarios.all) { scenario in
                     NavigationLink {
@@ -96,7 +155,7 @@ struct TutorView: View {
                     }
                 }
             } header: {
-                Text("Разговорная практика")
+                Text("Разговор прямо в Slovíčko")
             } footer: {
                 Text("Репетитор говорит по-словацки на вашем уровне (\(level)), переводит свои реплики и исправляет ваши ошибки по-русски.")
             }
@@ -138,7 +197,6 @@ struct TutorView: View {
             } footer: {
                 Text("Бесконечная практика: ИИ составит урок со словами, предложениями и грамматикой по вашей теме.")
             }
-        }
     }
 
     private var noKey: some View {
@@ -169,7 +227,7 @@ struct TutorView: View {
         generateError = nil
         Task {
             do {
-                let lesson = try await TutorClient.generateLesson(model: store.state.tutorModel,
+                let lesson = try await TutorClient.generateLesson(model: store.activeTutorModel,
                                                                   topic: request, level: level)
                 let exercises = ExerciseFactory.make(lesson: lesson, unitWords: lesson.words,
                                                      allWords: course.allWords,
@@ -355,7 +413,7 @@ struct ChatView: View {
         let messages = history
         Task {
             do {
-                let result = try await TutorClient.send(model: store.state.tutorModel,
+                let result = try await TutorClient.send(model: store.activeTutorModel,
                                                         system: system, messages: messages)
                 // Ответ модели кладём в историю целиком и без изменений.
                 history.append(["role": "assistant", "content": result.content])

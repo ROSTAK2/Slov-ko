@@ -38,6 +38,9 @@ struct AppState: Codable {
     var speakingEnabled: Bool = true
     var speakingPausedUntil: Date = .distantPast
     var blitzBest: Int = 0
+    /// "gemini" (бесплатный ключ Google) или "claude" (платный ключ Anthropic).
+    var tutorProvider: String = "gemini"
+    var geminiModel: String = "gemini-flash-latest"
 
     init() {}
 
@@ -68,6 +71,8 @@ struct AppState: Codable {
         speakingEnabled = try c.decodeIfPresent(Bool.self, forKey: .speakingEnabled) ?? d.speakingEnabled
         speakingPausedUntil = try c.decodeIfPresent(Date.self, forKey: .speakingPausedUntil) ?? d.speakingPausedUntil
         blitzBest = try c.decodeIfPresent(Int.self, forKey: .blitzBest) ?? d.blitzBest
+        tutorProvider = try c.decodeIfPresent(String.self, forKey: .tutorProvider) ?? d.tutorProvider
+        geminiModel = try c.decodeIfPresent(String.self, forKey: .geminiModel) ?? d.geminiModel
     }
 }
 
@@ -156,6 +161,11 @@ final class ProgressStore: ObservableObject {
         guard !state.unlimitedHearts, state.hearts < Self.maxHearts else { return nil }
         let missing = Double(Self.maxHearts - state.hearts)
         return state.heartsUpdatedAt.addingTimeInterval(missing * Self.heartRefill)
+    }
+
+    /// Модель репетитора у выбранного провайдера.
+    var activeTutorModel: String {
+        state.tutorProvider == TutorProvider.gemini.rawValue ? state.geminiModel : state.tutorModel
     }
 
     /// Можно ли сейчас давать упражнения на произношение.
@@ -283,6 +293,8 @@ final class ProgressStore: ObservableObject {
         fresh.reminderHour = state.reminderHour
         fresh.reminderMinute = state.reminderMinute
         fresh.tutorModel = state.tutorModel
+        fresh.tutorProvider = state.tutorProvider
+        fresh.geminiModel = state.geminiModel
         fresh.speechRate = state.speechRate
         fresh.soundsOn = state.soundsOn
         fresh.heartsNotify = state.heartsNotify
