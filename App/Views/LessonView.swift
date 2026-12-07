@@ -23,6 +23,8 @@ final class LessonSession: ObservableObject {
     @Published var combo = 0
     var bestCombo = 0
     var mistakes = 0
+    /// Ошибки на новых словах: карточек ещё нет, отметим их после урока.
+    var newWordMistakes: [String] = []
     var lastAnswer = ""
     var rewarded = false
 
@@ -74,7 +76,13 @@ final class LessonSession: ObservableObject {
             Haptics.error()
             SoundFX.shared.play(.wrong)
             if usesHearts { store.loseHeart() }
-            if let key = exercise.wordKey { store.markWeak(key) }
+            if let key = exercise.wordKey {
+                if store.state.cards[key] == nil {
+                    newWordMistakes.append(key)
+                } else {
+                    store.markWeak(key)
+                }
+            }
             queue.append(exercise)  // ошибку повторим в конце урока
         } else {
             registerCorrect()
@@ -514,8 +522,10 @@ struct LessonCompleteView: View {
         switch session.kind {
         case .course:
             store.completeLesson(session.lesson, xp: session.xpEarned, markCompleted: true)
+            session.newWordMistakes.forEach { store.markWeak($0) }
         case .ai:
             store.completeLesson(session.lesson, xp: session.xpEarned, markCompleted: false)
+            session.newWordMistakes.forEach { store.markWeak($0) }
         case .practice:
             store.gainHeart()
             store.addXP(session.xpEarned)

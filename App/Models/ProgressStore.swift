@@ -219,12 +219,31 @@ final class ProgressStore: ObservableObject {
         return state.cards.values.filter { $0.due <= now }.count
     }
 
-    /// Ошибка в уроке — слово сразу попадает в повторение.
+    /// Ошибка в уроке — слово сразу попадает в повторение, а ошибка запоминается.
     func markWeak(_ sk: String) {
         guard var c = state.cards[sk] else { return }
         c.due = Date()
         c.ease = max(1.3, c.ease - 0.1)
+        c.lapses += 1
         state.cards[sk] = c
+    }
+
+    /// Слова для тренировки с Claude — два честных списка:
+    /// реальные ошибки (больше всего ошибок — первыми) и слова, которым пора на повторение.
+    func tutorWordSets(limit: Int = 10) -> (mistakes: [WordPair], review: [WordPair]) {
+        let mistakes = state.cards.values
+            .filter { $0.lapses > 0 }
+            .sorted { ($0.lapses, -$0.ease) > ($1.lapses, -$1.ease) }
+            .prefix(limit)
+            .map { WordPair(sk: $0.sk, ru: $0.ru) }
+        let taken = Set(mistakes.map { $0.sk })
+        let now = Date()
+        let review = state.cards.values
+            .filter { $0.due <= now && !taken.contains($0.sk) }
+            .sorted { $0.due < $1.due }
+            .prefix(max(0, limit - mistakes.count))
+            .map { WordPair(sk: $0.sk, ru: $0.ru) }
+        return (Array(mistakes), Array(review))
     }
 
     /// grade: 0 — снова, 1 — трудно, 2 — хорошо, 3 — легко.

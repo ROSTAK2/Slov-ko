@@ -78,8 +78,10 @@ struct TutorView: View {
                 ForEach(Scenarios.all) { scenario in
                     Button {
                         Haptics.tap()
-                        let weak = store.practiceWords(limit: 8).map { $0.sk }
-                        ClaudeLink.open(ClaudeLink.conversation(scenario, level: level, weakWords: weak))
+                        let words = store.tutorWordSets(limit: 8)
+                        ClaudeLink.open(ClaudeLink.conversation(scenario, level: level,
+                                                                mistakes: words.mistakes.map { $0.sk },
+                                                                review: words.review.map { $0.sk }))
                     } label: {
                         HStack(spacing: 14) {
                             Text(scenario.emoji).font(.title)
@@ -97,12 +99,13 @@ struct TutorView: View {
                 }
                 Button {
                     Haptics.tap()
-                    ClaudeLink.open(ClaudeLink.weakWordsPractice(store.practiceWords(limit: 10), level: level))
+                    let words = store.tutorWordSets(limit: 10)
+                    ClaudeLink.open(ClaudeLink.wordsPractice(mistakes: words.mistakes, review: words.review, level: level))
                 } label: {
-                    Label("Тренировка моих трудных слов", systemImage: "brain.head.profile")
+                    Label(practiceTitle, systemImage: "brain.head.profile")
                         .font(.headline)
                 }
-                .disabled(store.state.cards.isEmpty)
+                .disabled(practiceDisabled)
             } header: {
                 Text("Бесплатно — в приложении Claude")
             } footer: {
@@ -115,6 +118,19 @@ struct TutorView: View {
                 setupSection
             }
         }
+    }
+
+    /// Честное название кнопки: есть ли реальные ошибки или только слова на повторение.
+    private var practiceTitle: String {
+        let words = store.tutorWordSets()
+        if !words.mistakes.isEmpty { return "Тренировка: мои ошибки (\(words.mistakes.count))" }
+        if !words.review.isEmpty { return "Тренировка: слова на повторение (\(words.review.count))" }
+        return "Тренировка слов — пока нечего повторять"
+    }
+
+    private var practiceDisabled: Bool {
+        let words = store.tutorWordSets()
+        return words.mistakes.isEmpty && words.review.isEmpty
     }
 
     private var setupSection: some View {

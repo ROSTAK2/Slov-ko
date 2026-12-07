@@ -389,7 +389,8 @@ enum ClaudeLink {
         }
     }
 
-    static func conversation(_ scenario: Scenario, level: String, weakWords: [String]) -> String {
+    static func conversation(_ scenario: Scenario, level: String,
+                             mistakes: [String], review: [String]) -> String {
         var text = """
         Давай поупражняемся в словацком. Ты — дружелюбный репетитор словацкого для русскоязычного, \
         который переезжает в Словакию ради работы и учёбы. Мой уровень: \(level).
@@ -398,20 +399,32 @@ enum ClaudeLink {
         После каждой своей реплики — строка «---», перевод на русский, а если в моём сообщении были ошибки — \
         «✏️ Исправления:» в виде «неправильно → правильно» с коротким объяснением по-русски.
         """
-        if !weakWords.isEmpty {
-            text += "\nПо возможности используй слова, в которых я ошибаюсь: \(weakWords.joined(separator: ", "))."
+        if !mistakes.isEmpty {
+            text += "\nОбязательно используй слова, в которых я ошибаюсь: \(mistakes.joined(separator: ", "))."
+        }
+        if !review.isEmpty {
+            text += "\nПо возможности используй и слова, которые мне пора повторить: \(review.joined(separator: ", "))."
         }
         text += "\nНачни первым."
         return text
     }
 
-    static func weakWordsPractice(_ words: [WordPair], level: String) -> String {
-        let list = words.map { "\($0.sk) — \($0.ru)" }.joined(separator: "; ")
-        return """
-        Я учу словацкий (уровень \(level)), мой родной язык — русский. Вот слова, в которых я чаще всего ошибаюсь: \(list).
-        Проведи со мной тренировку: по одному заданию за раз (перевод фраз в обе стороны, вставь слово в правильной форме, \
-        составь предложение). Жди моего ответа, проверяй его и объясняй ошибки по-русски. Начни с первого задания.
+    static func wordsPractice(mistakes: [WordPair], review: [WordPair], level: String) -> String {
+        let format: ([WordPair]) -> String = { $0.map { "\($0.sk) — \($0.ru)" }.joined(separator: "; ") }
+        var text = "Я учу словацкий (уровень \(level)), мой родной язык — русский."
+        if !mistakes.isEmpty {
+            text += "\nСлова, в которых я ошибался (первыми — где ошибок больше): \(format(mistakes))."
+        }
+        if !review.isEmpty {
+            text += "\nСлова, которые мне пора повторить: \(format(review))."
+        }
+        text += """
+
+        Проведи со мной тренировку: по одному заданию за раз (перевод фраз в обе стороны, вставь слово \
+        в правильной форме, составь предложение)\(mistakes.isEmpty ? "" : "; больше всего внимания — словам с ошибками"). \
+        Жди моего ответа, проверяй его и объясняй ошибки по-русски. Начни с первого задания.
         """
+        return text
     }
 
     static func explain(_ exercise: Exercise, userAnswer: String) -> String {
