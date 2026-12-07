@@ -23,6 +23,22 @@ a Kedy = Когда | môžem = я могу | očakávať = ожидать | sp�
 h Firma poskytuje stravné ___. => poskytovať + винительный, мн. ч.: lístk**y**.
 h Kedy dostanem ___ väzbu? => dostať + винительный: spätná → spätn**ú** väzbu.
 h Aké sú možnosti kariérneho ___? => «Возможности чего?» — родительный: rast → rast**u**.
+a V prílohe = В приложении | posielam = отправляю | svoj = своё | životopis = резюме
+a Mám = У меня | vysokoškolské = высшее | vzdelanie = образование
+a Mám = У меня | tri roky = три года | praxe = опыта | v logistike = в логистике
+a K žiadosti = К заявлению | priložte = приложите | motivačný list = мотивационное письмо
+a Referencie = Рекомендации | vám = вам | pošlem = вышлю | na požiadanie = по запросу
+h Mám tri roky ___ v logistike. => После «tri roky» — родительный (чего?): prax → prax**e**.
+h V prílohe posielam svoj ___. => životopis — неодушевлённый мужской род: винительный = именительный.
+h K žiadosti ___ motivačný list. => Вежливая просьба — повелительное на «vy»: prilož**te**.
+a Ozveme sa = Мы свяжемся | vám = с вами | do konca týždňa = до конца недели
+a Výberové konanie = В отборе | má = (имеет) | tri kolá = три тура
+a Skúšobná doba = Испытательный срок | trvá = длится | tri mesiace = три месяца
+a Môžete = Можете | nastúpiť = приступить | od prvého = с первого числа
+a Rozhodol som sa = Я решил | ponuku = предложение | prijať = принять
+h Ozveme sa vám do konca ___. => do + родительный: týždeň → týždň**a** (беглое «e» выпадает).
+h Skúšobná doba ___ tri mesiace. => doba — одна, 3-е лицо ед. ч.: **trvá**.
+h Môžete ___ od prvého? => После môžete — инфинитив: **nastúpiť**.
 
 # 22
 a Podľa mňa = По-моему | je to = это | dobrý nápad = хорошая идея
@@ -49,6 +65,22 @@ a Ďakujem = Спасибо | všetkým = всем | poradu = совещание
 h Pokračujme ďalším ___. => pokračovať + творительный (чем?): bod → bod**om**.
 h Na programe sú tri ___. => 2–4 + именительный мн. ч.: bod → bod**y**.
 h Na porade boli ___ všetci kolegovia. => О мужчинах во мн. ч. окончание **-í**: prítomn**í** (как všetci).
+a Pošlem vám = Я пришлю вам | odkaz = ссылку | na poradu = на совещание
+a Počujete ma = Вы меня слышите
+a Obraz = изображение | sa vám seká = У вас зависает
+a Môžete = Можете | zdieľať obrazovku = показать экран
+a Prosím = Пожалуйста | stlmte si = выключите | mikrofón = микрофон
+h Pošlem vám ___ na poradu. => odkaz — неодушевлённый мужской род: винительный = именительный.
+h ___ ma? => Вопрос на «vy» — počuť: počuj**ete**.
+h Môžete ___ obrazovku? => После môžete — инфинитив: **zdieľať**.
+a Mám = У меня | jednu = одно | námietku = возражение
+a Prepáčte = Извините | že = что | vás preruším = перебиваю
+a Nechajte ma = Дайте мне | dokončiť = закончить | prosím = пожалуйста
+a Mám obavy = Я опасаюсь | že = что | to nestihneme = мы не успеем
+a Pochybujem = Сомневаюсь | že = что | je to = это | dobrý nápad = хорошая идея
+h Mám ___, že to nestihneme. => «Опасаться» — mať **obavy** (мн. ч.: «иметь опасения»).
+h Nechajte ma ___, prosím. => nechať + инфинитив: «дайте закончить» — nechajte ma **dokončiť**.
+h ___, že je to dobrý nápad. => «Я сомневаюсь» — pochybova**ť** → pochyb**ujem**.
 
 # 23
 a Obraciam sa = Обращаюсь | na Vás = к Вам | vo veci = по вопросу | faktúry = счёта
@@ -75,6 +107,22 @@ a Teším sa na = Жду | Vašu odpoveď = Вашего ответа
 h V ___ problémov mi zavolajte. => «в случае» = v **prípade** + родительный.
 h Teším sa ___ spoluprácu. => tešiť sa **na** + винительный — «ждать с нетерпением».
 h Neváhajte ma ___. => После «neváhajte» — инфинитив: kontaktova**ť**.
+a Ahoj Peter = Привет, Петер | posielam ti = отправляю тебе | tú tabuľku = ту таблицу
+a Daj vedieť = Дай знать | či = ли | ti = тебе | to = это | tak = так | vyhovuje = подходит
+a Mimochodom = Кстати | kedy = когда | máš = у тебя | dovolenku = отпуск
+a Ozvi sa = Напиши | hneď ako = как только | to = это | budeš mať = у тебя будет
+a Vďaka = Спасибо | a = и | zatiaľ = пока
+h ___ vedieť, či ti to vyhovuje. => Просьба к одному (на «ты») — повелительное: dať → **Daj**.
+h Ozvi sa, hneď ___ to budeš mať. => «Как только» — hneď **ako** (или len čo).
+h ___ a zatiaľ! => Разговорное «спасибо» — **vďaka** (ďakujem — нейтрально).
+a Ďakujem = Спасибо | za rýchlu odpoveď = за быстрый ответ
+a Ospravedlňujem sa = Извиняюсь | za oneskorenú odpoveď = за запоздалый ответ
+a Dovoľte mi = Позвольте | pripomenúť = напомнить | termín = о сроке
+a Uvedené = Указанные | dokumenty = документы | nájdete = вы найдёте | v prílohe = в приложении
+a Kolegu = коллегу | dávam = Ставлю | do kópie = в копию
+h Ďakujem za rýchlu ___. => za + винительный; odpoveď (женский род на согласную) не меняется.
+h Ospravedlňujem sa za ___ odpoveď. => za + винительный, женский род: oneskoren**ú**.
+h Dokumenty nájdete v ___. => v + местный: príloha → prílo**he** (h сохраняется).
 
 # 24
 a Mohli by ste = Не могли бы вы | mi = мне | poslať = прислать | tú správu = этот отчёт
@@ -101,6 +149,22 @@ a Hypoteticky = Гипотетически | by to bolo = это было бы |
 h Čo by sa ___, keby sme to nestihli? => «Что» — средний род → l-форма на **-o**: stal**o**.
 h Keby sme to ___ skôr, bolo by to lacnejšie. => После «keby sme» — l-форма мн. ч.: objedna**li**.
 h Podľa ___ by to bolo drahé. => podľa + родительный: odhad → odhad**u**.
+a Keby som mal = Если бы у меня было | viac času = больше времени | cestoval by som = я бы путешествовал
+a Keby som vyhral = Если бы я выиграл | v lotérii = в лотерею | kúpil by som = я бы купил | dom = дом
+a Na tvojom mieste = На твоём месте | by som = я бы | to = этого | neurobil = не сделал
+a Nikdy by som = Я бы никогда | neodišiel = не уехал | zo Slovenska = из Словакии
+a Mojím snom = Моя мечта | je = — | vlastná = собственная | firma = фирма
+h Keby som mal viac času, ___ by som. => Условное наклонение = l-форма + by: **cestoval** by som.
+h Na tvojom mieste ___ to neurobil. => «Я бы» — **by som** (bych — это по-чешски!).
+h Keby som ___ v lotérii, kúpil by som dom. => После keby — l-форма: **vyhral** (keby som vyhral).
+a Mal by si = Тебе стоило бы | ísť = сходить | k lekárovi = к врачу
+a Nemal by si = Тебе не стоило бы | toľko = столько | pracovať = работать
+a Mali by ste si = Вам стоило бы | oddýchnuť = отдохнуть
+a Môžeš mi = Можешь мне | poradiť = посоветовать
+a Skúsil by som = Я бы попробовал | to = (это) | ešte raz = ещё раз
+h ___ by si ísť k lekárovi. => «Тебе стоило бы» — **mal** by si (дословно «ты имел бы»).
+h Mali by ste si ___. => После mali by ste — инфинитив: **oddýchnuť**.
+h Môžeš mi ___? => После môžeš — инфинитив: **poradiť**.
 
 # 25
 a Termín podania = Срок подачи | prihlášok = заявлений | je = (есть — глагол «быть») | do konca februára = до конца февраля
@@ -127,6 +191,22 @@ a Po štátnych skúškach = После госэкзаменов | budem = я с
 h Píšem diplomovú ___. => písať + винительный: práca → prác**u**.
 h Témou ___ práce je ekonómia. => «Тема чьей работы?» — родительный: moja → **mojej**.
 h Používam veľa ___. => «много» + родительный мн. ч.: zdroj → zdroj**ov**.
+a Bývam = Я живу | na internáte = в общежитии | v dvojposteľovej izbe = в двухместной комнате
+a Na každom poschodí = На каждом этаже | je = есть | kuchynka = кухонька
+a Práčovňa = Прачечная | je = — | v suteréne = в подвале
+a Nočný pokoj = Ночная тишина | je = — | od desiatej = с десяти
+a Na vrátnici = На вахте | ukážte = покажите | študentský preukaz = студенческий билет
+h Bývam na ___. => na + местный: internát → internát**e**.
+h Na každom ___ je kuchynka. => na + местный: poschodie → poschod**í**.
+h Na ___ ukážte študentský preukaz. => na + местный: vrátnica → vrátnic**i**.
+a Zajtra = Завтра | mám = у меня | ústnu skúšku = устный экзамен
+a Z písomky = За контрольную | som dostal = я получил | jednotku = единицу
+a Ak prepadneš = Если провалишься | máš = у тебя есть | opravný termín = пересдача
+a Na skúške = На экзамене | sa nesmie = нельзя | používať = пользоваться | ťahák = шпаргалкой
+a Uspel som = Я сдал | na prvý pokus = с первой попытки
+h Zajtra mám ústnu ___. => mať + винительный: skúška → skúšk**u**.
+h Ak ___, máš opravný termín. => «Ты» → окончание **-š**: prepadn**eš**.
+h ___ som na prvý pokus! => Прошедшее время, мужской род: **Uspel** som.
 
 # 26
 a Aký je = Какой | termín odovzdania = срок сдачи
@@ -153,6 +233,22 @@ a Aký dopad to bude mať na = Как это повлияет на | rozpočet =
 h Termín sme posunuli ___ týždeň. => «Сдвинуть на (сколько)» = posunúť **o** týždeň. «Na» — на какую дату: na pondelok.
 h Problém sme už ___. => С «sme» — l-форма мн. ч.: vyriešil**i**.
 h Máme ___ ľudí. => После «máme» — винительный; nedostatok не меняется.
+a Nahral som = Я загрузил | súbor = файл | do zdieľaného priečinka = в общую папку
+a Nemám = У меня нет | prístup = доступа | k tabuľke = к таблице
+a Kto = Кто | upravil = отредактировал | poslednú verziu = последнюю версию
+a Pridal som = Я добавил | komentár = комментарий | do dokumentu = в документ
+a Súbor = Файл | si môžete = вы можете | stiahnuť = скачать | tu = здесь
+h Nemám prístup k ___. => k + дательный: tabuľka → tabuľk**e**.
+h Nahral som súbor do ___. => do + родительный: priečinok → priečink**a** (беглое «o» выпадает).
+h Kto upravil poslednú ___? => Что отредактировал? — винительный: verzia → verz**iu**.
+a Čo = Что | sa nám podarilo = нам удалось
+a Termín = Срок | sa nám nepodarilo = нам не удалось | dodržať = соблюсти
+a Z chýb = На ошибках | sa musíme = нам нужно | poučiť = учиться
+a Nabudúce = В следующий раз | začneme = начнём | skôr = раньше
+a Projekt = Проект | bol = был | veľký = большим | úspech = успехом
+h Čo sa nám ___? => Безличное, «что» — средний род: podaril**o**.
+h Z ___ sa musíme poučiť. => z + родительный мн. ч.: chyba → chýb (без окончания, а гласная удлиняется).
+h ___ začneme skôr. => «В следующий раз» — **nabudúce** (naposledy — «в последний раз»).
 
 # 27
 a V tíme = В команде | sú = (есть — глагол «быть») | dvaja programátori = двое программистов | a = и | tri analytičky = три аналитика
@@ -179,6 +275,22 @@ a Vo Vysokých Tatrách = В Высоких Татрах | je = (есть — г
 h Idem do ___. => do + родительный: Tatry → do **Tatier**.
 h Bývam v ___. => v + местный: Košice → v Košic**iach**.
 h Prechádzali sme sa po ___. => po + местный мн. ч.: hory → po hor**ách**.
+a V starých domoch = В старых домах | je zima = холодно
+a Vo veľkých mestách = В больших городах | sú = — | vysoké = высокая | nájmy = арендная плата
+a Na uliciach = На улицах | je = — | veľa = много | ľudí = людей
+a So susedmi = С соседями | máme = у нас | dobré = хорошие | vzťahy = отношения
+a Nerád = Не люблю | hovorím = говорить | o peniazoch = о деньгах
+h V starých ___ je zima. => Местный падеж мн. ч., мужской род: dom → dom**och**.
+h So ___ máme dobré vzťahy. => s + творительный мн. ч.: sused → sused**mi**.
+h Nerád hovorím o ___. => o + местный: peniaze → peniaz**och**.
+a Moje deti = Мои дети | chodia = ходят | do škôlky = в садик
+a Rodičia = Родители | bývajú = живут | na Ukrajine = в Украине
+a Mám = У меня | modré = голубые | oči = глаза
+a Umyte si = Помойте | ruky = руки
+a Moji bratia = Мои братья | sú = — | starší = старше
+h Moje ___ chodia do škôlky. => dieťa во мн. ч. — особая форма: **deti**.
+h Mám modré ___. => oko во мн. ч. — особая форма: **oči** (как ucho → uši).
+h Moji ___ sú starší. => Мужчины во мн. ч. часто на **-ia**: brat → brat**ia**.
 
 # 28
 a Neprišiel som = Я не пришёл | pretože = потому что | som bol chorý = был болен
@@ -205,6 +317,22 @@ a Vysvetlil = Он объяснил | mi = мне | ako = как | to = это |
 h Opýtala sa, ___ prídem. => Вопрос «ли» в косвенной речи = **či**: …, či prídem (приду ли я).
 h Povedal, ___ je chorý. => «что» после «сказал» = **že**.
 h Zaujíma ma, ___ to stojí. => «сколько» = **koľko**.
+a Keď = Когда | prídem = приду | domov = домой | zavolám ti = позвоню тебе
+a Počkaj = Подожди | kým = пока | sa vrátim = я вернусь
+a Len čo = Как только | to = (это) | dokončím = закончу | pošlem ti = пришлю тебе | to = (это)
+a Odkedy = С тех пор как | tu = здесь | bývam = я живу | učím sa = я учу | po slovensky = словацкий
+a Zavolaj mi = Позвони мне | kedykoľvek = когда угодно
+h ___ prídem domov, zavolám ti. => В придаточном — **keď**; kedy — только в вопросе.
+h Zostaň tu, ___ sa nevrátim. => «Пока не» — **kým** + отрицание: kým sa **ne**vrátim.
+h ___ tu bývam, učím sa po slovensky. => «С тех пор как» — **odkedy**.
+a Učím sa = Я учусь | aby som = чтобы | našiel = найти | lepšiu prácu = лучшую работу
+a Šéf = Начальник | chce = хочет | aby sme = чтобы мы | prišli = пришли | skôr = раньше
+a Povedz mu = Скажи ему | aby = чтобы он | mi = мне | zavolal = позвонил
+a Prosím ťa = Прошу тебя | aby si = (чтобы ты) | to = об этом | nikomu = никому | nepovedal = не говорить
+a Na to, aby si = Чтобы | uspel = преуспеть | musíš = нужно | veľa = много | pracovať = работать
+h Šéf chce, ___ sme prišli skôr. => «Хотеть, чтобы» — chcieť, **aby**.
+h Učím sa, aby ___ našiel lepšiu prácu. => aby уже содержит «by»: aby **som** (не «aby by som»).
+h Povedz mu, aby mi ___. => После aby — l-форма: **zavolal**.
 
 # 29
 a Chcel by som = Я хотел бы | si založiť = открыть | bankový účet = банковский счёт
@@ -231,6 +359,22 @@ a Účtenku = Чек | si nechajte = оставьте себе
 h Minulý mesiac som ___ veľa peňazí. => Прошедшее время с «som» — l-форма: minúť → min**ul**.
 h Platím mesačnú ___. => platiť + винительный: splátka → splátk**u**.
 h Máte ___ pre študentov? => mať + винительный: zľava → zľav**u**.
+a Daňové priznanie = Налоговую декларацию | treba = нужно | podať = подать | do konca marca = до конца марта
+a Ako živnostník = Как ИП | platím = я плачу | odvody = отчисления | sám = сам
+a Zamestnávateľ = Работодатель | platí = платит | za mňa = за меня | zdravotné poistenie = медицинскую страховку
+a Daň z príjmu = Подоходный налог | je = — | devätnásť percent = девятнадцать процентов
+a Musím ísť = Мне нужно | na daňový úrad = в налоговую
+h Daňové priznanie treba podať do konca ___. => do konca + родительный: marec → marc**a**.
+h Ako živnostník platím ___ sám. => Что плачу? — винительный мн. ч.: **odvody**.
+h Daň z príjmu je devätnásť ___. => После 5 и больше — родительный мн. ч.: percento → **percent**.
+a Mám = У меня | cestovné poistenie = туристическая страховка | na celý rok = на весь год
+a Mal som nehodu = Я попал в аварию | auto = машина | je poškodené = повреждена
+a Škodu = Ущерб | treba = нужно | nahlásiť = заявить | poisťovni = в страховую компанию
+a Poistka = Полис | platí = действует | od zajtra = с завтрашнего дня
+a Poisťovňa = Страховая компания | zaplatí = оплатит | celú = весь | škodu = ущерб
+h Škodu treba nahlásiť ___. => Кому? — дательный: poisťovňa → poisťovn**i**.
+h Mal som ___, auto je poškodené. => mať + винительный: nehoda → nehod**u**.
+h Poistka ___ od zajtra. => poistka — одна, 3-е лицо ед. ч.: **platí** («действует»).
 
 # 30
 a Dovoľte mi = Позвольте мне | predstaviť = представить | výsledky = результаты | projektu = проекта
@@ -257,6 +401,22 @@ a Rád by som = Я бы хотел | doplnil = дополнить | jednu vec = 
 h Z toho ___, že plán funguje. => «Из этого следует» = z toho **vyplýva** (ед. ч., настоящее время).
 h ___ záver chcem poďakovať tímu. => «в заключение» = **na** záver.
 h Ďakujem za ___. => za + винительный; pozornosť не меняется.
+a Ďakujem = Спасибо | to je = это | dobrá otázka = хороший вопрос
+a Môžete = Можете | otázku = вопрос | zopakovať = повторить
+a K tomu = К этому | sa vrátim = я вернусь | neskôr = позже
+a Nie som si istý = Я не уверен | ale = но | zistím to = выясню
+a Presne tak = Именно так
+h Môžete otázku ___? => После môžete — инфинитив: **zopakovať**.
+h K ___ sa vrátim neskôr. => k + дательный: to → **tomu**.
+h Nie som si ___, ale zistím to. => Говорит мужчина → **istý** (женщина: istá).
+a Tržby = Выручка | vzrástli = выросла | o tretinu = на треть
+a Oproti minulému roku = По сравнению с прошлым годом | máme = у нас | dvojnásobok = вдвое больше | zákazníkov = клиентов
+a Približne = Примерно | štvrtina = четверть | zamestnancov = сотрудников | pracuje = работает | z domu = из дома
+a Priemer = Среднее | je = — | dvadsať = двадцать | objednávok = заказов | denne = в день
+a Medziročne = Год к году | klesli = упали | náklady = расходы | o desať percent = на десять процентов
+h Tržby vzrástli o ___. => o + винительный («на сколько?»): tretina → tretin**u**.
+h ___ minulému roku máme viac zákazníkov. => «По сравнению с» — **oproti** + дательный.
+h Približne ___ zamestnancov pracuje z domu. => Подлежащее — именительный: **štvrtina** (поэтому и pracuje в ед. ч.).
 
 # 43
 a Úrok = Процент | z úveru = по кредиту | je = (есть — глагол «быть») | päť percent = пять процентов

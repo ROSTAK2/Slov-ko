@@ -64,6 +64,40 @@ s Kedy môžem očakávať spätnú väzbu? | Когда я могу ожида�
 f Firma poskytuje stravné ___. | lístky | lístok, lístka, lístkoch | Фирма предоставляет талоны на питание.
 f Kedy dostanem ___ väzbu? | spätnú | spätná, spätnej, spätnou | Когда я получу обратную связь?
 f Aké sú možnosti kariérneho ___? | rastu | rast, rastom, raste | Какие есть возможности карьерного роста?
+## Životopis
+w životopis | резюме
+w vzdelanie | образование
+w prax | опыт работы, практика
+w jazykové znalosti | знание языков
+w záľuby | увлечения
+w referencie | рекомендации
+w motivačný list | мотивационное письмо
+w priložiť | приложить
+s V prílohe posielam svoj životopis. | В приложении отправляю своё резюме.
+s Mám vysokoškolské vzdelanie. | У меня высшее образование.
+s Mám tri roky praxe v logistike. | У меня три года опыта в логистике.
+s K žiadosti priložte motivačný list. | К заявлению приложите мотивационное письмо.
+s Referencie vám pošlem na požiadanie. | Рекомендации вышлю вам по запросу.
+f Mám tri roky ___ v logistike. | praxe | prax, praxou, praxi | У меня три года опыта в логистике.
+f V prílohe posielam svoj ___. | životopis | životopisu, životopisom, životopise | В приложении отправляю своё резюме.
+f K žiadosti ___ motivačný list. | priložte | priložiť, priložím, priložil | К заявлению приложите мотивационное письмо.
+## Po pohovore
+w ozvať sa | связаться, дать о себе знать
+w výberové konanie | конкурсный отбор
+w kolo | тур, этап
+w ponuka | предложение
+w nastúpiť | приступить (к работе)
+w skúšobná doba | испытательный срок
+w odmietnuť | отказаться, отклонить
+w prijať | принять
+s Ozveme sa vám do konca týždňa. | Мы свяжемся с вами до конца недели.
+s Výberové konanie má tri kolá. | В отборе три тура.
+s Skúšobná doba trvá tri mesiace. | Испытательный срок длится три месяца.
+s Môžete nastúpiť od prvého? | Можете приступить с первого числа?
+s Rozhodol som sa ponuku prijať. | Я решил принять предложение.
+f Ozveme sa vám do konca ___. | týždňa | týždeň, týždni, týždňom | Мы свяжемся с вами до конца недели.
+f Skúšobná doba ___ tri mesiace. | trvá | trvajú, trvám, trvať | Испытательный срок длится три месяца.
+f Môžete ___ od prvého? | nastúpiť | nastúpim, nastúpil, nastúpenie | Можете приступить с первого числа?
 
 # 22 | B1 | Porady | Совещания: мнение, согласие, предложения | 📊 🗳️
 > **Высказать мнение:**
@@ -129,6 +163,40 @@ s Ďakujem všetkým, poradu uzatváram. | Спасибо всем, совеща
 f Pokračujme ďalším ___. | bodom | bod, bodu, bode | Перейдём к следующему пункту.
 f Na programe sú tri ___. | body | bodov, bod, bodu | В повестке три пункта.
 f Na porade boli ___ všetci kolegovia. | prítomní | prítomný, prítomná, prítomné | На совещании присутствовали все коллеги.
+## Online porada
+w pripojiť sa | подключиться
+w odkaz | ссылка
+w zdieľať obrazovku | показать (расшарить) экран
+w stlmiť mikrofón | выключить микрофон
+w počuť | слышать
+w sekať sa | зависать, прерываться
+w kamera | камера
+w pozvánka | приглашение
+s Pošlem vám odkaz na poradu. | Я пришлю вам ссылку на совещание.
+s Počujete ma? | Вы меня слышите?
+s Obraz sa vám seká. | У вас зависает изображение.
+s Môžete zdieľať obrazovku? | Можете показать экран?
+s Prosím, stlmte si mikrofón. | Пожалуйста, выключите микрофон.
+f Pošlem vám ___ na poradu. | odkaz | odkazu, odkazom, odkaze | Я пришлю вам ссылку на совещание.
+f ___ ma? | Počujete | Počuť, Počul, Počujem | Вы меня слышите?
+f Môžete ___ obrazovku? | zdieľať | zdieľam, zdieľal, zdieľanie | Можете показать экран?
+## Námietky
+w námietka | возражение
+w obava | опасение
+w pochybovať | сомневаться
+w presvedčiť | убедить
+w dôvod | причина
+w prerušiť | перебить
+w dokončiť | закончить
+w stručne | кратко
+s Mám jednu námietku. | У меня одно возражение.
+s Prepáčte, že vás preruším. | Извините, что перебиваю.
+s Nechajte ma dokončiť, prosím. | Дайте мне, пожалуйста, закончить.
+s Mám obavy, že to nestihneme. | Я опасаюсь, что мы не успеем.
+s Pochybujem, že je to dobrý nápad. | Сомневаюсь, что это хорошая идея.
+f Mám ___, že to nestihneme. | obavy | obava, obáv, obavami | Я опасаюсь, что мы не успеем.
+f Nechajte ma ___, prosím. | dokončiť | dokončím, dokončil, dokončený | Дайте мне, пожалуйста, закончить.
+f ___, že je to dobrý nápad. | Pochybujem | Pochybovať, Pochybuje, Pochyboval | Сомневаюсь, что это хорошая идея.
 
 # 23 | B1 | Pracovná korešpondencia | Деловая переписка | 📨 🖋️
 > **Структура делового письма:**
@@ -194,6 +262,40 @@ s Teším sa na Vašu odpoveď. | Жду Вашего ответа.
 f V ___ problémov mi zavolajte. | prípade | prípad, prípadu, prípadom | В случае проблем позвоните мне.
 f Teším sa ___ spoluprácu. | na | o, za, s | С нетерпением жду сотрудничества.
 f Neváhajte ma ___. | kontaktovať | kontaktujem, kontaktoval, kontakt | Не стесняйтесь со мной связаться.
+## E-mail kolegovi
+w daj vedieť | дай знать
+w vďaka | спасибо (разг.)
+w zatiaľ | пока (до свидания); пока что
+w mimochodom | кстати
+w ozvi sa | отзовись, напиши
+w posielam ti | отправляю тебе
+w hneď ako | как только
+w maj sa | всего хорошего
+s Ahoj Peter, posielam ti tú tabuľku. | Привет, Петер, отправляю тебе ту таблицу.
+s Daj vedieť, či ti to tak vyhovuje. | Дай знать, подходит ли тебе это так.
+s Mimochodom, kedy máš dovolenku? | Кстати, когда у тебя отпуск?
+s Ozvi sa, hneď ako to budeš mať. | Напиши, как только это у тебя будет.
+s Vďaka a zatiaľ! | Спасибо и пока!
+f ___ vedieť, či ti to vyhovuje. | Daj | Dať, Dám, Dajte | Дай знать, подходит ли тебе это.
+f Ozvi sa, hneď ___ to budeš mať. | ako | keď, kým, čo | Напиши, как только это у тебя будет.
+f ___ a zatiaľ! | Vďaka | Vďačný, Ďakovať, Vďakou | Спасибо и пока!
+## Odpoveď na e-mail
+w odpoveď | ответ
+w v prílohe | в приложении
+w uvedený | указанный
+w ospravedlniť sa | извиниться
+w oneskorený | запоздалый
+w pripomenúť | напомнить
+w kópia | копия
+w dovoliť | позволить
+s Ďakujem za rýchlu odpoveď. | Спасибо за быстрый ответ.
+s Ospravedlňujem sa za oneskorenú odpoveď. | Извиняюсь за запоздалый ответ.
+s Dovoľte mi pripomenúť termín. | Позвольте напомнить о сроке.
+s Uvedené dokumenty nájdete v prílohe. | Указанные документы вы найдёте в приложении.
+s Kolegu dávam do kópie. | Ставлю коллегу в копию.
+f Ďakujem za rýchlu ___. | odpoveď | odpovede, odpovedi, odpoveďou | Спасибо за быстрый ответ.
+f Ospravedlňujem sa za ___ odpoveď. | oneskorenú | oneskorená, oneskorený, oneskorenej | Извиняюсь за запоздалый ответ.
+f Dokumenty nájdete v ___. | prílohe | príloha, prílohu, prílohy | Документы вы найдёте в приложении.
 
 # 24 | B1 | Kondicionál | Условное наклонение: by, keby, aby | 💭 🎲
 > **Условное наклонение = l-форма + by** (как русское «бы») + **som/si** в 1-м и 2-м лице:
@@ -260,6 +362,40 @@ s Hypoteticky by to bolo možné. | Гипотетически это было �
 f Čo by sa ___, keby sme to nestihli? | stalo | stal, stala, stane | Что бы случилось, если бы мы это не успели?
 f Keby sme to ___ skôr, bolo by to lacnejšie. | objednali | objednáme, objednať, objednajú | Если бы мы заказали это раньше, было бы дешевле.
 f Podľa ___ by to bolo drahé. | odhadu | odhad, odhadom, odhade | По оценке, это было бы дорого.
+## Čo by si robil?
+w keby som mal | если бы у меня был
+w cestoval by som | я бы путешествовал
+w kúpil by som | я бы купил
+w na tvojom mieste | на твоём месте
+w nikdy by som | я бы никогда
+w lotéria | лотерея
+w sen | мечта, сон
+w vlastný | собственный
+s Keby som mal viac času, cestoval by som. | Если бы у меня было больше времени, я бы путешествовал.
+s Keby som vyhral v lotérii, kúpil by som dom. | Если бы я выиграл в лотерею, я бы купил дом.
+s Na tvojom mieste by som to neurobil. | На твоём месте я бы этого не сделал.
+s Nikdy by som neodišiel zo Slovenska. | Я бы никогда не уехал из Словакии.
+s Mojím snom je vlastná firma. | Моя мечта — собственная фирма.
+f Keby som mal viac času, ___ by som. | cestoval | cestujem, cestovať, cestujú | Если бы у меня было больше времени, я бы путешествовал.
+f Na tvojom mieste ___ to neurobil. | by som | by si, som by, bych | На твоём месте я бы этого не сделал.
+f Keby som ___ v lotérii, kúpil by som dom. | vyhral | vyhrám, vyhrať, vyhrával | Если бы я выиграл в лотерею, я бы купил дом.
+## Rady
+w mal by si | тебе стоило бы
+w mali by ste | вам стоило бы
+w nemal by si | тебе не стоило бы
+w poradiť | посоветовать
+w rada | совет
+w skúsiť | попробовать
+w oddýchnuť si | отдохнуть
+w zbytočne | зря, напрасно
+s Mal by si ísť k lekárovi. | Тебе стоило бы сходить к врачу.
+s Nemal by si toľko pracovať. | Тебе не стоило бы столько работать.
+s Mali by ste si oddýchnuť. | Вам стоило бы отдохнуть.
+s Môžeš mi poradiť? | Можешь мне посоветовать?
+s Skúsil by som to ešte raz. | Я бы попробовал ещё раз.
+f ___ by si ísť k lekárovi. | Mal | Mali, Mám, Musíš | Тебе стоило бы сходить к врачу.
+f Mali by ste si ___. | oddýchnuť | oddýchnete, oddýchol, oddych | Вам стоило бы отдохнуть.
+f Môžeš mi ___? | poradiť | poradíš, poradil, rada | Можешь мне посоветовать?
 
 # 25 | B1 | Univerzita | Высшее образование в Словакии | 🏛️ 🎓
 > **Ступени:** **bakalárske štúdium** (обычно 3 года) → **magisterské / inžinierske** (2 года) → **doktorandské (PhD.)**.
@@ -323,6 +459,40 @@ s Po štátnych skúškach budem absolvent. | После госэкзамено�
 f Píšem diplomovú ___. | prácu | práca, práce, práci | Я пишу дипломную работу.
 f Témou ___ práce je ekonómia. | mojej | moja, môj, moju | Тема моей работы — экономика.
 f Používam veľa ___. | zdrojov | zdroje, zdroj, zdrojmi | Я использую много источников.
+## Na internáte
+w internát | общежитие
+w izba | комната
+w vrátnica | вахта, проходная
+w kuchynka | кухонька
+w práčovňa | прачечная
+w nočný pokoj | ночная тишина
+w študentský preukaz | студенческий билет
+w poschodie | этаж
+s Bývam na internáte v dvojposteľovej izbe. | Я живу в общежитии в двухместной комнате.
+s Na každom poschodí je kuchynka. | На каждом этаже есть кухонька.
+s Práčovňa je v suteréne. | Прачечная в подвале.
+s Nočný pokoj je od desiatej. | Ночная тишина с десяти.
+s Na vrátnici ukážte študentský preukaz. | На вахте покажите студенческий билет.
+f Bývam na ___. | internáte | internát, internátu, internátom | Я живу в общежитии.
+f Na každom ___ je kuchynka. | poschodí | poschodie, poschodia, poschodím | На каждом этаже есть кухонька.
+f Na ___ ukážte študentský preukaz. | vrátnici | vrátnica, vrátnicu, vrátnice | На вахте покажите студенческий билет.
+## Deň skúšky
+w ústna skúška | устный экзамен
+w písomka | контрольная работа
+w opravný termín | пересдача
+w hodnotenie | оценивание
+w známka | отметка
+w prepadnúť | провалиться (на экзамене)
+w uspieť | сдать успешно, преуспеть
+w ťahák | шпаргалка
+s Zajtra mám ústnu skúšku. | Завтра у меня устный экзамен.
+s Z písomky som dostal jednotku. | За контрольную я получил единицу (высшую отметку).
+s Ak prepadneš, máš opravný termín. | Если провалишься, у тебя есть пересдача.
+s Na skúške sa nesmie používať ťahák. | На экзамене нельзя пользоваться шпаргалкой.
+s Uspel som na prvý pokus! | Я сдал с первой попытки!
+f Zajtra mám ústnu ___. | skúšku | skúška, skúšky, skúške | Завтра у меня устный экзамен.
+f Ak ___, máš opravný termín. | prepadneš | prepadnem, prepadol, prepadnúť | Если провалишься, у тебя есть пересдача.
+f ___ som na prvý pokus! | Uspel | Uspieť, Uspejem, Uspievam | Я сдал с первой попытки!
 
 # 26 | B1 | Projekty a termíny | Проекты, задачи, сроки | 📅 🚀
 > **Рабочий словарь:** **termín / uzávierka** — срок / дедлайн, **úloha** — задача, **priorita**, **zodpovednosť** — ответственность, **stihnúť** — успеть, **zadať úlohu** — поставить задачу, **odovzdať** — сдать, **posunúť termín** — перенести срок.
@@ -383,6 +553,41 @@ s Aký dopad to bude mať na rozpočet? | Как это повлияет на б
 f Termín sme posunuli ___ týždeň. | o | za, po, pri | Мы сдвинули срок на неделю.
 f Problém sme už ___. | vyriešili | vyriešil, vyriešime, vyriešiť | Проблему мы уже решили.
 f Máme ___ ľudí. | nedostatok | nedostatku, nedostatkom, nedostatky | У нас нехватка людей.
+## Zdieľané súbory
+w tabuľka | таблица
+w nahrať | загрузить
+w priečinok | папка
+w úložisko | хранилище
+w prístup | доступ
+w upraviť | отредактировать
+w verzia | версия
+w komentár | комментарий
+w stiahnuť | скачать
+s Nahral som súbor do zdieľaného priečinka. | Я загрузил файл в общую папку.
+s Nemám prístup k tabuľke. | У меня нет доступа к таблице.
+s Kto upravil poslednú verziu? | Кто отредактировал последнюю версию?
+s Pridal som komentár do dokumentu. | Я добавил комментарий в документ.
+s Súbor si môžete stiahnuť tu. | Файл вы можете скачать здесь.
+f Nemám prístup k ___. | tabuľke | tabuľka, tabuľku, tabuľky | У меня нет доступа к таблице.
+f Nahral som súbor do ___. | priečinka | priečinok, priečinku, priečinkom | Я загрузил файл в папку.
+f Kto upravil poslednú ___? | verziu | verzia, verzie, verzii | Кто отредактировал последнюю версию?
+## Hodnotenie projektu
+w podariť sa | удаться
+w nepodariť sa | не удаться
+w poučiť sa | извлечь урок
+w úspech | успех
+w zlyhať | провалиться
+w nabudúce | в следующий раз
+w zlepšenie | улучшение
+w dodržať | соблюсти
+s Čo sa nám podarilo? | Что нам удалось?
+s Termín sa nám nepodarilo dodržať. | Срок нам соблюсти не удалось.
+s Z chýb sa musíme poučiť. | На ошибках нам нужно учиться.
+s Nabudúce začneme skôr. | В следующий раз начнём раньше.
+s Projekt bol veľký úspech. | Проект был большим успехом.
+f Čo sa nám ___? | podarilo | podaril, podarila, podariť | Что нам удалось?
+f Z ___ sa musíme poučiť. | chýb | chyby, chybách, chybami | На ошибках нам нужно учиться.
+f ___ začneme skôr. | Nabudúce | Naposledy, Predtým, Včera | В следующий раз начнём раньше.
 
 # 27 | B1 | Pády v pluráli | Падежи во множественном числе | 👥 🏔️
 > **Окончания множественного числа:**
@@ -447,6 +652,40 @@ s Vo Vysokých Tatrách je veľa jazier. | В Высоких Татрах мно
 f Idem do ___. | Tatier | Tatry, Tatrách, Tatrám | Я еду в Татры.
 f Bývam v ___. | Košiciach | Košice, Košíc, Košiciam | Я живу в Кошице.
 f Prechádzali sme sa po ___. | horách | hory, hôr, horami | Мы гуляли по горам.
+## Domy a ulice
+w v domoch | в домах
+w v mestách | в городах
+w na uliciach | на улицах
+w so susedmi | с соседями
+w medzi ľuďmi | среди людей
+w o peniazoch | о деньгах
+w v obchodoch | в магазинах
+w vzťahy | отношения
+s V starých domoch je zima. | В старых домах холодно.
+s Vo veľkých mestách sú vysoké nájmy. | В больших городах высокая арендная плата.
+s Na uliciach je veľa ľudí. | На улицах много людей.
+s So susedmi máme dobré vzťahy. | С соседями у нас хорошие отношения.
+s Nerád hovorím o peniazoch. | Не люблю говорить о деньгах.
+f V starých ___ je zima. | domoch | domy, domov, domami | В старых домах холодно.
+f So ___ máme dobré vzťahy. | susedmi | susedia, susedov, susedoch | С соседями у нас хорошие отношения.
+f Nerád hovorím o ___. | peniazoch | peniaze, peňazí, peniazmi | Не люблю говорить о деньгах.
+## Deti a rodičia
+w deti | дети
+w rodičia | родители
+w oči | глаза
+w uši | уши
+w ruky | руки
+w nohy | ноги
+w priatelia | друзья
+w bratia | братья
+s Moje deti chodia do škôlky. | Мои дети ходят в садик.
+s Rodičia bývajú na Ukrajine. | Родители живут в Украине.
+s Mám modré oči. | У меня голубые глаза.
+s Umyte si ruky! | Помойте руки!
+s Moji bratia sú starší. | Мои братья старше.
+f Moje ___ chodia do škôlky. | deti | dieťa, detí, deťmi | Мои дети ходят в садик.
+f Mám modré ___. | oči | oko, očí, očami | У меня голубые глаза.
+f Moji ___ sú starší. | bratia | brat, bratov, bratmi | Мои братья старше.
 
 # 28 | B1 | Súvetia | Сложные предложения: že, pretože, ktorý | 🔗 🧩
 > **Союзы:**
@@ -514,6 +753,40 @@ s Vysvetlil mi, ako to funguje. | Он объяснил мне, как это р
 f Opýtala sa, ___ prídem. | či | že, ak, aby | Она спросила, приду ли я.
 f Povedal, ___ je chorý. | že | či, aby, keď | Он сказал, что болен.
 f Zaujíma ma, ___ to stojí. | koľko | aký, ktorý, čí | Мне интересно, сколько это стоит.
+## Keď a kým
+w keď | когда (не в вопросе)
+w kým | пока
+w len čo | как только
+w odkedy | с тех пор как
+w až keď | только когда
+w zatiaľ čo | в то время как
+w kedykoľvek | когда угодно
+w počkať | подождать
+s Keď prídem domov, zavolám ti. | Когда приду домой, позвоню тебе.
+s Počkaj, kým sa vrátim. | Подожди, пока я вернусь.
+s Len čo to dokončím, pošlem ti to. | Как только закончу, пришлю тебе.
+s Odkedy tu bývam, učím sa po slovensky. | С тех пор как я здесь живу, я учу словацкий.
+s Zavolaj mi kedykoľvek. | Позвони мне когда угодно.
+f ___ prídem domov, zavolám ti. | Keď | Kedy, Čo, Odkedy | Когда приду домой, позвоню тебе.
+f Zostaň tu, ___ sa nevrátim. | kým | keď, kedy, odkedy | Оставайся здесь, пока я не вернусь.
+f ___ tu bývam, učím sa po slovensky. | Odkedy | Kedy, Len čo, Až | С тех пор как я здесь живу, я учу словацкий.
+## Aby
+w aby | чтобы
+w aby som | чтобы я
+w aby sme | чтобы мы
+w chcieť, aby | хотеть, чтобы
+w povedať, aby | сказать, чтобы
+w prosiť | просить
+w na to, aby | для того, чтобы
+w lepšia práca | лучшая работа
+s Učím sa, aby som našiel lepšiu prácu. | Я учусь, чтобы найти лучшую работу.
+s Šéf chce, aby sme prišli skôr. | Начальник хочет, чтобы мы пришли раньше.
+s Povedz mu, aby mi zavolal. | Скажи ему, чтобы он мне позвонил.
+s Prosím ťa, aby si to nikomu nepovedal. | Прошу тебя никому об этом не говорить.
+s Na to, aby si uspel, musíš veľa pracovať. | Чтобы преуспеть, нужно много работать.
+f Šéf chce, ___ sme prišli skôr. | aby | že, keby, by | Начальник хочет, чтобы мы пришли раньше.
+f Učím sa, aby ___ našiel lepšiu prácu. | som | by som, sa, ma | Я учусь, чтобы найти лучшую работу.
+f Povedz mu, aby mi ___. | zavolal | zavolá, zavolať, zavolaj | Скажи ему, чтобы он мне позвонил.
 
 # 29 | B1 | Financie | Банк, зарплата, расходы | 💶 🏦
 > **Зарплата:**
@@ -577,6 +850,40 @@ s Účtenku si nechajte. | Чек оставьте себе.
 f Minulý mesiac som ___ veľa peňazí. | minul | minúť, minie, minuli | В прошлом месяце я потратил много денег.
 f Platím mesačnú ___. | splátku | splátka, splátky, splátke | Я плачу ежемесячный взнос.
 f Máte ___ pre študentov? | zľavu | zľava, zľavy, zľave | У вас есть скидка для студентов?
+## Dane a odvody
+w daň | налог
+w daň z príjmu | подоходный налог
+w odvody | отчисления (в фонды)
+w daňové priznanie | налоговая декларация
+w daňový úrad | налоговая (служба)
+w zdravotné poistenie | медицинская страховка
+w sociálna poisťovňa | соцстрах
+w živnostník | ИП (предприниматель)
+s Daňové priznanie treba podať do konca marca. | Налоговую декларацию нужно подать до конца марта.
+s Ako živnostník platím odvody sám. | Как ИП я сам плачу отчисления.
+s Zamestnávateľ platí za mňa zdravotné poistenie. | Работодатель платит за меня медицинскую страховку.
+s Daň z príjmu je devätnásť percent. | Подоходный налог — девятнадцать процентов.
+s Musím ísť na daňový úrad. | Мне нужно в налоговую.
+f Daňové priznanie treba podať do konca ___. | marca | marec, marci, marcom | Налоговую декларацию нужно подать до конца марта.
+f Ako živnostník platím ___ sám. | odvody | odvodov, odvodmi, odvod | Как ИП я сам плачу отчисления.
+f Daň z príjmu je devätnásť ___. | percent | percentá, percento, percentách | Подоходный налог — девятнадцать процентов.
+## Poistenie
+w poistka | страховой полис
+w poisťovňa | страховая компания
+w nehoda | авария
+w škoda | ущерб
+w nahlásiť | заявить, сообщить
+w cestovné poistenie | туристическая страховка
+w havarijné poistenie | автокаско
+w platiť | действовать (о документе); платить
+s Mám cestovné poistenie na celý rok. | У меня туристическая страховка на весь год.
+s Mal som nehodu, auto je poškodené. | Я попал в аварию, машина повреждена.
+s Škodu treba nahlásiť poisťovni. | Ущерб нужно заявить в страховую компанию.
+s Poistka platí od zajtra. | Полис действует с завтрашнего дня.
+s Poisťovňa zaplatí celú škodu. | Страховая компания оплатит весь ущерб.
+f Škodu treba nahlásiť ___. | poisťovni | poisťovňa, poisťovňu, poisťovne | Ущерб нужно заявить в страховую компанию.
+f Mal som ___, auto je poškodené. | nehodu | nehoda, nehody, nehode | Я попал в аварию, машина повреждена.
+f Poistka ___ od zajtra. | platí | platia, platiť, platím | Полис действует с завтрашнего дня.
 
 # 30 | B1 | Prezentácie | Презентации, графики, выводы | 📈 🎤
 > **Структура презентации:**
@@ -641,6 +948,40 @@ s Rád by som doplnil jednu vec. | Я бы хотел дополнить одн�
 f Z toho ___, že plán funguje. | vyplýva | vyplývajú, vyplývať, vyplynul | Из этого следует, что план работает.
 f ___ záver chcem poďakovať tímu. | Na | Za, V, Do | В заключение хочу поблагодарить команду.
 f Ďakujem za ___. | pozornosť | pozornosti, pozornosťou, pozorný | Спасибо за внимание.
+## Otázky publika
+w otázka | вопрос
+w zopakovať | повторить
+w odpovedať | ответить
+w vrátiť sa k | вернуться к
+w presne | точно, именно
+w nie som si istý | я не уверен
+w zistiť | выяснить
+w publikum | публика, слушатели
+s Ďakujem, to je dobrá otázka. | Спасибо, это хороший вопрос.
+s Môžete otázku zopakovať? | Можете повторить вопрос?
+s K tomu sa vrátim neskôr. | К этому я вернусь позже.
+s Nie som si istý, ale zistím to. | Я не уверен, но выясню.
+s Presne tak. | Именно так.
+f Môžete otázku ___? | zopakovať | zopakujete, zopakoval, opakovanie | Можете повторить вопрос?
+f K ___ sa vrátim neskôr. | tomu | to, tom, toho | К этому я вернусь позже.
+f Nie som si ___, ale zistím to. | istý | isto, istou, istého | Я не уверен, но выясню.
+## Čísla a podiely
+w dvojnásobok | вдвое больше, двукратный объём
+w tretina | треть
+w štvrtina | четверть
+w približne | приблизительно
+w oproti | по сравнению с
+w medziročne | год к году
+w vzrásť | вырасти
+w priemer | среднее (значение)
+s Tržby vzrástli o tretinu. | Выручка выросла на треть.
+s Oproti minulému roku máme dvojnásobok zákazníkov. | По сравнению с прошлым годом у нас вдвое больше клиентов.
+s Približne štvrtina zamestnancov pracuje z domu. | Примерно четверть сотрудников работает из дома.
+s Priemer je dvadsať objednávok denne. | Среднее — двадцать заказов в день.
+s Medziročne klesli náklady o desať percent. | Год к году расходы упали на десять процентов.
+f Tržby vzrástli o ___. | tretinu | tretina, tretiny, tretine | Выручка выросла на треть.
+f ___ minulému roku máme viac zákazníkov. | Oproti | Podľa, Pred, Okolo | По сравнению с прошлым годом у нас больше клиентов.
+f Približne ___ zamestnancov pracuje z domu. | štvrtina | štvrtinu, štvrtiny, štvrtine | Примерно четверть сотрудников работает из дома.
 
 # 43 | B1 | Falošní priatelia II | Ловушки: ложные друзья в работе и быту | 🎭 🔍
 > Ещё одна порция «ложных друзей» — на этот раз из работы, быта и повседневной речи:
