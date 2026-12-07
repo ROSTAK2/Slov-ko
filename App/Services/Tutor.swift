@@ -53,7 +53,7 @@ enum TutorError: LocalizedError {
     var errorDescription: String? {
         switch self {
         case .noKey: return "Не задан ключ репетитора. Добавьте его в Профиле → ИИ-репетитор."
-        case .http(let message): return "Ошибка сервера: \(message)"
+        case .http(let message): return message
         case .refusal: return "Модель отказалась отвечать на этот запрос. Попробуйте переформулировать."
         case .empty: return "Пустой ответ. Попробуйте ещё раз."
         case .badJSON: return "Не удалось разобрать урок. Попробуйте ещё раз."
@@ -214,9 +214,35 @@ enum TutorClient {
             "generationConfig": config
         ]
 
+        // Модели Gemini иногда перегружены («high demand»). Повторяем запрос и, если не помогло,
+        // переключаемся на другую модель Gemini — ученик этого даже не заметит.
+        let candidates = [model] + GeminiModel.allCases.map { $0.rawValue }.filter { $0 != model }
+        var lastBusy = "Серверы Gemini сейчас перегружены. Попробуйте через минуту."
+        for candidate in candidates {
+            for attempt in 0..<2 {
+                do {
+                    return try await geminiOnce(model: candidate, key: key, body: body)
+                } catch let busy as GeminiBusy {
+                    lastBusy = busy.message
+                    if attempt == 0 {
+                        try await Task.sleep(nanoseconds: 1_500_000_000)
+                    }
+                }
+            }
+        }
+        throw TutorError.http(lastBusy)
+    }
+
+    /// Модель временно недоступна (перегрузка, лимит, нет такой модели) — можно попробовать другую.
+    private struct GeminiBusy: Error {
+        let message: String
+    }
+
+    private static func geminiOnce(model: String, key: String,
+                                   body: [String: Any]) async throws -> (text: String, content: [Any]) {
         let name = model.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed) ?? model
         guard let url = URL(string: "https://generativelanguage.googleapis.com/v1beta/models/\(name):generateContent") else {
-            throw TutorError.http("Неверное имя модели")
+            throw GeminiBusy(message: "Неверное имя модели")
         }
         var request = URLRequest(url: url)
         request.httpMethod = "POST"
@@ -230,6 +256,17 @@ enum TutorClient {
 
         if let http = response as? HTTPURLResponse, !(200..<300).contains(http.statusCode) {
             let message = (json["error"] as? [String: Any])?["message"] as? String ?? "HTTP \(http.statusCode)"
+            let lower = message.lowercased()
+            let overloaded = [429, 500, 503, 504].contains(http.statusCode)
+                || lower.contains("high demand") || lower.contains("overloaded") || lower.contains("unavailable")
+            if overloaded {
+                throw GeminiBusy(message: http.statusCode == 429
+                    ? "Бесплатный лимит Gemini на сейчас исчерпан. Попробуйте через минуту или завтра."
+                    : "Серверы Gemini сейчас перегружены. Попробуйте через минуту.")
+            }
+            if http.statusCode == 404 {
+                throw GeminiBusy(message: "Модель Gemini не найдена. Выберите другую модель в Профиле.")
+            }
             throw TutorError.http(geminiHint(status: http.statusCode, message: message))
         }
         if let feedback = json["promptFeedback"] as? [String: Any], feedback["blockReason"] != nil {
@@ -299,7 +336,7 @@ enum TutorClient {
         return result.text
     }
 
-    static func generateLesson(model: String, topic: String, level: String) async throws -> Lesson {
+    static func generateLesson(model: String, topic: String, level: String, profile: String) async throws -> Lesson {
         let pair: [String: Any] = [
             "type": "object",
             "additionalProperties": false,
@@ -336,7 +373,8 @@ enum TutorClient {
         """
         let user = """
         Тема: \(topic)
-        Уровень ученика по CEFR: \(level)
+        О ученике:
+        \(profile)
         Составь урок:
         - title: короткое название урока по-словацки;
         - words: 8 полезных слов или выражений по теме (sk — в словарной форме, ru — перевод);
@@ -389,11 +427,12 @@ enum ClaudeLink {
         }
     }
 
-    static func conversation(_ scenario: Scenario, level: String,
+    static func conversation(_ scenario: Scenario, profile: String,
                              mistakes: [String], review: [String]) -> String {
         var text = """
         Давай поупражняемся в словацком. Ты — дружелюбный репетитор словацкого для русскоязычного, \
-        который переезжает в Словакию ради работы и учёбы. Мой уровень: \(level).
+        который переезжает в Словакию ради работы и учёбы. Обо мне:
+        \(profile)
         Сценарий: \(scenario.brief)
         Правила: веди диалог по-словацки на моём уровне, по одному вопросу за раз. \
         После каждой своей реплики — строка «---», перевод на русский, а если в моём сообщении были ошибки — \
@@ -409,9 +448,9 @@ enum ClaudeLink {
         return text
     }
 
-    static func wordsPractice(mistakes: [WordPair], review: [WordPair], level: String) -> String {
+    static func wordsPractice(mistakes: [WordPair], review: [WordPair], profile: String) -> String {
         let format: ([WordPair]) -> String = { $0.map { "\($0.sk) — \($0.ru)" }.joined(separator: "; ") }
-        var text = "Я учу словацкий (уровень \(level)), мой родной язык — русский."
+        var text = "Я учу словацкий, мой родной язык — русский.\n\(profile)"
         if !mistakes.isEmpty {
             text += "\nСлова, в которых я ошибался (первыми — где ошибок больше): \(format(mistakes))."
         }

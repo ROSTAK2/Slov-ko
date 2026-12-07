@@ -42,7 +42,6 @@ struct TutorView: View {
     @EnvironmentObject var course: CourseStore
     @State private var hasKey = TutorClient.hasKey
     @State private var topic = ""
-    @State private var level = ""
     @State private var generating = false
     @State private var generateError: String?
     @State private var generated: PracticeSet?
@@ -64,7 +63,6 @@ struct TutorView: View {
             .navigationTitle("Репетитор")
             .onAppear {
                 hasKey = TutorClient.hasKey
-                if level.isEmpty { level = course.currentLevel(completed: store.state.completedLessons) }
             }
             .fullScreenCover(item: $generated) { set in
                 LessonView(lesson: set.lesson, exercises: set.exercises, kind: .ai)
@@ -79,7 +77,7 @@ struct TutorView: View {
                     Button {
                         Haptics.tap()
                         let words = store.tutorWordSets(limit: 8)
-                        ClaudeLink.open(ClaudeLink.conversation(scenario, level: level,
+                        ClaudeLink.open(ClaudeLink.conversation(scenario, profile: profile,
                                                                 mistakes: words.mistakes.map { $0.sk },
                                                                 review: words.review.map { $0.sk }))
                     } label: {
@@ -100,7 +98,7 @@ struct TutorView: View {
                 Button {
                     Haptics.tap()
                     let words = store.tutorWordSets(limit: 10)
-                    ClaudeLink.open(ClaudeLink.wordsPractice(mistakes: words.mistakes, review: words.review, level: level))
+                    ClaudeLink.open(ClaudeLink.wordsPractice(mistakes: words.mistakes, review: words.review, profile: profile))
                 } label: {
                     Label(practiceTitle, systemImage: "brain.head.profile")
                         .font(.headline)
@@ -109,7 +107,7 @@ struct TutorView: View {
             } header: {
                 Text("Бесплатно — в приложении Claude")
             } footer: {
-                Text("Откроется Claude с готовым заданием под ваш уровень (\(level)) и ваши трудные слова — тратится лимит вашей подписки Claude, без ключей. Текст задания также копируется: если поле ввода пустое, просто вставьте его.")
+                Text("Откроется Claude с готовым заданием под ваш прогресс (\(progressLabel)) и ваши трудные слова — тратится лимит вашей подписки Claude, без ключей. Текст задания также копируется: если поле ввода пустое, просто вставьте его.")
             }
 
             if hasKey {
@@ -118,6 +116,19 @@ struct TutorView: View {
                 setupSection
             }
         }
+    }
+
+    /// Уровень и профиль ученика — по пройденным урокам, без ручного выбора.
+    private var level: String {
+        course.currentLevel(completed: store.state.completedLessons)
+    }
+
+    private var progressLabel: String {
+        course.progressLabel(completed: store.state.completedLessons)
+    }
+
+    private var profile: String {
+        course.learnerProfile(completed: store.state.completedLessons, knownWords: store.knownWords)
     }
 
     /// Честное название кнопки: есть ли реальные ошибки или только слова на повторение.
@@ -158,7 +169,7 @@ struct TutorView: View {
             Section {
                 ForEach(Scenarios.all) { scenario in
                     NavigationLink {
-                        ChatView(scenario: scenario, level: level)
+                        ChatView(scenario: scenario, level: level, profile: profile)
                     } label: {
                         HStack(spacing: 14) {
                             Text(scenario.emoji).font(.title)
@@ -173,12 +184,16 @@ struct TutorView: View {
             } header: {
                 Text("Разговор прямо в Slovíčko")
             } footer: {
-                Text("Репетитор говорит по-словацки на вашем уровне (\(level)), переводит свои реплики и исправляет ваши ошибки по-русски.")
+                Text("Репетитор говорит по-словацки на вашем уровне (\(progressLabel)), переводит свои реплики и исправляет ваши ошибки по-русски.")
             }
 
             Section {
-                Picker("Уровень", selection: $level) {
-                    ForEach(["A1", "A2", "B1", "B2", "C1"], id: \.self) { Text($0).tag($0) }
+                HStack {
+                    Text("Уровень")
+                    Spacer()
+                    Text(progressLabel)
+                        .font(.subheadline.weight(.semibold))
+                        .foregroundColor(Theme.blue)
                 }
                 TextField("Тема урока, например: «переговоры о зарплате»", text: $topic, axis: .vertical)
                 ScrollView(.horizontal, showsIndicators: false) {
@@ -244,7 +259,7 @@ struct TutorView: View {
         Task {
             do {
                 let lesson = try await TutorClient.generateLesson(model: store.activeTutorModel,
-                                                                  topic: request, level: level)
+                                                                  topic: request, level: level, profile: profile)
                 let exercises = ExerciseFactory.make(lesson: lesson, unitWords: lesson.words,
                                                      allWords: course.allWords,
                                                      unitSentences: lesson.sentences,
@@ -272,6 +287,7 @@ struct ChatView: View {
     @EnvironmentObject var store: ProgressStore
     let scenario: Scenario
     let level: String
+    let profile: String
 
     @State private var display: [ChatMessage] = []
     @State private var history: [[String: Any]] = []
@@ -392,7 +408,9 @@ struct ChatView: View {
         started = true
         system = """
         Ты — дружелюбный репетитор словацкого языка для русскоязычного взрослого, \
-        который переезжает в Словакию ради работы и учёбы. Уровень ученика по CEFR: \(level).
+        который переезжает в Словакию ради работы и учёбы.
+        О ученике:
+        \(profile)
         Сценарий: \(scenario.brief)
 
         Правила:

@@ -163,6 +163,11 @@ final class ProgressStore: ObservableObject {
         return state.heartsUpdatedAt.addingTimeInterval(missing * Self.heartRefill)
     }
 
+    /// Слова, которые ученик уже встречал (из словаря карточек).
+    var knownWords: [String] {
+        Array(state.cards.keys)
+    }
+
     /// Модель репетитора у выбранного провайдера.
     var activeTutorModel: String {
         state.tutorProvider == TutorProvider.gemini.rawValue ? state.geminiModel : state.tutorModel

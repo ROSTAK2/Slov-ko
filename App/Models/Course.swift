@@ -111,6 +111,46 @@ final class CourseStore: ObservableObject {
         unlockAll || completed.contains(lessonID) || currentLessonID(completed: completed) == lessonID
     }
 
+    /// «A1 · раздел 5 из 44» — где ученик сейчас.
+    func progressLabel(completed: Set<String>) -> String {
+        let level = currentLevel(completed: completed)
+        guard let id = currentLessonID(completed: completed), let unit = unit(containing: id) else {
+            return "\(level) · курс пройден"
+        }
+        return "\(level) · раздел \(unit.displayNumber) из \(units.count)"
+    }
+
+    /// Описание ученика для ИИ: уровень, пройденные темы, текущая тема и знакомые слова.
+    /// Так репетитор опирается на уже изученную грамматику и лексику, а не только на «A1».
+    func learnerProfile(completed: Set<String>, knownWords: [String]) -> String {
+        let level = currentLevel(completed: completed)
+        let currentID = currentLessonID(completed: completed)
+        let current = currentID.flatMap { unit(containing: $0) }
+        let passed = units.filter { unit in unit.lessons.allSatisfy { completed.contains($0.id) } }
+
+        var lines: [String] = []
+        if let current {
+            lines.append("Уровень по CEFR: \(level) — ученик на разделе \(current.displayNumber) из \(units.count) курса.")
+        } else {
+            lines.append("Уровень по CEFR: \(level) — весь курс до B2 пройден.")
+        }
+        if passed.isEmpty {
+            lines.append("Ученик только начинает: знает алфавит и самые первые слова.")
+        } else {
+            let topics = passed.suffix(8).map { "\($0.title) (\($0.subtitle))" }.joined(separator: "; ")
+            lines.append("Уже пройденные темы: \(topics).")
+        }
+        if let current {
+            lines.append("Сейчас изучает: «\(current.title)» — \(current.subtitle).")
+        }
+        if !knownWords.isEmpty {
+            let sample = knownWords.shuffled().prefix(25).joined(separator: ", ")
+            lines.append("Знает около \(knownWords.count) слов, например: \(sample).")
+        }
+        lines.append("Опирайся на пройденную грамматику и знакомые слова; новых слов и конструкций — немного, с переводом.")
+        return lines.joined(separator: "\n")
+    }
+
     /// Уровень CEFR, на котором сейчас ученик (по текущему уроку).
     func currentLevel(completed: Set<String>) -> String {
         guard let id = currentLessonID(completed: completed) else { return "B2" }
